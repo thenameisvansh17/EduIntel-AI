@@ -1,0 +1,2593 @@
+timetable_id,class,section,day,period,subject,teacher_id,room_no
+TTB000001,1,A,Monday,Period 1,Science,,1-4
+TTB000002,1,A,Monday,Period 2,Hindi,TCH000234,1-3
+TTB000003,1,A,Monday,Period 3,Mathematics,TCH000780,1-2
+TTB000004,1,A,Monday,Period 4,Social Science,,1-2
+TTB000005,1,A,Monday,Lunch Break,Lunch,,1-7
+TTB000006,1,A,Monday,Period 5,English,TCH000073,1-1
+TTB000007,1,A,Monday,Period 6,Computer,,1-2
+TTB000008,1,A,Monday,Period 7,Science,,1-4
+TTB000009,1,A,Monday,Period 8,Hindi,TCH000266,1-1
+TTB000010,1,A,Tuesday,Period 1,Mathematics,TCH000653,1-5
+TTB000011,1,A,Tuesday,Period 2,Computer,,1-1
+TTB000012,1,A,Tuesday,Period 3,English,TCH000290,1-7
+TTB000013,1,A,Tuesday,Period 4,Science,,1-6
+TTB000014,1,A,Tuesday,Lunch Break,Lunch,,1-5
+TTB000015,1,A,Tuesday,Period 5,Hindi,TCH000185,1-4
+TTB000016,1,A,Tuesday,Period 6,Social Science,,1-6
+TTB000017,1,A,Tuesday,Period 7,Mathematics,TCH000133,1-2
+TTB000018,1,A,Tuesday,Period 8,Computer,,1-7
+TTB000019,1,A,Wednesday,Period 1,Computer,,1-1
+TTB000020,1,A,Wednesday,Period 2,Hindi,TCH000901,1-8
+TTB000021,1,A,Wednesday,Period 3,Science,,1-2
+TTB000022,1,A,Wednesday,Period 4,Social Science,,1-7
+TTB000023,1,A,Wednesday,Lunch Break,Lunch,,1-2
+TTB000024,1,A,Wednesday,Period 5,Mathematics,TCH000614,1-5
+TTB000025,1,A,Wednesday,Period 6,English,TCH000756,1-4
+TTB000026,1,A,Wednesday,Period 7,Computer,,1-2
+TTB000027,1,A,Wednesday,Period 8,Hindi,TCH000043,1-4
+TTB000028,1,A,Thursday,Period 1,Computer,,1-5
+TTB000029,1,A,Thursday,Period 2,Science,,1-8
+TTB000030,1,A,Thursday,Period 3,Social Science,,1-6
+TTB000031,1,A,Thursday,Period 4,Hindi,TCH000199,1-6
+TTB000032,1,A,Thursday,Lunch Break,Lunch,,1-6
+TTB000033,1,A,Thursday,Period 5,English,TCH000411,1-5
+TTB000034,1,A,Thursday,Period 6,Mathematics,TCH000758,1-2
+TTB000035,1,A,Thursday,Period 7,Computer,,1-3
+TTB000036,1,A,Thursday,Period 8,Science,,1-4
+TTB000037,1,A,Friday,Period 1,Mathematics,TCH000734,1-6
+TTB000038,1,A,Friday,Period 2,English,TCH000106,1-4
+TTB000039,1,A,Friday,Period 3,Computer,,1-1
+TTB000040,1,A,Friday,Period 4,Social Science,,1-6
+TTB000041,1,A,Friday,Lunch Break,Lunch,,1-7
+TTB000042,1,A,Friday,Period 5,Science,,1-5
+TTB000043,1,A,Friday,Period 6,Hindi,TCH000052,1-4
+TTB000044,1,A,Friday,Period 7,Mathematics,TCH000961,1-6
+TTB000045,1,A,Friday,Period 8,English,TCH000425,1-8
+TTB000046,1,A,Saturday,Period 1,Mathematics,TCH000316,1-5
+TTB000047,1,A,Saturday,Period 2,English,TCH000887,1-7
+TTB000048,1,A,Saturday,Period 3,Social Science,,1-6
+TTB000049,1,A,Saturday,Period 4,Hindi,TCH000234,1-3
+TTB000050,1,A,Saturday,Lunch Break,Lunch,,1-8
+TTB000051,1,A,Saturday,Period 5,Computer,,1-2
+TTB000052,1,A,Saturday,Period 6,Science,,1-1
+TTB000053,1,A,Saturday,Period 7,Mathematics,TCH000906,1-2
+TTB000054,1,A,Saturday,Period 8,English,TCH000284,1-3
+TTB000055,1,B,Monday,Period 1,Social Science,,1-8
+TTB000056,1,B,Monday,Period 2,Mathematics,TCH000594,1-5
+TTB000057,1,B,Monday,Period 3,Hindi,TCH000629,1-1
+TTB000058,1,B,Monday,Period 4,English,TCH000245,1-5
+TTB000059,1,B,Monday,Lunch Break,Lunch,,1-6
+TTB000060,1,B,Monday,Period 5,Science,,1-2
+TTB000061,1,B,Monday,Period 6,Computer,,1-5
+TTB000062,1,B,Monday,Period 7,Social Science,,1-7
+TTB000063,1,B,Monday,Period 8,Mathematics,TCH000180,1-8
+TTB000064,1,B,Tuesday,Period 1,Science,,1-5
+TTB000065,1,B,Tuesday,Period 2,Computer,,1-4
+TTB000066,1,B,Tuesday,Period 3,Social Science,,1-3
+TTB000067,1,B,Tuesday,Period 4,Hindi,TCH000368,1-3
+TTB000068,1,B,Tuesday,Lunch Break,Lunch,,1-1
+TTB000069,1,B,Tuesday,Period 5,Mathematics,TCH000661,1-6
+TTB000070,1,B,Tuesday,Period 6,English,TCH000977,1-1
+TTB000071,1,B,Tuesday,Period 7,Science,,1-2
+TTB000072,1,B,Tuesday,Period 8,Computer,,1-6
+TTB000073,1,B,Wednesday,Period 1,Social Science,,1-2
+TTB000074,1,B,Wednesday,Period 2,Computer,,1-8
+TTB000075,1,B,Wednesday,Period 3,Science,,1-2
+TTB000076,1,B,Wednesday,Period 4,English,TCH000255,1-3
+TTB000077,1,B,Wednesday,Lunch Break,Lunch,,1-8
+TTB000078,1,B,Wednesday,Period 5,Hindi,TCH000629,1-3
+TTB000079,1,B,Wednesday,Period 6,Mathematics,TCH000329,1-7
+TTB000080,1,B,Wednesday,Period 7,Social Science,,1-4
+TTB000081,1,B,Wednesday,Period 8,Computer,,1-4
+TTB000082,1,B,Thursday,Period 1,English,TCH000895,1-8
+TTB000083,1,B,Thursday,Period 2,Hindi,TCH000135,1-4
+TTB000084,1,B,Thursday,Period 3,Social Science,,1-4
+TTB000085,1,B,Thursday,Period 4,Science,,1-2
+TTB000086,1,B,Thursday,Lunch Break,Lunch,,1-6
+TTB000087,1,B,Thursday,Period 5,Mathematics,TCH000024,1-4
+TTB000088,1,B,Thursday,Period 6,Computer,,1-4
+TTB000089,1,B,Thursday,Period 7,English,TCH000011,1-2
+TTB000090,1,B,Thursday,Period 8,Hindi,TCH000879,1-1
+TTB000091,1,B,Friday,Period 1,Mathematics,TCH000572,1-4
+TTB000092,1,B,Friday,Period 2,Science,,1-5
+TTB000093,1,B,Friday,Period 3,Computer,,1-8
+TTB000094,1,B,Friday,Period 4,Social Science,,1-4
+TTB000095,1,B,Friday,Lunch Break,Lunch,,1-3
+TTB000096,1,B,Friday,Period 5,English,TCH000954,1-4
+TTB000097,1,B,Friday,Period 6,Hindi,TCH000968,1-8
+TTB000098,1,B,Friday,Period 7,Mathematics,TCH000839,1-7
+TTB000099,1,B,Friday,Period 8,Science,,1-4
+TTB000100,1,B,Saturday,Period 1,Social Science,,1-7
+TTB000101,1,B,Saturday,Period 2,Mathematics,TCH000542,1-1
+TTB000102,1,B,Saturday,Period 3,Hindi,TCH000842,1-2
+TTB000103,1,B,Saturday,Period 4,Science,,1-1
+TTB000104,1,B,Saturday,Lunch Break,Lunch,,1-7
+TTB000105,1,B,Saturday,Period 5,Computer,,1-6
+TTB000106,1,B,Saturday,Period 6,English,TCH000239,1-4
+TTB000107,1,B,Saturday,Period 7,Social Science,,1-4
+TTB000108,1,B,Saturday,Period 8,Mathematics,TCH000216,1-8
+TTB000109,1,C,Monday,Period 1,English,TCH000486,1-2
+TTB000110,1,C,Monday,Period 2,Mathematics,TCH000515,1-2
+TTB000111,1,C,Monday,Period 3,Social Science,,1-1
+TTB000112,1,C,Monday,Period 4,Computer,,1-1
+TTB000113,1,C,Monday,Lunch Break,Lunch,,1-2
+TTB000114,1,C,Monday,Period 5,Science,,1-4
+TTB000115,1,C,Monday,Period 6,Hindi,TCH000202,1-7
+TTB000116,1,C,Monday,Period 7,English,TCH000974,1-8
+TTB000117,1,C,Monday,Period 8,Mathematics,TCH000237,1-7
+TTB000118,1,C,Tuesday,Period 1,Mathematics,TCH000329,1-8
+TTB000119,1,C,Tuesday,Period 2,Social Science,,1-5
+TTB000120,1,C,Tuesday,Period 3,Computer,,1-7
+TTB000121,1,C,Tuesday,Period 4,Science,,1-8
+TTB000122,1,C,Tuesday,Lunch Break,Lunch,,1-3
+TTB000123,1,C,Tuesday,Period 5,Hindi,TCH000212,1-5
+TTB000124,1,C,Tuesday,Period 6,English,TCH000437,1-1
+TTB000125,1,C,Tuesday,Period 7,Mathematics,TCH000644,1-1
+TTB000126,1,C,Tuesday,Period 8,Social Science,,1-6
+TTB000127,1,C,Wednesday,Period 1,Hindi,TCH000050,1-2
+TTB000128,1,C,Wednesday,Period 2,Social Science,,1-3
+TTB000129,1,C,Wednesday,Period 3,Mathematics,TCH000109,1-2
+TTB000130,1,C,Wednesday,Period 4,Science,,1-4
+TTB000131,1,C,Wednesday,Lunch Break,Lunch,,1-7
+TTB000132,1,C,Wednesday,Period 5,Computer,,1-2
+TTB000133,1,C,Wednesday,Period 6,English,TCH000486,1-1
+TTB000134,1,C,Wednesday,Period 7,Hindi,TCH000746,1-2
+TTB000135,1,C,Wednesday,Period 8,Social Science,,1-7
+TTB000136,1,C,Thursday,Period 1,Science,,1-6
+TTB000137,1,C,Thursday,Period 2,English,TCH000480,1-5
+TTB000138,1,C,Thursday,Period 3,Hindi,TCH000399,1-3
+TTB000139,1,C,Thursday,Period 4,Mathematics,TCH000727,1-5
+TTB000140,1,C,Thursday,Lunch Break,Lunch,,1-8
+TTB000141,1,C,Thursday,Period 5,Social Science,,1-6
+TTB000142,1,C,Thursday,Period 6,Computer,,1-2
+TTB000143,1,C,Thursday,Period 7,Science,,1-1
+TTB000144,1,C,Thursday,Period 8,English,TCH000933,1-2
+TTB000145,1,C,Friday,Period 1,Computer,,1-3
+TTB000146,1,C,Friday,Period 2,Science,,1-6
+TTB000147,1,C,Friday,Period 3,Mathematics,TCH000931,1-2
+TTB000148,1,C,Friday,Period 4,Hindi,TCH000283,1-6
+TTB000149,1,C,Friday,Lunch Break,Lunch,,1-5
+TTB000150,1,C,Friday,Period 5,Social Science,,1-3
+TTB000151,1,C,Friday,Period 6,English,TCH000895,1-5
+TTB000152,1,C,Friday,Period 7,Computer,,1-1
+TTB000153,1,C,Friday,Period 8,Science,,1-5
+TTB000154,1,C,Saturday,Period 1,Mathematics,TCH000949,1-2
+TTB000155,1,C,Saturday,Period 2,Social Science,,1-3
+TTB000156,1,C,Saturday,Period 3,Science,,1-5
+TTB000157,1,C,Saturday,Period 4,Hindi,TCH000309,1-4
+TTB000158,1,C,Saturday,Lunch Break,Lunch,,1-6
+TTB000159,1,C,Saturday,Period 5,English,TCH000410,1-5
+TTB000160,1,C,Saturday,Period 6,Computer,,1-8
+TTB000161,1,C,Saturday,Period 7,Mathematics,TCH000320,1-1
+TTB000162,1,C,Saturday,Period 8,Social Science,,1-2
+TTB000163,1,D,Monday,Period 1,Hindi,TCH000337,1-3
+TTB000164,1,D,Monday,Period 2,Social Science,,1-5
+TTB000165,1,D,Monday,Period 3,English,TCH000300,1-8
+TTB000166,1,D,Monday,Period 4,Mathematics,TCH000614,1-7
+TTB000167,1,D,Monday,Lunch Break,Lunch,,1-1
+TTB000168,1,D,Monday,Period 5,Science,,1-2
+TTB000169,1,D,Monday,Period 6,Computer,,1-2
+TTB000170,1,D,Monday,Period 7,Hindi,TCH000851,1-3
+TTB000171,1,D,Monday,Period 8,Social Science,,1-1
+TTB000172,1,D,Tuesday,Period 1,Computer,,1-1
+TTB000173,1,D,Tuesday,Period 2,English,TCH000656,1-6
+TTB000174,1,D,Tuesday,Period 3,Science,,1-1
+TTB000175,1,D,Tuesday,Period 4,Hindi,TCH000361,1-4
+TTB000176,1,D,Tuesday,Lunch Break,Lunch,,1-4
+TTB000177,1,D,Tuesday,Period 5,Social Science,,1-2
+TTB000178,1,D,Tuesday,Period 6,Mathematics,TCH000406,1-7
+TTB000179,1,D,Tuesday,Period 7,Computer,,1-3
+TTB000180,1,D,Tuesday,Period 8,English,TCH000472,1-3
+TTB000181,1,D,Wednesday,Period 1,Mathematics,TCH000824,1-7
+TTB000182,1,D,Wednesday,Period 2,Computer,,1-4
+TTB000183,1,D,Wednesday,Period 3,Social Science,,1-5
+TTB000184,1,D,Wednesday,Period 4,English,TCH000290,1-2
+TTB000185,1,D,Wednesday,Lunch Break,Lunch,,1-7
+TTB000186,1,D,Wednesday,Period 5,Science,,1-1
+TTB000187,1,D,Wednesday,Period 6,Hindi,TCH000527,1-4
+TTB000188,1,D,Wednesday,Period 7,Mathematics,TCH000217,1-8
+TTB000189,1,D,Wednesday,Period 8,Computer,,1-6
+TTB000190,1,D,Thursday,Period 1,Science,,1-7
+TTB000191,1,D,Thursday,Period 2,Computer,,1-6
+TTB000192,1,D,Thursday,Period 3,English,TCH000600,1-2
+TTB000193,1,D,Thursday,Period 4,Social Science,,1-5
+TTB000194,1,D,Thursday,Lunch Break,Lunch,,1-6
+TTB000195,1,D,Thursday,Period 5,Hindi,TCH000801,1-7
+TTB000196,1,D,Thursday,Period 6,Mathematics,TCH000731,1-6
+TTB000197,1,D,Thursday,Period 7,Science,,1-1
+TTB000198,1,D,Thursday,Period 8,Computer,,1-2
+TTB000199,1,D,Friday,Period 1,Social Science,,1-7
+TTB000200,1,D,Friday,Period 2,Science,,1-6
+TTB000201,1,D,Friday,Period 3,English,TCH000659,1-7
+TTB000202,1,D,Friday,Period 4,Computer,,1-2
+TTB000203,1,D,Friday,Lunch Break,Lunch,,1-7
+TTB000204,1,D,Friday,Period 5,Hindi,TCH000655,1-4
+TTB000205,1,D,Friday,Period 6,Mathematics,TCH000320,1-1
+TTB000206,1,D,Friday,Period 7,Social Science,,1-7
+TTB000207,1,D,Friday,Period 8,Science,,1-1
+TTB000208,1,D,Saturday,Period 1,English,TCH000132,1-6
+TTB000209,1,D,Saturday,Period 2,Mathematics,TCH000682,1-6
+TTB000210,1,D,Saturday,Period 3,Science,,1-2
+TTB000211,1,D,Saturday,Period 4,Hindi,TCH000899,1-5
+TTB000212,1,D,Saturday,Lunch Break,Lunch,,1-5
+TTB000213,1,D,Saturday,Period 5,Computer,,1-7
+TTB000214,1,D,Saturday,Period 6,Social Science,,1-6
+TTB000215,1,D,Saturday,Period 7,English,TCH000814,1-5
+TTB000216,1,D,Saturday,Period 8,Mathematics,TCH000614,1-3
+TTB000217,2,A,Monday,Period 1,Computer,,2-5
+TTB000218,2,A,Monday,Period 2,English,TCH000814,2-1
+TTB000219,2,A,Monday,Period 3,Mathematics,TCH000370,2-5
+TTB000220,2,A,Monday,Period 4,Social Science,,2-4
+TTB000221,2,A,Monday,Lunch Break,Lunch,,2-7
+TTB000222,2,A,Monday,Period 5,Science,,2-6
+TTB000223,2,A,Monday,Period 6,Hindi,TCH000520,2-8
+TTB000224,2,A,Monday,Period 7,Computer,,2-8
+TTB000225,2,A,Monday,Period 8,English,TCH000425,2-8
+TTB000226,2,A,Tuesday,Period 1,Science,,2-2
+TTB000227,2,A,Tuesday,Period 2,Mathematics,TCH000853,2-4
+TTB000228,2,A,Tuesday,Period 3,Social Science,,2-5
+TTB000229,2,A,Tuesday,Period 4,English,TCH000450,2-4
+TTB000230,2,A,Tuesday,Lunch Break,Lunch,,2-3
+TTB000231,2,A,Tuesday,Period 5,Hindi,TCH000027,2-1
+TTB000232,2,A,Tuesday,Period 6,Computer,,2-4
+TTB000233,2,A,Tuesday,Period 7,Science,,2-8
+TTB000234,2,A,Tuesday,Period 8,Mathematics,TCH000669,2-2
+TTB000235,2,A,Wednesday,Period 1,English,TCH000984,2-7
+TTB000236,2,A,Wednesday,Period 2,Social Science,,2-4
+TTB000237,2,A,Wednesday,Period 3,Mathematics,TCH000168,2-1
+TTB000238,2,A,Wednesday,Period 4,Hindi,TCH000918,2-2
+TTB000239,2,A,Wednesday,Lunch Break,Lunch,,2-7
+TTB000240,2,A,Wednesday,Period 5,Computer,,2-4
+TTB000241,2,A,Wednesday,Period 6,Science,,2-3
+TTB000242,2,A,Wednesday,Period 7,English,TCH000940,2-1
+TTB000243,2,A,Wednesday,Period 8,Social Science,,2-4
+TTB000244,2,A,Thursday,Period 1,Computer,,2-8
+TTB000245,2,A,Thursday,Period 2,Mathematics,TCH000669,2-7
+TTB000246,2,A,Thursday,Period 3,Social Science,,2-8
+TTB000247,2,A,Thursday,Period 4,Hindi,TCH000199,2-8
+TTB000248,2,A,Thursday,Lunch Break,Lunch,,2-8
+TTB000249,2,A,Thursday,Period 5,Science,,2-5
+TTB000250,2,A,Thursday,Period 6,English,TCH000486,2-5
+TTB000251,2,A,Thursday,Period 7,Computer,,2-8
+TTB000252,2,A,Thursday,Period 8,Mathematics,TCH000684,2-4
+TTB000253,2,A,Friday,Period 1,Social Science,,2-4
+TTB000254,2,A,Friday,Period 2,Hindi,TCH000299,2-6
+TTB000255,2,A,Friday,Period 3,Computer,,2-6
+TTB000256,2,A,Friday,Period 4,English,TCH000147,2-3
+TTB000257,2,A,Friday,Lunch Break,Lunch,,2-3
+TTB000258,2,A,Friday,Period 5,Science,,2-4
+TTB000259,2,A,Friday,Period 6,Mathematics,TCH000446,2-3
+TTB000260,2,A,Friday,Period 7,Social Science,,2-4
+TTB000261,2,A,Friday,Period 8,Hindi,TCH000052,2-7
+TTB000262,2,A,Saturday,Period 1,Social Science,,2-4
+TTB000263,2,A,Saturday,Period 2,English,TCH000859,2-7
+TTB000264,2,A,Saturday,Period 3,Hindi,TCH000926,2-1
+TTB000265,2,A,Saturday,Period 4,Computer,,2-7
+TTB000266,2,A,Saturday,Lunch Break,Lunch,,2-8
+TTB000267,2,A,Saturday,Period 5,Mathematics,TCH000008,2-6
+TTB000268,2,A,Saturday,Period 6,Science,,2-5
+TTB000269,2,A,Saturday,Period 7,Social Science,,2-7
+TTB000270,2,A,Saturday,Period 8,English,TCH000859,2-4
+TTB000271,2,B,Monday,Period 1,English,TCH000070,2-7
+TTB000272,2,B,Monday,Period 2,Computer,,2-6
+TTB000273,2,B,Monday,Period 3,Social Science,,2-7
+TTB000274,2,B,Monday,Period 4,Mathematics,TCH000770,2-3
+TTB000275,2,B,Monday,Lunch Break,Lunch,,2-8
+TTB000276,2,B,Monday,Period 5,Hindi,TCH000162,2-1
+TTB000277,2,B,Monday,Period 6,Science,,2-7
+TTB000278,2,B,Monday,Period 7,English,TCH000059,2-2
+TTB000279,2,B,Monday,Period 8,Computer,,2-7
+TTB000280,2,B,Tuesday,Period 1,Mathematics,TCH000436,2-6
+TTB000281,2,B,Tuesday,Period 2,Social Science,,2-4
+TTB000282,2,B,Tuesday,Period 3,English,TCH000923,2-6
+TTB000283,2,B,Tuesday,Period 4,Computer,,2-6
+TTB000284,2,B,Tuesday,Lunch Break,Lunch,,2-7
+TTB000285,2,B,Tuesday,Period 5,Science,,2-5
+TTB000286,2,B,Tuesday,Period 6,Hindi,TCH000918,2-7
+TTB000287,2,B,Tuesday,Period 7,Mathematics,TCH000320,2-2
+TTB000288,2,B,Tuesday,Period 8,Social Science,,2-8
+TTB000289,2,B,Wednesday,Period 1,Mathematics,TCH000702,2-2
+TTB000290,2,B,Wednesday,Period 2,Science,,2-1
+TTB000291,2,B,Wednesday,Period 3,Hindi,TCH000918,2-1
+TTB000292,2,B,Wednesday,Period 4,Computer,,2-4
+TTB000293,2,B,Wednesday,Lunch Break,Lunch,,2-4
+TTB000294,2,B,Wednesday,Period 5,Social Science,,2-1
+TTB000295,2,B,Wednesday,Period 6,English,TCH000284,2-4
+TTB000296,2,B,Wednesday,Period 7,Mathematics,TCH000163,2-8
+TTB000297,2,B,Wednesday,Period 8,Science,,2-2
+TTB000298,2,B,Thursday,Period 1,English,TCH000766,2-3
+TTB000299,2,B,Thursday,Period 2,Computer,,2-2
+TTB000300,2,B,Thursday,Period 3,Mathematics,TCH000823,2-3
+TTB000301,2,B,Thursday,Period 4,Science,,2-5
+TTB000302,2,B,Thursday,Lunch Break,Lunch,,2-2
+TTB000303,2,B,Thursday,Period 5,Hindi,TCH000663,2-1
+TTB000304,2,B,Thursday,Period 6,Social Science,,2-5
+TTB000305,2,B,Thursday,Period 7,English,TCH000783,2-7
+TTB000306,2,B,Thursday,Period 8,Computer,,2-4
+TTB000307,2,B,Friday,Period 1,Mathematics,TCH000902,2-2
+TTB000308,2,B,Friday,Period 2,Science,,2-1
+TTB000309,2,B,Friday,Period 3,Computer,,2-6
+TTB000310,2,B,Friday,Period 4,Hindi,TCH000618,2-7
+TTB000311,2,B,Friday,Lunch Break,Lunch,,2-6
+TTB000312,2,B,Friday,Period 5,Social Science,,2-2
+TTB000313,2,B,Friday,Period 6,English,TCH000999,2-6
+TTB000314,2,B,Friday,Period 7,Mathematics,TCH000021,2-7
+TTB000315,2,B,Friday,Period 8,Science,,2-8
+TTB000316,2,B,Saturday,Period 1,Computer,,2-3
+TTB000317,2,B,Saturday,Period 2,Hindi,TCH000459,2-3
+TTB000318,2,B,Saturday,Period 3,Social Science,,2-5
+TTB000319,2,B,Saturday,Period 4,Mathematics,TCH000669,2-8
+TTB000320,2,B,Saturday,Lunch Break,Lunch,,2-8
+TTB000321,2,B,Saturday,Period 5,Science,,2-7
+TTB000322,2,B,Saturday,Period 6,English,TCH000581,2-6
+TTB000323,2,B,Saturday,Period 7,Computer,,2-4
+TTB000324,2,B,Saturday,Period 8,Hindi,TCH000075,2-5
+TTB000325,2,C,Monday,Period 1,English,TCH000697,2-1
+TTB000326,2,C,Monday,Period 2,Social Science,,2-8
+TTB000327,2,C,Monday,Period 3,Mathematics,TCH000902,2-6
+TTB000328,2,C,Monday,Period 4,Computer,,2-3
+TTB000329,2,C,Monday,Lunch Break,Lunch,,2-8
+TTB000330,2,C,Monday,Period 5,Hindi,TCH000233,2-6
+TTB000331,2,C,Monday,Period 6,Science,,2-5
+TTB000332,2,C,Monday,Period 7,English,TCH000730,2-5
+TTB000333,2,C,Monday,Period 8,Social Science,,2-5
+TTB000334,2,C,Tuesday,Period 1,Science,,2-7
+TTB000335,2,C,Tuesday,Period 2,Mathematics,TCH000567,2-4
+TTB000336,2,C,Tuesday,Period 3,Computer,,2-8
+TTB000337,2,C,Tuesday,Period 4,Hindi,TCH000801,2-8
+TTB000338,2,C,Tuesday,Lunch Break,Lunch,,2-8
+TTB000339,2,C,Tuesday,Period 5,English,TCH000045,2-2
+TTB000340,2,C,Tuesday,Period 6,Social Science,,2-5
+TTB000341,2,C,Tuesday,Period 7,Science,,2-4
+TTB000342,2,C,Tuesday,Period 8,Mathematics,TCH000458,2-4
+TTB000343,2,C,Wednesday,Period 1,English,TCH000868,2-6
+TTB000344,2,C,Wednesday,Period 2,Science,,2-6
+TTB000345,2,C,Wednesday,Period 3,Hindi,TCH000867,2-8
+TTB000346,2,C,Wednesday,Period 4,Computer,,2-5
+TTB000347,2,C,Wednesday,Lunch Break,Lunch,,2-5
+TTB000348,2,C,Wednesday,Period 5,Social Science,,2-5
+TTB000349,2,C,Wednesday,Period 6,Mathematics,TCH000261,2-2
+TTB000350,2,C,Wednesday,Period 7,English,TCH000386,2-6
+TTB000351,2,C,Wednesday,Period 8,Science,,2-2
+TTB000352,2,C,Thursday,Period 1,Science,,2-8
+TTB000353,2,C,Thursday,Period 2,Mathematics,TCH000347,2-5
+TTB000354,2,C,Thursday,Period 3,English,TCH000209,2-4
+TTB000355,2,C,Thursday,Period 4,Hindi,TCH000310,2-4
+TTB000356,2,C,Thursday,Lunch Break,Lunch,,2-6
+TTB000357,2,C,Thursday,Period 5,Social Science,,2-3
+TTB000358,2,C,Thursday,Period 6,Computer,,2-5
+TTB000359,2,C,Thursday,Period 7,Science,,2-1
+TTB000360,2,C,Thursday,Period 8,Mathematics,TCH000760,2-3
+TTB000361,2,C,Friday,Period 1,Science,,2-3
+TTB000362,2,C,Friday,Period 2,Hindi,TCH000767,2-8
+TTB000363,2,C,Friday,Period 3,Computer,,2-2
+TTB000364,2,C,Friday,Period 4,Social Science,,2-1
+TTB000365,2,C,Friday,Lunch Break,Lunch,,2-5
+TTB000366,2,C,Friday,Period 5,English,TCH000945,2-8
+TTB000367,2,C,Friday,Period 6,Mathematics,TCH000515,2-6
+TTB000368,2,C,Friday,Period 7,Science,,2-3
+TTB000369,2,C,Friday,Period 8,Hindi,TCH000047,2-5
+TTB000370,2,C,Saturday,Period 1,Computer,,2-2
+TTB000371,2,C,Saturday,Period 2,Mathematics,TCH000638,2-1
+TTB000372,2,C,Saturday,Period 3,Hindi,TCH000185,2-3
+TTB000373,2,C,Saturday,Period 4,Social Science,,2-5
+TTB000374,2,C,Saturday,Lunch Break,Lunch,,2-2
+TTB000375,2,C,Saturday,Period 5,English,TCH000486,2-2
+TTB000376,2,C,Saturday,Period 6,Science,,2-7
+TTB000377,2,C,Saturday,Period 7,Computer,,2-4
+TTB000378,2,C,Saturday,Period 8,Mathematics,TCH000823,2-7
+TTB000379,2,D,Monday,Period 1,English,TCH000656,2-1
+TTB000380,2,D,Monday,Period 2,Hindi,TCH000726,2-2
+TTB000381,2,D,Monday,Period 3,Social Science,,2-4
+TTB000382,2,D,Monday,Period 4,Mathematics,TCH000684,2-4
+TTB000383,2,D,Monday,Lunch Break,Lunch,,2-5
+TTB000384,2,D,Monday,Period 5,Computer,,2-2
+TTB000385,2,D,Monday,Period 6,Science,,2-3
+TTB000386,2,D,Monday,Period 7,English,TCH000480,2-3
+TTB000387,2,D,Monday,Period 8,Hindi,TCH000629,2-2
+TTB000388,2,D,Tuesday,Period 1,Social Science,,2-5
+TTB000389,2,D,Tuesday,Period 2,Mathematics,TCH000040,2-4
+TTB000390,2,D,Tuesday,Period 3,Computer,,2-5
+TTB000391,2,D,Tuesday,Period 4,Science,,2-5
+TTB000392,2,D,Tuesday,Lunch Break,Lunch,,2-8
+TTB000393,2,D,Tuesday,Period 5,English,TCH000142,2-4
+TTB000394,2,D,Tuesday,Period 6,Hindi,TCH000294,2-4
+TTB000395,2,D,Tuesday,Period 7,Social Science,,2-7
+TTB000396,2,D,Tuesday,Period 8,Mathematics,TCH000146,2-4
+TTB000397,2,D,Wednesday,Period 1,Social Science,,2-1
+TTB000398,2,D,Wednesday,Period 2,Science,,2-3
+TTB000399,2,D,Wednesday,Period 3,English,TCH000656,2-5
+TTB000400,2,D,Wednesday,Period 4,Mathematics,TCH000515,2-2
+TTB000401,2,D,Wednesday,Lunch Break,Lunch,,2-8
+TTB000402,2,D,Wednesday,Period 5,Hindi,TCH000851,2-5
+TTB000403,2,D,Wednesday,Period 6,Computer,,2-7
+TTB000404,2,D,Wednesday,Period 7,Social Science,,2-5
+TTB000405,2,D,Wednesday,Period 8,Science,,2-8
+TTB000406,2,D,Thursday,Period 1,Computer,,2-5
+TTB000407,2,D,Thursday,Period 2,Mathematics,TCH000033,2-2
+TTB000408,2,D,Thursday,Period 3,Hindi,TCH000266,2-1
+TTB000409,2,D,Thursday,Period 4,Social Science,,2-5
+TTB000410,2,D,Thursday,Lunch Break,Lunch,,2-1
+TTB000411,2,D,Thursday,Period 5,English,TCH000323,2-8
+TTB000412,2,D,Thursday,Period 6,Science,,2-8
+TTB000413,2,D,Thursday,Period 7,Computer,,2-5
+TTB000414,2,D,Thursday,Period 8,Mathematics,TCH000214,2-7
+TTB000415,2,D,Friday,Period 1,Social Science,,2-7
+TTB000416,2,D,Friday,Period 2,Mathematics,TCH000390,2-6
+TTB000417,2,D,Friday,Period 3,Hindi,TCH000817,2-2
+TTB000418,2,D,Friday,Period 4,English,TCH000300,2-6
+TTB000419,2,D,Friday,Lunch Break,Lunch,,2-7
+TTB000420,2,D,Friday,Period 5,Science,,2-8
+TTB000421,2,D,Friday,Period 6,Computer,,2-5
+TTB000422,2,D,Friday,Period 7,Social Science,,2-7
+TTB000423,2,D,Friday,Period 8,Mathematics,TCH000853,2-1
+TTB000424,2,D,Saturday,Period 1,Social Science,,2-2
+TTB000425,2,D,Saturday,Period 2,Computer,,2-7
+TTB000426,2,D,Saturday,Period 3,Hindi,TCH000575,2-1
+TTB000427,2,D,Saturday,Period 4,Mathematics,TCH000719,2-8
+TTB000428,2,D,Saturday,Lunch Break,Lunch,,2-7
+TTB000429,2,D,Saturday,Period 5,English,TCH000098,2-4
+TTB000430,2,D,Saturday,Period 6,Science,,2-6
+TTB000431,2,D,Saturday,Period 7,Social Science,,2-8
+TTB000432,2,D,Saturday,Period 8,Computer,,2-8
+TTB000433,3,A,Monday,Period 1,Social Science,,3-5
+TTB000434,3,A,Monday,Period 2,Computer,,3-8
+TTB000435,3,A,Monday,Period 3,Science,,3-8
+TTB000436,3,A,Monday,Period 4,Mathematics,TCH000158,3-1
+TTB000437,3,A,Monday,Lunch Break,Lunch,,3-4
+TTB000438,3,A,Monday,Period 5,Hindi,TCH000879,3-3
+TTB000439,3,A,Monday,Period 6,English,TCH000657,3-1
+TTB000440,3,A,Monday,Period 7,Social Science,,3-7
+TTB000441,3,A,Monday,Period 8,Computer,,3-2
+TTB000442,3,A,Tuesday,Period 1,Computer,,3-8
+TTB000443,3,A,Tuesday,Period 2,Mathematics,TCH000966,3-5
+TTB000444,3,A,Tuesday,Period 3,Social Science,,3-5
+TTB000445,3,A,Tuesday,Period 4,Science,,3-7
+TTB000446,3,A,Tuesday,Lunch Break,Lunch,,3-8
+TTB000447,3,A,Tuesday,Period 5,English,TCH000945,3-4
+TTB000448,3,A,Tuesday,Period 6,Hindi,TCH000516,3-3
+TTB000449,3,A,Tuesday,Period 7,Computer,,3-7
+TTB000450,3,A,Tuesday,Period 8,Mathematics,TCH000216,3-3
+TTB000451,3,A,Wednesday,Period 1,Computer,,3-1
+TTB000452,3,A,Wednesday,Period 2,Social Science,,3-5
+TTB000453,3,A,Wednesday,Period 3,Hindi,TCH000899,3-5
+TTB000454,3,A,Wednesday,Period 4,Science,,3-8
+TTB000455,3,A,Wednesday,Lunch Break,Lunch,,3-3
+TTB000456,3,A,Wednesday,Period 5,Mathematics,TCH000526,3-8
+TTB000457,3,A,Wednesday,Period 6,English,TCH000735,3-6
+TTB000458,3,A,Wednesday,Period 7,Computer,,3-7
+TTB000459,3,A,Wednesday,Period 8,Social Science,,3-8
+TTB000460,3,A,Thursday,Period 1,English,TCH000467,3-7
+TTB000461,3,A,Thursday,Period 2,Science,,3-1
+TTB000462,3,A,Thursday,Period 3,Computer,,3-6
+TTB000463,3,A,Thursday,Period 4,Social Science,,3-8
+TTB000464,3,A,Thursday,Lunch Break,Lunch,,3-7
+TTB000465,3,A,Thursday,Period 5,Hindi,TCH000396,3-3
+TTB000466,3,A,Thursday,Period 6,Mathematics,TCH000569,3-1
+TTB000467,3,A,Thursday,Period 7,English,TCH000255,3-6
+TTB000468,3,A,Thursday,Period 8,Science,,3-2
+TTB000469,3,A,Friday,Period 1,Hindi,TCH000427,3-3
+TTB000470,3,A,Friday,Period 2,Mathematics,TCH000112,3-8
+TTB000471,3,A,Friday,Period 3,Social Science,,3-5
+TTB000472,3,A,Friday,Period 4,Computer,,3-6
+TTB000473,3,A,Friday,Lunch Break,Lunch,,3-7
+TTB000474,3,A,Friday,Period 5,English,TCH000147,3-6
+TTB000475,3,A,Friday,Period 6,Science,,3-7
+TTB000476,3,A,Friday,Period 7,Hindi,TCH000326,3-8
+TTB000477,3,A,Friday,Period 8,Mathematics,TCH000930,3-1
+TTB000478,3,A,Saturday,Period 1,Computer,,3-4
+TTB000479,3,A,Saturday,Period 2,Science,,3-2
+TTB000480,3,A,Saturday,Period 3,Mathematics,TCH000504,3-2
+TTB000481,3,A,Saturday,Period 4,Hindi,TCH000920,3-2
+TTB000482,3,A,Saturday,Lunch Break,Lunch,,3-8
+TTB000483,3,A,Saturday,Period 5,English,TCH000306,3-5
+TTB000484,3,A,Saturday,Period 6,Social Science,,3-1
+TTB000485,3,A,Saturday,Period 7,Computer,,3-1
+TTB000486,3,A,Saturday,Period 8,Science,,3-6
+TTB000487,3,B,Monday,Period 1,Computer,,3-3
+TTB000488,3,B,Monday,Period 2,Science,,3-4
+TTB000489,3,B,Monday,Period 3,Hindi,TCH000606,3-7
+TTB000490,3,B,Monday,Period 4,Social Science,,3-3
+TTB000491,3,B,Monday,Lunch Break,Lunch,,3-3
+TTB000492,3,B,Monday,Period 5,Mathematics,TCH000205,3-2
+TTB000493,3,B,Monday,Period 6,English,TCH000784,3-4
+TTB000494,3,B,Monday,Period 7,Computer,,3-8
+TTB000495,3,B,Monday,Period 8,Science,,3-3
+TTB000496,3,B,Tuesday,Period 1,English,TCH000031,3-8
+TTB000497,3,B,Tuesday,Period 2,Social Science,,3-5
+TTB000498,3,B,Tuesday,Period 3,Computer,,3-3
+TTB000499,3,B,Tuesday,Period 4,Mathematics,TCH000112,3-8
+TTB000500,3,B,Tuesday,Lunch Break,Lunch,,3-6
+TTB000501,3,B,Tuesday,Period 5,Science,,3-5
+TTB000502,3,B,Tuesday,Period 6,Hindi,TCH000767,3-7
+TTB000503,3,B,Tuesday,Period 7,English,TCH000517,3-8
+TTB000504,3,B,Tuesday,Period 8,Social Science,,3-5
+TTB000505,3,B,Wednesday,Period 1,Computer,,3-7
+TTB000506,3,B,Wednesday,Period 2,Mathematics,TCH000638,3-6
+TTB000507,3,B,Wednesday,Period 3,English,TCH000632,3-5
+TTB000508,3,B,Wednesday,Period 4,Social Science,,3-1
+TTB000509,3,B,Wednesday,Lunch Break,Lunch,,3-7
+TTB000510,3,B,Wednesday,Period 5,Science,,3-5
+TTB000511,3,B,Wednesday,Period 6,Hindi,TCH000002,3-1
+TTB000512,3,B,Wednesday,Period 7,Computer,,3-8
+TTB000513,3,B,Wednesday,Period 8,Mathematics,TCH000865,3-5
+TTB000514,3,B,Thursday,Period 1,Computer,,3-5
+TTB000515,3,B,Thursday,Period 2,Science,,3-3
+TTB000516,3,B,Thursday,Period 3,English,TCH000182,3-1
+TTB000517,3,B,Thursday,Period 4,Mathematics,TCH000374,3-8
+TTB000518,3,B,Thursday,Lunch Break,Lunch,,3-1
+TTB000519,3,B,Thursday,Period 5,Social Science,,3-6
+TTB000520,3,B,Thursday,Period 6,Hindi,TCH000901,3-3
+TTB000521,3,B,Thursday,Period 7,Computer,,3-2
+TTB000522,3,B,Thursday,Period 8,Science,,3-5
+TTB000523,3,B,Friday,Period 1,Social Science,,3-6
+TTB000524,3,B,Friday,Period 2,Computer,,3-5
+TTB000525,3,B,Friday,Period 3,English,TCH000306,3-5
+TTB000526,3,B,Friday,Period 4,Hindi,TCH000529,3-5
+TTB000527,3,B,Friday,Lunch Break,Lunch,,3-6
+TTB000528,3,B,Friday,Period 5,Science,,3-2
+TTB000529,3,B,Friday,Period 6,Mathematics,TCH000542,3-2
+TTB000530,3,B,Friday,Period 7,Social Science,,3-3
+TTB000531,3,B,Friday,Period 8,Computer,,3-4
+TTB000532,3,B,Saturday,Period 1,Social Science,,3-1
+TTB000533,3,B,Saturday,Period 2,Hindi,TCH000294,3-2
+TTB000534,3,B,Saturday,Period 3,English,TCH000923,3-6
+TTB000535,3,B,Saturday,Period 4,Mathematics,TCH000731,3-5
+TTB000536,3,B,Saturday,Lunch Break,Lunch,,3-7
+TTB000537,3,B,Saturday,Period 5,Science,,3-6
+TTB000538,3,B,Saturday,Period 6,Computer,,3-2
+TTB000539,3,B,Saturday,Period 7,Social Science,,3-4
+TTB000540,3,B,Saturday,Period 8,Hindi,TCH000527,3-1
+TTB000541,3,C,Monday,Period 1,Hindi,TCH000801,3-2
+TTB000542,3,C,Monday,Period 2,English,TCH000940,3-5
+TTB000543,3,C,Monday,Period 3,Science,,3-7
+TTB000544,3,C,Monday,Period 4,Mathematics,TCH000146,3-3
+TTB000545,3,C,Monday,Lunch Break,Lunch,,3-1
+TTB000546,3,C,Monday,Period 5,Computer,,3-1
+TTB000547,3,C,Monday,Period 6,Social Science,,3-5
+TTB000548,3,C,Monday,Period 7,Hindi,TCH000537,3-2
+TTB000549,3,C,Monday,Period 8,English,TCH000182,3-4
+TTB000550,3,C,Tuesday,Period 1,English,TCH000859,3-3
+TTB000551,3,C,Tuesday,Period 2,Mathematics,TCH000949,3-7
+TTB000552,3,C,Tuesday,Period 3,Computer,,3-2
+TTB000553,3,C,Tuesday,Period 4,Science,,3-8
+TTB000554,3,C,Tuesday,Lunch Break,Lunch,,3-7
+TTB000555,3,C,Tuesday,Period 5,Hindi,TCH000308,3-1
+TTB000556,3,C,Tuesday,Period 6,Social Science,,3-6
+TTB000557,3,C,Tuesday,Period 7,English,TCH000437,3-8
+TTB000558,3,C,Tuesday,Period 8,Mathematics,TCH000515,3-4
+TTB000559,3,C,Wednesday,Period 1,Social Science,,3-1
+TTB000560,3,C,Wednesday,Period 2,Hindi,TCH000399,3-5
+TTB000561,3,C,Wednesday,Period 3,Science,,3-4
+TTB000562,3,C,Wednesday,Period 4,Computer,,3-2
+TTB000563,3,C,Wednesday,Lunch Break,Lunch,,3-8
+TTB000564,3,C,Wednesday,Period 5,English,TCH000177,3-4
+TTB000565,3,C,Wednesday,Period 6,Mathematics,TCH000699,3-1
+TTB000566,3,C,Wednesday,Period 7,Social Science,,3-1
+TTB000567,3,C,Wednesday,Period 8,Hindi,TCH000968,3-6
+TTB000568,3,C,Thursday,Period 1,Science,,3-4
+TTB000569,3,C,Thursday,Period 2,Mathematics,TCH000853,3-4
+TTB000570,3,C,Thursday,Period 3,English,TCH000675,3-3
+TTB000571,3,C,Thursday,Period 4,Social Science,,3-1
+TTB000572,3,C,Thursday,Lunch Break,Lunch,,3-5
+TTB000573,3,C,Thursday,Period 5,Computer,,3-3
+TTB000574,3,C,Thursday,Period 6,Hindi,TCH000162,3-5
+TTB000575,3,C,Thursday,Period 7,Science,,3-3
+TTB000576,3,C,Thursday,Period 8,Mathematics,TCH000146,3-1
+TTB000577,3,C,Friday,Period 1,Science,,3-1
+TTB000578,3,C,Friday,Period 2,Computer,,3-3
+TTB000579,3,C,Friday,Period 3,Social Science,,3-5
+TTB000580,3,C,Friday,Period 4,Mathematics,TCH000058,3-3
+TTB000581,3,C,Friday,Lunch Break,Lunch,,3-7
+TTB000582,3,C,Friday,Period 5,English,TCH000245,3-2
+TTB000583,3,C,Friday,Period 6,Hindi,TCH000527,3-8
+TTB000584,3,C,Friday,Period 7,Science,,3-6
+TTB000585,3,C,Friday,Period 8,Computer,,3-2
+TTB000586,3,C,Saturday,Period 1,Computer,,3-5
+TTB000587,3,C,Saturday,Period 2,English,TCH000933,3-1
+TTB000588,3,C,Saturday,Period 3,Mathematics,TCH000074,3-8
+TTB000589,3,C,Saturday,Period 4,Hindi,TCH000407,3-7
+TTB000590,3,C,Saturday,Lunch Break,Lunch,,3-2
+TTB000591,3,C,Saturday,Period 5,Social Science,,3-8
+TTB000592,3,C,Saturday,Period 6,Science,,3-8
+TTB000593,3,C,Saturday,Period 7,Computer,,3-2
+TTB000594,3,C,Saturday,Period 8,English,TCH000147,3-6
+TTB000595,3,D,Monday,Period 1,Mathematics,TCH000682,3-6
+TTB000596,3,D,Monday,Period 2,Computer,,3-7
+TTB000597,3,D,Monday,Period 3,Science,,3-5
+TTB000598,3,D,Monday,Period 4,English,TCH000923,3-7
+TTB000599,3,D,Monday,Lunch Break,Lunch,,3-2
+TTB000600,3,D,Monday,Period 5,Hindi,TCH000987,3-2
+TTB000601,3,D,Monday,Period 6,Social Science,,3-4
+TTB000602,3,D,Monday,Period 7,Mathematics,TCH000504,3-8
+TTB000603,3,D,Monday,Period 8,Computer,,3-4
+TTB000604,3,D,Tuesday,Period 1,English,TCH000182,3-6
+TTB000605,3,D,Tuesday,Period 2,Social Science,,3-7
+TTB000606,3,D,Tuesday,Period 3,Hindi,TCH000326,3-5
+TTB000607,3,D,Tuesday,Period 4,Computer,,3-6
+TTB000608,3,D,Tuesday,Lunch Break,Lunch,,3-3
+TTB000609,3,D,Tuesday,Period 5,Mathematics,TCH000734,3-8
+TTB000610,3,D,Tuesday,Period 6,Science,,3-2
+TTB000611,3,D,Tuesday,Period 7,English,TCH000177,3-2
+TTB000612,3,D,Tuesday,Period 8,Social Science,,3-2
+TTB000613,3,D,Wednesday,Period 1,Hindi,TCH000676,3-6
+TTB000614,3,D,Wednesday,Period 2,Computer,,3-2
+TTB000615,3,D,Wednesday,Period 3,Social Science,,3-7
+TTB000616,3,D,Wednesday,Period 4,Mathematics,TCH000406,3-7
+TTB000617,3,D,Wednesday,Lunch Break,Lunch,,3-1
+TTB000618,3,D,Wednesday,Period 5,English,TCH000609,3-5
+TTB000619,3,D,Wednesday,Period 6,Science,,3-6
+TTB000620,3,D,Wednesday,Period 7,Hindi,TCH000111,3-4
+TTB000621,3,D,Wednesday,Period 8,Computer,,3-3
+TTB000622,3,D,Thursday,Period 1,Mathematics,TCH000902,3-6
+TTB000623,3,D,Thursday,Period 2,Social Science,,3-2
+TTB000624,3,D,Thursday,Period 3,English,TCH000600,3-4
+TTB000625,3,D,Thursday,Period 4,Hindi,TCH000451,3-1
+TTB000626,3,D,Thursday,Lunch Break,Lunch,,3-5
+TTB000627,3,D,Thursday,Period 5,Science,,3-1
+TTB000628,3,D,Thursday,Period 6,Computer,,3-3
+TTB000629,3,D,Thursday,Period 7,Mathematics,TCH000345,3-5
+TTB000630,3,D,Thursday,Period 8,Social Science,,3-6
+TTB000631,3,D,Friday,Period 1,Computer,,3-2
+TTB000632,3,D,Friday,Period 2,Science,,3-3
+TTB000633,3,D,Friday,Period 3,Social Science,,3-1
+TTB000634,3,D,Friday,Period 4,Hindi,TCH000075,3-4
+TTB000635,3,D,Friday,Lunch Break,Lunch,,3-7
+TTB000636,3,D,Friday,Period 5,English,TCH000859,3-8
+TTB000637,3,D,Friday,Period 6,Mathematics,TCH000392,3-3
+TTB000638,3,D,Friday,Period 7,Computer,,3-6
+TTB000639,3,D,Friday,Period 8,Science,,3-5
+TTB000640,3,D,Saturday,Period 1,Hindi,TCH000199,3-1
+TTB000641,3,D,Saturday,Period 2,Social Science,,3-2
+TTB000642,3,D,Saturday,Period 3,Science,,3-5
+TTB000643,3,D,Saturday,Period 4,English,TCH000898,3-7
+TTB000644,3,D,Saturday,Lunch Break,Lunch,,3-8
+TTB000645,3,D,Saturday,Period 5,Mathematics,TCH000667,3-8
+TTB000646,3,D,Saturday,Period 6,Computer,,3-7
+TTB000647,3,D,Saturday,Period 7,Hindi,TCH000299,3-4
+TTB000648,3,D,Saturday,Period 8,Social Science,,3-2
+TTB000649,4,A,Monday,Period 1,Social Science,,4-5
+TTB000650,4,A,Monday,Period 2,Computer,,4-1
+TTB000651,4,A,Monday,Period 3,Hindi,TCH000234,4-7
+TTB000652,4,A,Monday,Period 4,English,TCH000106,4-1
+TTB000653,4,A,Monday,Lunch Break,Lunch,,4-4
+TTB000654,4,A,Monday,Period 5,Science,,4-5
+TTB000655,4,A,Monday,Period 6,Mathematics,TCH000975,4-4
+TTB000656,4,A,Monday,Period 7,Social Science,,4-3
+TTB000657,4,A,Monday,Period 8,Computer,,4-5
+TTB000658,4,A,Tuesday,Period 1,Social Science,,4-7
+TTB000659,4,A,Tuesday,Period 2,Hindi,TCH000207,4-3
+TTB000660,4,A,Tuesday,Period 3,Science,,4-7
+TTB000661,4,A,Tuesday,Period 4,English,TCH000457,4-6
+TTB000662,4,A,Tuesday,Lunch Break,Lunch,,4-2
+TTB000663,4,A,Tuesday,Period 5,Computer,,4-7
+TTB000664,4,A,Tuesday,Period 6,Mathematics,TCH000906,4-1
+TTB000665,4,A,Tuesday,Period 7,Social Science,,4-7
+TTB000666,4,A,Tuesday,Period 8,Hindi,TCH000015,4-8
+TTB000667,4,A,Wednesday,Period 1,Computer,,4-7
+TTB000668,4,A,Wednesday,Period 2,Hindi,TCH000310,4-2
+TTB000669,4,A,Wednesday,Period 3,Social Science,,4-7
+TTB000670,4,A,Wednesday,Period 4,Science,,4-1
+TTB000671,4,A,Wednesday,Lunch Break,Lunch,,4-6
+TTB000672,4,A,Wednesday,Period 5,Mathematics,TCH000187,4-8
+TTB000673,4,A,Wednesday,Period 6,English,TCH000756,4-2
+TTB000674,4,A,Wednesday,Period 7,Computer,,4-7
+TTB000675,4,A,Wednesday,Period 8,Hindi,TCH000111,4-4
+TTB000676,4,A,Thursday,Period 1,Hindi,TCH000399,4-5
+TTB000677,4,A,Thursday,Period 2,English,TCH000697,4-4
+TTB000678,4,A,Thursday,Period 3,Mathematics,TCH000390,4-3
+TTB000679,4,A,Thursday,Period 4,Computer,,4-2
+TTB000680,4,A,Thursday,Lunch Break,Lunch,,4-2
+TTB000681,4,A,Thursday,Period 5,Social Science,,4-4
+TTB000682,4,A,Thursday,Period 6,Science,,4-6
+TTB000683,4,A,Thursday,Period 7,Hindi,TCH000357,4-3
+TTB000684,4,A,Thursday,Period 8,English,TCH000472,4-2
+TTB000685,4,A,Friday,Period 1,Science,,4-2
+TTB000686,4,A,Friday,Period 2,Social Science,,4-3
+TTB000687,4,A,Friday,Period 3,English,TCH000984,4-8
+TTB000688,4,A,Friday,Period 4,Computer,,4-8
+TTB000689,4,A,Friday,Lunch Break,Lunch,,4-6
+TTB000690,4,A,Friday,Period 5,Mathematics,TCH000906,4-6
+TTB000691,4,A,Friday,Period 6,Hindi,TCH000185,4-8
+TTB000692,4,A,Friday,Period 7,Science,,4-2
+TTB000693,4,A,Friday,Period 8,Social Science,,4-8
+TTB000694,4,A,Saturday,Period 1,Hindi,TCH000361,4-2
+TTB000695,4,A,Saturday,Period 2,English,TCH000657,4-8
+TTB000696,4,A,Saturday,Period 3,Computer,,4-8
+TTB000697,4,A,Saturday,Period 4,Social Science,,4-1
+TTB000698,4,A,Saturday,Lunch Break,Lunch,,4-1
+TTB000699,4,A,Saturday,Period 5,Mathematics,TCH000412,4-5
+TTB000700,4,A,Saturday,Period 6,Science,,4-2
+TTB000701,4,A,Saturday,Period 7,Hindi,TCH000801,4-2
+TTB000702,4,A,Saturday,Period 8,English,TCH000999,4-7
+TTB000703,4,B,Monday,Period 1,Mathematics,TCH000385,4-8
+TTB000704,4,B,Monday,Period 2,Computer,,4-3
+TTB000705,4,B,Monday,Period 3,Hindi,TCH000050,4-8
+TTB000706,4,B,Monday,Period 4,English,TCH000221,4-6
+TTB000707,4,B,Monday,Lunch Break,Lunch,,4-2
+TTB000708,4,B,Monday,Period 5,Social Science,,4-3
+TTB000709,4,B,Monday,Period 6,Science,,4-1
+TTB000710,4,B,Monday,Period 7,Mathematics,TCH000316,4-8
+TTB000711,4,B,Monday,Period 8,Computer,,4-8
+TTB000712,4,B,Tuesday,Period 1,English,TCH000602,4-7
+TTB000713,4,B,Tuesday,Period 2,Mathematics,TCH000487,4-6
+TTB000714,4,B,Tuesday,Period 3,Science,,4-1
+TTB000715,4,B,Tuesday,Period 4,Hindi,TCH000987,4-6
+TTB000716,4,B,Tuesday,Lunch Break,Lunch,,4-2
+TTB000717,4,B,Tuesday,Period 5,Computer,,4-6
+TTB000718,4,B,Tuesday,Period 6,Social Science,,4-2
+TTB000719,4,B,Tuesday,Period 7,English,TCH000792,4-5
+TTB000720,4,B,Tuesday,Period 8,Mathematics,TCH000320,4-3
+TTB000721,4,B,Wednesday,Period 1,Social Science,,4-7
+TTB000722,4,B,Wednesday,Period 2,Computer,,4-3
+TTB000723,4,B,Wednesday,Period 3,Science,,4-2
+TTB000724,4,B,Wednesday,Period 4,Hindi,TCH000325,4-7
+TTB000725,4,B,Wednesday,Lunch Break,Lunch,,4-6
+TTB000726,4,B,Wednesday,Period 5,English,TCH000255,4-2
+TTB000727,4,B,Wednesday,Period 6,Mathematics,TCH000699,4-7
+TTB000728,4,B,Wednesday,Period 7,Social Science,,4-6
+TTB000729,4,B,Wednesday,Period 8,Computer,,4-1
+TTB000730,4,B,Thursday,Period 1,Social Science,,4-8
+TTB000731,4,B,Thursday,Period 2,Science,,4-4
+TTB000732,4,B,Thursday,Period 3,English,TCH000450,4-3
+TTB000733,4,B,Thursday,Period 4,Hindi,TCH000185,4-2
+TTB000734,4,B,Thursday,Lunch Break,Lunch,,4-5
+TTB000735,4,B,Thursday,Period 5,Computer,,4-2
+TTB000736,4,B,Thursday,Period 6,Mathematics,TCH000571,4-1
+TTB000737,4,B,Thursday,Period 7,Social Science,,4-6
+TTB000738,4,B,Thursday,Period 8,Science,,4-3
+TTB000739,4,B,Friday,Period 1,Computer,,4-3
+TTB000740,4,B,Friday,Period 2,Mathematics,TCH000770,4-8
+TTB000741,4,B,Friday,Period 3,English,TCH000082,4-7
+TTB000742,4,B,Friday,Period 4,Hindi,TCH000366,4-4
+TTB000743,4,B,Friday,Lunch Break,Lunch,,4-8
+TTB000744,4,B,Friday,Period 5,Science,,4-5
+TTB000745,4,B,Friday,Period 6,Social Science,,4-8
+TTB000746,4,B,Friday,Period 7,Computer,,4-4
+TTB000747,4,B,Friday,Period 8,Mathematics,TCH000596,4-4
+TTB000748,4,B,Saturday,Period 1,English,TCH000940,4-5
+TTB000749,4,B,Saturday,Period 2,Computer,,4-7
+TTB000750,4,B,Saturday,Period 3,Social Science,,4-7
+TTB000751,4,B,Saturday,Period 4,Hindi,TCH000199,4-4
+TTB000752,4,B,Saturday,Lunch Break,Lunch,,4-3
+TTB000753,4,B,Saturday,Period 5,Science,,4-5
+TTB000754,4,B,Saturday,Period 6,Mathematics,TCH000058,4-8
+TTB000755,4,B,Saturday,Period 7,English,TCH000776,4-2
+TTB000756,4,B,Saturday,Period 8,Computer,,4-2
+TTB000757,4,C,Monday,Period 1,Social Science,,4-3
+TTB000758,4,C,Monday,Period 2,Computer,,4-7
+TTB000759,4,C,Monday,Period 3,Science,,4-2
+TTB000760,4,C,Monday,Period 4,Hindi,TCH000234,4-8
+TTB000761,4,C,Monday,Lunch Break,Lunch,,4-6
+TTB000762,4,C,Monday,Period 5,English,TCH000059,4-7
+TTB000763,4,C,Monday,Period 6,Mathematics,TCH000058,4-7
+TTB000764,4,C,Monday,Period 7,Social Science,,4-6
+TTB000765,4,C,Monday,Period 8,Computer,,4-4
+TTB000766,4,C,Tuesday,Period 1,Hindi,TCH000326,4-2
+TTB000767,4,C,Tuesday,Period 2,Computer,,4-6
+TTB000768,4,C,Tuesday,Period 3,Social Science,,4-3
+TTB000769,4,C,Tuesday,Period 4,Mathematics,TCH000167,4-1
+TTB000770,4,C,Tuesday,Lunch Break,Lunch,,4-5
+TTB000771,4,C,Tuesday,Period 5,English,TCH000945,4-3
+TTB000772,4,C,Tuesday,Period 6,Science,,4-8
+TTB000773,4,C,Tuesday,Period 7,Hindi,TCH000490,4-1
+TTB000774,4,C,Tuesday,Period 8,Computer,,4-2
+TTB000775,4,C,Wednesday,Period 1,Social Science,,4-2
+TTB000776,4,C,Wednesday,Period 2,Science,,4-5
+TTB000777,4,C,Wednesday,Period 3,Computer,,4-4
+TTB000778,4,C,Wednesday,Period 4,Hindi,TCH000322,4-2
+TTB000779,4,C,Wednesday,Lunch Break,Lunch,,4-1
+TTB000780,4,C,Wednesday,Period 5,Mathematics,TCH000312,4-7
+TTB000781,4,C,Wednesday,Period 6,English,TCH000933,4-2
+TTB000782,4,C,Wednesday,Period 7,Social Science,,4-2
+TTB000783,4,C,Wednesday,Period 8,Science,,4-8
+TTB000784,4,C,Thursday,Period 1,Hindi,TCH000880,4-3
+TTB000785,4,C,Thursday,Period 2,Science,,4-5
+TTB000786,4,C,Thursday,Period 3,Mathematics,TCH000495,4-1
+TTB000787,4,C,Thursday,Period 4,English,TCH000741,4-4
+TTB000788,4,C,Thursday,Lunch Break,Lunch,,4-7
+TTB000789,4,C,Thursday,Period 5,Computer,,4-3
+TTB000790,4,C,Thursday,Period 6,Social Science,,4-2
+TTB000791,4,C,Thursday,Period 7,Hindi,TCH000606,4-6
+TTB000792,4,C,Thursday,Period 8,Science,,4-2
+TTB000793,4,C,Friday,Period 1,Science,,4-1
+TTB000794,4,C,Friday,Period 2,Mathematics,TCH000693,4-7
+TTB000795,4,C,Friday,Period 3,Hindi,TCH000368,4-5
+TTB000796,4,C,Friday,Period 4,English,TCH000045,4-6
+TTB000797,4,C,Friday,Lunch Break,Lunch,,4-2
+TTB000798,4,C,Friday,Period 5,Computer,,4-6
+TTB000799,4,C,Friday,Period 6,Social Science,,4-4
+TTB000800,4,C,Friday,Period 7,Science,,4-2
+TTB000801,4,C,Friday,Period 8,Mathematics,TCH000811,4-6
+TTB000802,4,C,Saturday,Period 1,Social Science,,4-3
+TTB000803,4,C,Saturday,Period 2,Computer,,4-8
+TTB000804,4,C,Saturday,Period 3,Science,,4-8
+TTB000805,4,C,Saturday,Period 4,Mathematics,TCH000684,4-3
+TTB000806,4,C,Saturday,Lunch Break,Lunch,,4-3
+TTB000807,4,C,Saturday,Period 5,English,TCH000123,4-8
+TTB000808,4,C,Saturday,Period 6,Hindi,TCH000028,4-5
+TTB000809,4,C,Saturday,Period 7,Social Science,,4-4
+TTB000810,4,C,Saturday,Period 8,Computer,,4-1
+TTB000811,4,D,Monday,Period 1,Social Science,,4-8
+TTB000812,4,D,Monday,Period 2,Science,,4-5
+TTB000813,4,D,Monday,Period 3,Computer,,4-1
+TTB000814,4,D,Monday,Period 4,Mathematics,TCH000799,4-4
+TTB000815,4,D,Monday,Lunch Break,Lunch,,4-5
+TTB000816,4,D,Monday,Period 5,English,TCH000749,4-1
+TTB000817,4,D,Monday,Period 6,Hindi,TCH000804,4-6
+TTB000818,4,D,Monday,Period 7,Social Science,,4-5
+TTB000819,4,D,Monday,Period 8,Science,,4-2
+TTB000820,4,D,Tuesday,Period 1,English,TCH000792,4-6
+TTB000821,4,D,Tuesday,Period 2,Hindi,TCH000208,4-8
+TTB000822,4,D,Tuesday,Period 3,Computer,,4-8
+TTB000823,4,D,Tuesday,Period 4,Social Science,,4-6
+TTB000824,4,D,Tuesday,Lunch Break,Lunch,,4-5
+TTB000825,4,D,Tuesday,Period 5,Science,,4-2
+TTB000826,4,D,Tuesday,Period 6,Mathematics,TCH000775,4-7
+TTB000827,4,D,Tuesday,Period 7,English,TCH000147,4-7
+TTB000828,4,D,Tuesday,Period 8,Hindi,TCH000724,4-3
+TTB000829,4,D,Wednesday,Period 1,Hindi,TCH000335,4-5
+TTB000830,4,D,Wednesday,Period 2,Science,,4-5
+TTB000831,4,D,Wednesday,Period 3,English,TCH000908,4-7
+TTB000832,4,D,Wednesday,Period 4,Computer,,4-3
+TTB000833,4,D,Wednesday,Lunch Break,Lunch,,4-8
+TTB000834,4,D,Wednesday,Period 5,Mathematics,TCH000400,4-8
+TTB000835,4,D,Wednesday,Period 6,Social Science,,4-1
+TTB000836,4,D,Wednesday,Period 7,Hindi,TCH000901,4-6
+TTB000837,4,D,Wednesday,Period 8,Science,,4-7
+TTB000838,4,D,Thursday,Period 1,Science,,4-6
+TTB000839,4,D,Thursday,Period 2,Hindi,TCH000575,4-3
+TTB000840,4,D,Thursday,Period 3,Computer,,4-1
+TTB000841,4,D,Thursday,Period 4,Social Science,,4-3
+TTB000842,4,D,Thursday,Lunch Break,Lunch,,4-8
+TTB000843,4,D,Thursday,Period 5,English,TCH000073,4-3
+TTB000844,4,D,Thursday,Period 6,Mathematics,TCH000109,4-4
+TTB000845,4,D,Thursday,Period 7,Science,,4-6
+TTB000846,4,D,Thursday,Period 8,Hindi,TCH000366,4-7
+TTB000847,4,D,Friday,Period 1,Computer,,4-6
+TTB000848,4,D,Friday,Period 2,Science,,4-6
+TTB000849,4,D,Friday,Period 3,Mathematics,TCH000515,4-2
+TTB000850,4,D,Friday,Period 4,Hindi,TCH000655,4-3
+TTB000851,4,D,Friday,Lunch Break,Lunch,,4-6
+TTB000852,4,D,Friday,Period 5,English,TCH000798,4-6
+TTB000853,4,D,Friday,Period 6,Social Science,,4-5
+TTB000854,4,D,Friday,Period 7,Computer,,4-4
+TTB000855,4,D,Friday,Period 8,Science,,4-2
+TTB000856,4,D,Saturday,Period 1,Computer,,4-2
+TTB000857,4,D,Saturday,Period 2,Social Science,,4-5
+TTB000858,4,D,Saturday,Period 3,Mathematics,TCH000823,4-5
+TTB000859,4,D,Saturday,Period 4,Science,,4-8
+TTB000860,4,D,Saturday,Lunch Break,Lunch,,4-4
+TTB000861,4,D,Saturday,Period 5,Hindi,TCH000726,4-5
+TTB000862,4,D,Saturday,Period 6,English,TCH000977,4-4
+TTB000863,4,D,Saturday,Period 7,Computer,,4-2
+TTB000864,4,D,Saturday,Period 8,Social Science,,4-3
+TTB000865,5,A,Monday,Period 1,Computer,,5-2
+TTB000866,5,A,Monday,Period 2,Social Science,,5-6
+TTB000867,5,A,Monday,Period 3,Mathematics,TCH000727,5-6
+TTB000868,5,A,Monday,Period 4,Hindi,TCH000879,5-2
+TTB000869,5,A,Monday,Lunch Break,Lunch,,5-5
+TTB000870,5,A,Monday,Period 5,Science,,5-5
+TTB000871,5,A,Monday,Period 6,English,TCH000290,5-3
+TTB000872,5,A,Monday,Period 7,Computer,,5-6
+TTB000873,5,A,Monday,Period 8,Social Science,,5-4
+TTB000874,5,A,Tuesday,Period 1,Mathematics,TCH000033,5-6
+TTB000875,5,A,Tuesday,Period 2,Science,,5-6
+TTB000876,5,A,Tuesday,Period 3,Computer,,5-8
+TTB000877,5,A,Tuesday,Period 4,Social Science,,5-3
+TTB000878,5,A,Tuesday,Lunch Break,Lunch,,5-2
+TTB000879,5,A,Tuesday,Period 5,Hindi,TCH000052,5-5
+TTB000880,5,A,Tuesday,Period 6,English,TCH000798,5-8
+TTB000881,5,A,Tuesday,Period 7,Mathematics,TCH000594,5-7
+TTB000882,5,A,Tuesday,Period 8,Science,,5-7
+TTB000883,5,A,Wednesday,Period 1,Mathematics,TCH000526,5-8
+TTB000884,5,A,Wednesday,Period 2,Computer,,5-6
+TTB000885,5,A,Wednesday,Period 3,Science,,5-3
+TTB000886,5,A,Wednesday,Period 4,Hindi,TCH000943,5-3
+TTB000887,5,A,Wednesday,Lunch Break,Lunch,,5-3
+TTB000888,5,A,Wednesday,Period 5,English,TCH000888,5-1
+TTB000889,5,A,Wednesday,Period 6,Social Science,,5-2
+TTB000890,5,A,Wednesday,Period 7,Mathematics,TCH000591,5-3
+TTB000891,5,A,Wednesday,Period 8,Computer,,5-5
+TTB000892,5,A,Thursday,Period 1,Social Science,,5-6
+TTB000893,5,A,Thursday,Period 2,English,TCH000602,5-2
+TTB000894,5,A,Thursday,Period 3,Science,,5-5
+TTB000895,5,A,Thursday,Period 4,Mathematics,TCH000217,5-5
+TTB000896,5,A,Thursday,Lunch Break,Lunch,,5-3
+TTB000897,5,A,Thursday,Period 5,Computer,,5-5
+TTB000898,5,A,Thursday,Period 6,Hindi,TCH000726,5-2
+TTB000899,5,A,Thursday,Period 7,Social Science,,5-3
+TTB000900,5,A,Thursday,Period 8,English,TCH000284,5-3
+TTB000901,5,A,Friday,Period 1,Hindi,TCH000027,5-2
+TTB000902,5,A,Friday,Period 2,English,TCH000082,5-5
+TTB000903,5,A,Friday,Period 3,Science,,5-4
+TTB000904,5,A,Friday,Period 4,Mathematics,TCH000811,5-7
+TTB000905,5,A,Friday,Lunch Break,Lunch,,5-1
+TTB000906,5,A,Friday,Period 5,Social Science,,5-8
+TTB000907,5,A,Friday,Period 6,Computer,,5-5
+TTB000908,5,A,Friday,Period 7,Hindi,TCH000801,5-5
+TTB000909,5,A,Friday,Period 8,English,TCH000969,5-4
+TTB000910,5,A,Saturday,Period 1,Social Science,,5-1
+TTB000911,5,A,Saturday,Period 2,English,TCH000290,5-8
+TTB000912,5,A,Saturday,Period 3,Hindi,TCH000440,5-8
+TTB000913,5,A,Saturday,Period 4,Mathematics,TCH000542,5-4
+TTB000914,5,A,Saturday,Lunch Break,Lunch,,5-6
+TTB000915,5,A,Saturday,Period 5,Science,,5-3
+TTB000916,5,A,Saturday,Period 6,Computer,,5-6
+TTB000917,5,A,Saturday,Period 7,Social Science,,5-6
+TTB000918,5,A,Saturday,Period 8,English,TCH000735,5-7
+TTB000919,5,B,Monday,Period 1,Social Science,,5-8
+TTB000920,5,B,Monday,Period 2,Science,,5-2
+TTB000921,5,B,Monday,Period 3,Computer,,5-5
+TTB000922,5,B,Monday,Period 4,English,TCH000921,5-4
+TTB000923,5,B,Monday,Lunch Break,Lunch,,5-3
+TTB000924,5,B,Monday,Period 5,Mathematics,TCH000118,5-1
+TTB000925,5,B,Monday,Period 6,Hindi,TCH000310,5-7
+TTB000926,5,B,Monday,Period 7,Social Science,,5-7
+TTB000927,5,B,Monday,Period 8,Science,,5-4
+TTB000928,5,B,Tuesday,Period 1,Computer,,5-8
+TTB000929,5,B,Tuesday,Period 2,Science,,5-8
+TTB000930,5,B,Tuesday,Period 3,English,TCH000992,5-5
+TTB000931,5,B,Tuesday,Period 4,Social Science,,5-8
+TTB000932,5,B,Tuesday,Lunch Break,Lunch,,5-1
+TTB000933,5,B,Tuesday,Period 5,Mathematics,TCH000116,5-7
+TTB000934,5,B,Tuesday,Period 6,Hindi,TCH000560,5-8
+TTB000935,5,B,Tuesday,Period 7,Computer,,5-4
+TTB000936,5,B,Tuesday,Period 8,Science,,5-4
+TTB000937,5,B,Wednesday,Period 1,Computer,,5-8
+TTB000938,5,B,Wednesday,Period 2,Hindi,TCH000683,5-8
+TTB000939,5,B,Wednesday,Period 3,Science,,5-5
+TTB000940,5,B,Wednesday,Period 4,English,TCH000031,5-2
+TTB000941,5,B,Wednesday,Lunch Break,Lunch,,5-7
+TTB000942,5,B,Wednesday,Period 5,Mathematics,TCH000167,5-5
+TTB000943,5,B,Wednesday,Period 6,Social Science,,5-6
+TTB000944,5,B,Wednesday,Period 7,Computer,,5-7
+TTB000945,5,B,Wednesday,Period 8,Hindi,TCH000366,5-1
+TTB000946,5,B,Thursday,Period 1,Social Science,,5-2
+TTB000947,5,B,Thursday,Period 2,Mathematics,TCH000446,5-8
+TTB000948,5,B,Thursday,Period 3,Computer,,5-5
+TTB000949,5,B,Thursday,Period 4,Hindi,TCH000746,5-2
+TTB000950,5,B,Thursday,Lunch Break,Lunch,,5-3
+TTB000951,5,B,Thursday,Period 5,English,TCH000182,5-7
+TTB000952,5,B,Thursday,Period 6,Science,,5-6
+TTB000953,5,B,Thursday,Period 7,Social Science,,5-6
+TTB000954,5,B,Thursday,Period 8,Mathematics,TCH000619,5-6
+TTB000955,5,B,Friday,Period 1,Social Science,,5-1
+TTB000956,5,B,Friday,Period 2,English,TCH000077,5-3
+TTB000957,5,B,Friday,Period 3,Mathematics,TCH000768,5-6
+TTB000958,5,B,Friday,Period 4,Science,,5-8
+TTB000959,5,B,Friday,Lunch Break,Lunch,,5-8
+TTB000960,5,B,Friday,Period 5,Computer,,5-3
+TTB000961,5,B,Friday,Period 6,Hindi,TCH000724,5-3
+TTB000962,5,B,Friday,Period 7,Social Science,,5-6
+TTB000963,5,B,Friday,Period 8,English,TCH000660,5-3
+TTB000964,5,B,Saturday,Period 1,English,TCH000999,5-8
+TTB000965,5,B,Saturday,Period 2,Hindi,TCH000879,5-5
+TTB000966,5,B,Saturday,Period 3,Computer,,5-8
+TTB000967,5,B,Saturday,Period 4,Mathematics,TCH000853,5-1
+TTB000968,5,B,Saturday,Lunch Break,Lunch,,5-6
+TTB000969,5,B,Saturday,Period 5,Social Science,,5-6
+TTB000970,5,B,Saturday,Period 6,Science,,5-2
+TTB000971,5,B,Saturday,Period 7,English,TCH000848,5-5
+TTB000972,5,B,Saturday,Period 8,Hindi,TCH000987,5-1
+TTB000973,5,C,Monday,Period 1,Hindi,TCH000899,5-1
+TTB000974,5,C,Monday,Period 2,English,TCH000959,5-3
+TTB000975,5,C,Monday,Period 3,Computer,,5-7
+TTB000976,5,C,Monday,Period 4,Mathematics,TCH000168,5-4
+TTB000977,5,C,Monday,Lunch Break,Lunch,,5-1
+TTB000978,5,C,Monday,Period 5,Science,,5-2
+TTB000979,5,C,Monday,Period 6,Social Science,,5-4
+TTB000980,5,C,Monday,Period 7,Hindi,TCH000015,5-8
+TTB000981,5,C,Monday,Period 8,English,TCH000659,5-7
+TTB000982,5,C,Tuesday,Period 1,English,TCH000119,5-3
+TTB000983,5,C,Tuesday,Period 2,Mathematics,TCH000591,5-4
+TTB000984,5,C,Tuesday,Period 3,Social Science,,5-6
+TTB000985,5,C,Tuesday,Period 4,Computer,,5-8
+TTB000986,5,C,Tuesday,Lunch Break,Lunch,,5-7
+TTB000987,5,C,Tuesday,Period 5,Science,,5-6
+TTB000988,5,C,Tuesday,Period 6,Hindi,TCH000207,5-8
+TTB000989,5,C,Tuesday,Period 7,English,TCH000730,5-6
+TTB000990,5,C,Tuesday,Period 8,Mathematics,TCH000731,5-5
+TTB000991,5,C,Wednesday,Period 1,Mathematics,TCH000619,5-5
+TTB000992,5,C,Wednesday,Period 2,Computer,,5-4
+TTB000993,5,C,Wednesday,Period 3,English,TCH000641,5-5
+TTB000994,5,C,Wednesday,Period 4,Hindi,TCH000879,5-4
+TTB000995,5,C,Wednesday,Lunch Break,Lunch,,5-8
+TTB000996,5,C,Wednesday,Period 5,Science,,5-6
+TTB000997,5,C,Wednesday,Period 6,Social Science,,5-8
+TTB000998,5,C,Wednesday,Period 7,Mathematics,TCH000400,5-5
+TTB000999,5,C,Wednesday,Period 8,Computer,,5-5
+TTB001000,5,C,Thursday,Period 1,Computer,,5-3
+TTB001001,5,C,Thursday,Period 2,Mathematics,TCH000369,5-1
+TTB001002,5,C,Thursday,Period 3,Hindi,TCH000309,5-2
+TTB001003,5,C,Thursday,Period 4,Science,,5-6
+TTB001004,5,C,Thursday,Lunch Break,Lunch,,5-8
+TTB001005,5,C,Thursday,Period 5,Social Science,,5-5
+TTB001006,5,C,Thursday,Period 6,English,TCH000959,5-4
+TTB001007,5,C,Thursday,Period 7,Computer,,5-4
+TTB001008,5,C,Thursday,Period 8,Mathematics,TCH000857,5-5
+TTB001009,5,C,Friday,Period 1,Science,,5-4
+TTB001010,5,C,Friday,Period 2,Computer,,5-1
+TTB001011,5,C,Friday,Period 3,English,TCH000450,5-4
+TTB001012,5,C,Friday,Period 4,Hindi,TCH000047,5-2
+TTB001013,5,C,Friday,Lunch Break,Lunch,,5-7
+TTB001014,5,C,Friday,Period 5,Mathematics,TCH000390,5-8
+TTB001015,5,C,Friday,Period 6,Social Science,,5-2
+TTB001016,5,C,Friday,Period 7,Science,,5-3
+TTB001017,5,C,Friday,Period 8,Computer,,5-1
+TTB001018,5,C,Saturday,Period 1,English,TCH000959,5-4
+TTB001019,5,C,Saturday,Period 2,Computer,,5-5
+TTB001020,5,C,Saturday,Period 3,Mathematics,TCH000385,5-5
+TTB001021,5,C,Saturday,Period 4,Science,,5-1
+TTB001022,5,C,Saturday,Lunch Break,Lunch,,5-2
+TTB001023,5,C,Saturday,Period 5,Hindi,TCH000804,5-4
+TTB001024,5,C,Saturday,Period 6,Social Science,,5-1
+TTB001025,5,C,Saturday,Period 7,English,TCH000323,5-7
+TTB001026,5,C,Saturday,Period 8,Computer,,5-3
+TTB001027,5,D,Monday,Period 1,Mathematics,TCH000931,5-1
+TTB001028,5,D,Monday,Period 2,Hindi,TCH000002,5-5
+TTB001029,5,D,Monday,Period 3,Computer,,5-2
+TTB001030,5,D,Monday,Period 4,Social Science,,5-6
+TTB001031,5,D,Monday,Lunch Break,Lunch,,5-5
+TTB001032,5,D,Monday,Period 5,Science,,5-8
+TTB001033,5,D,Monday,Period 6,English,TCH000984,5-3
+TTB001034,5,D,Monday,Period 7,Mathematics,TCH000902,5-8
+TTB001035,5,D,Monday,Period 8,Hindi,TCH000299,5-4
+TTB001036,5,D,Tuesday,Period 1,Computer,,5-5
+TTB001037,5,D,Tuesday,Period 2,Science,,5-3
+TTB001038,5,D,Tuesday,Period 3,Social Science,,5-1
+TTB001039,5,D,Tuesday,Period 4,Hindi,TCH000913,5-6
+TTB001040,5,D,Tuesday,Lunch Break,Lunch,,5-5
+TTB001041,5,D,Tuesday,Period 5,Mathematics,TCH000622,5-4
+TTB001042,5,D,Tuesday,Period 6,English,TCH000323,5-7
+TTB001043,5,D,Tuesday,Period 7,Computer,,5-7
+TTB001044,5,D,Tuesday,Period 8,Science,,5-6
+TTB001045,5,D,Wednesday,Period 1,Hindi,TCH000529,5-6
+TTB001046,5,D,Wednesday,Period 2,Mathematics,TCH000966,5-4
+TTB001047,5,D,Wednesday,Period 3,Social Science,,5-1
+TTB001048,5,D,Wednesday,Period 4,Computer,,5-5
+TTB001049,5,D,Wednesday,Lunch Break,Lunch,,5-7
+TTB001050,5,D,Wednesday,Period 5,Science,,5-4
+TTB001051,5,D,Wednesday,Period 6,English,TCH000908,5-5
+TTB001052,5,D,Wednesday,Period 7,Hindi,TCH000337,5-5
+TTB001053,5,D,Wednesday,Period 8,Mathematics,TCH000644,5-1
+TTB001054,5,D,Thursday,Period 1,Science,,5-8
+TTB001055,5,D,Thursday,Period 2,Social Science,,5-5
+TTB001056,5,D,Thursday,Period 3,English,TCH000290,5-7
+TTB001057,5,D,Thursday,Period 4,Hindi,TCH000847,5-5
+TTB001058,5,D,Thursday,Lunch Break,Lunch,,5-2
+TTB001059,5,D,Thursday,Period 5,Computer,,5-5
+TTB001060,5,D,Thursday,Period 6,Mathematics,TCH000412,5-4
+TTB001061,5,D,Thursday,Period 7,Science,,5-4
+TTB001062,5,D,Thursday,Period 8,Social Science,,5-3
+TTB001063,5,D,Friday,Period 1,English,TCH000848,5-8
+TTB001064,5,D,Friday,Period 2,Social Science,,5-4
+TTB001065,5,D,Friday,Period 3,Mathematics,TCH000809,5-4
+TTB001066,5,D,Friday,Period 4,Computer,,5-2
+TTB001067,5,D,Friday,Lunch Break,Lunch,,5-8
+TTB001068,5,D,Friday,Period 5,Hindi,TCH000606,5-6
+TTB001069,5,D,Friday,Period 6,Science,,5-2
+TTB001070,5,D,Friday,Period 7,English,TCH000244,5-1
+TTB001071,5,D,Friday,Period 8,Social Science,,5-4
+TTB001072,5,D,Saturday,Period 1,Mathematics,TCH000904,5-8
+TTB001073,5,D,Saturday,Period 2,Science,,5-2
+TTB001074,5,D,Saturday,Period 3,English,TCH000410,5-8
+TTB001075,5,D,Saturday,Period 4,Hindi,TCH000075,5-8
+TTB001076,5,D,Saturday,Lunch Break,Lunch,,5-1
+TTB001077,5,D,Saturday,Period 5,Computer,,5-8
+TTB001078,5,D,Saturday,Period 6,Social Science,,5-3
+TTB001079,5,D,Saturday,Period 7,Mathematics,TCH000572,5-7
+TTB001080,5,D,Saturday,Period 8,Science,,5-8
+TTB001081,6,A,Monday,Period 1,Computer,,6-1
+TTB001082,6,A,Monday,Period 2,Hindi,TCH000399,6-5
+TTB001083,6,A,Monday,Period 3,Mathematics,TCH000853,6-1
+TTB001084,6,A,Monday,Period 4,Science,,6-4
+TTB001085,6,A,Monday,Lunch Break,Lunch,,6-2
+TTB001086,6,A,Monday,Period 5,English,TCH000082,6-7
+TTB001087,6,A,Monday,Period 6,Social Science,,6-6
+TTB001088,6,A,Monday,Period 7,Computer,,6-2
+TTB001089,6,A,Monday,Period 8,Hindi,TCH000621,6-1
+TTB001090,6,A,Tuesday,Period 1,Social Science,,6-3
+TTB001091,6,A,Tuesday,Period 2,Mathematics,TCH000811,6-3
+TTB001092,6,A,Tuesday,Period 3,Hindi,TCH000926,6-7
+TTB001093,6,A,Tuesday,Period 4,Computer,,6-6
+TTB001094,6,A,Tuesday,Lunch Break,Lunch,,6-7
+TTB001095,6,A,Tuesday,Period 5,Science,,6-8
+TTB001096,6,A,Tuesday,Period 6,English,TCH000783,6-7
+TTB001097,6,A,Tuesday,Period 7,Social Science,,6-2
+TTB001098,6,A,Tuesday,Period 8,Mathematics,TCH000734,6-3
+TTB001099,6,A,Wednesday,Period 1,Social Science,,6-3
+TTB001100,6,A,Wednesday,Period 2,Hindi,TCH000901,6-4
+TTB001101,6,A,Wednesday,Period 3,Science,,6-1
+TTB001102,6,A,Wednesday,Period 4,English,TCH000048,6-5
+TTB001103,6,A,Wednesday,Lunch Break,Lunch,,6-8
+TTB001104,6,A,Wednesday,Period 5,Mathematics,TCH000731,6-7
+TTB001105,6,A,Wednesday,Period 6,Computer,,6-7
+TTB001106,6,A,Wednesday,Period 7,Social Science,,6-4
+TTB001107,6,A,Wednesday,Period 8,Hindi,TCH000283,6-8
+TTB001108,6,A,Thursday,Period 1,Social Science,,6-1
+TTB001109,6,A,Thursday,Period 2,Science,,6-7
+TTB001110,6,A,Thursday,Period 3,English,TCH000045,6-4
+TTB001111,6,A,Thursday,Period 4,Computer,,6-4
+TTB001112,6,A,Thursday,Lunch Break,Lunch,,6-2
+TTB001113,6,A,Thursday,Period 5,Hindi,TCH000092,6-1
+TTB001114,6,A,Thursday,Period 6,Mathematics,TCH000526,6-1
+TTB001115,6,A,Thursday,Period 7,Social Science,,6-4
+TTB001116,6,A,Thursday,Period 8,Science,,6-1
+TTB001117,6,A,Friday,Period 1,Social Science,,6-1
+TTB001118,6,A,Friday,Period 2,English,TCH000265,6-5
+TTB001119,6,A,Friday,Period 3,Mathematics,TCH000261,6-6
+TTB001120,6,A,Friday,Period 4,Hindi,TCH000655,6-6
+TTB001121,6,A,Friday,Lunch Break,Lunch,,6-4
+TTB001122,6,A,Friday,Period 5,Computer,,6-5
+TTB001123,6,A,Friday,Period 6,Science,,6-3
+TTB001124,6,A,Friday,Period 7,Social Science,,6-4
+TTB001125,6,A,Friday,Period 8,English,TCH000831,6-5
+TTB001126,6,A,Saturday,Period 1,Social Science,,6-8
+TTB001127,6,A,Saturday,Period 2,Science,,6-1
+TTB001128,6,A,Saturday,Period 3,Computer,,6-6
+TTB001129,6,A,Saturday,Period 4,Hindi,TCH000801,6-7
+TTB001130,6,A,Saturday,Lunch Break,Lunch,,6-6
+TTB001131,6,A,Saturday,Period 5,English,TCH000848,6-7
+TTB001132,6,A,Saturday,Period 6,Mathematics,TCH000169,6-5
+TTB001133,6,A,Saturday,Period 7,Social Science,,6-7
+TTB001134,6,A,Saturday,Period 8,Science,,6-3
+TTB001135,6,B,Monday,Period 1,Mathematics,TCH000904,6-3
+TTB001136,6,B,Monday,Period 2,Computer,,6-8
+TTB001137,6,B,Monday,Period 3,English,TCH000106,6-7
+TTB001138,6,B,Monday,Period 4,Hindi,TCH000440,6-3
+TTB001139,6,B,Monday,Lunch Break,Lunch,,6-7
+TTB001140,6,B,Monday,Period 5,Science,,6-4
+TTB001141,6,B,Monday,Period 6,Social Science,,6-5
+TTB001142,6,B,Monday,Period 7,Mathematics,TCH000229,6-6
+TTB001143,6,B,Monday,Period 8,Computer,,6-2
+TTB001144,6,B,Tuesday,Period 1,Hindi,TCH000047,6-5
+TTB001145,6,B,Tuesday,Period 2,Computer,,6-7
+TTB001146,6,B,Tuesday,Period 3,Social Science,,6-1
+TTB001147,6,B,Tuesday,Period 4,English,TCH000142,6-4
+TTB001148,6,B,Tuesday,Lunch Break,Lunch,,6-4
+TTB001149,6,B,Tuesday,Period 5,Mathematics,TCH000566,6-4
+TTB001150,6,B,Tuesday,Period 6,Science,,6-6
+TTB001151,6,B,Tuesday,Period 7,Hindi,TCH000322,6-1
+TTB001152,6,B,Tuesday,Period 8,Computer,,6-4
+TTB001153,6,B,Wednesday,Period 1,Computer,,6-7
+TTB001154,6,B,Wednesday,Period 2,Mathematics,TCH000963,6-4
+TTB001155,6,B,Wednesday,Period 3,Social Science,,6-6
+TTB001156,6,B,Wednesday,Period 4,Science,,6-5
+TTB001157,6,B,Wednesday,Lunch Break,Lunch,,6-7
+TTB001158,6,B,Wednesday,Period 5,English,TCH000941,6-6
+TTB001159,6,B,Wednesday,Period 6,Hindi,TCH000325,6-5
+TTB001160,6,B,Wednesday,Period 7,Computer,,6-6
+TTB001161,6,B,Wednesday,Period 8,Mathematics,TCH000572,6-8
+TTB001162,6,B,Thursday,Period 1,Mathematics,TCH000412,6-6
+TTB001163,6,B,Thursday,Period 2,Social Science,,6-7
+TTB001164,6,B,Thursday,Period 3,Hindi,TCH000043,6-4
+TTB001165,6,B,Thursday,Period 4,Computer,,6-3
+TTB001166,6,B,Thursday,Lunch Break,Lunch,,6-1
+TTB001167,6,B,Thursday,Period 5,English,TCH000564,6-7
+TTB001168,6,B,Thursday,Period 6,Science,,6-5
+TTB001169,6,B,Thursday,Period 7,Mathematics,TCH000169,6-4
+TTB001170,6,B,Thursday,Period 8,Social Science,,6-6
+TTB001171,6,B,Friday,Period 1,English,TCH000538,6-8
+TTB001172,6,B,Friday,Period 2,Mathematics,TCH000983,6-8
+TTB001173,6,B,Friday,Period 3,Social Science,,6-8
+TTB001174,6,B,Friday,Period 4,Computer,,6-3
+TTB001175,6,B,Friday,Lunch Break,Lunch,,6-6
+TTB001176,6,B,Friday,Period 5,Science,,6-3
+TTB001177,6,B,Friday,Period 6,Hindi,TCH000174,6-8
+TTB001178,6,B,Friday,Period 7,English,TCH000365,6-1
+TTB001179,6,B,Friday,Period 8,Mathematics,TCH000594,6-1
+TTB001180,6,B,Saturday,Period 1,Mathematics,TCH000882,6-4
+TTB001181,6,B,Saturday,Period 2,Science,,6-2
+TTB001182,6,B,Saturday,Period 3,Hindi,TCH000879,6-3
+TTB001183,6,B,Saturday,Period 4,Social Science,,6-1
+TTB001184,6,B,Saturday,Lunch Break,Lunch,,6-4
+TTB001185,6,B,Saturday,Period 5,Computer,,6-8
+TTB001186,6,B,Saturday,Period 6,English,TCH000776,6-1
+TTB001187,6,B,Saturday,Period 7,Mathematics,TCH000682,6-8
+TTB001188,6,B,Saturday,Period 8,Science,,6-8
+TTB001189,6,C,Monday,Period 1,Hindi,TCH000606,6-5
+TTB001190,6,C,Monday,Period 2,Mathematics,TCH000596,6-5
+TTB001191,6,C,Monday,Period 3,Social Science,,6-1
+TTB001192,6,C,Monday,Period 4,Science,,6-7
+TTB001193,6,C,Monday,Lunch Break,Lunch,,6-3
+TTB001194,6,C,Monday,Period 5,Computer,,6-2
+TTB001195,6,C,Monday,Period 6,English,TCH000182,6-3
+TTB001196,6,C,Monday,Period 7,Hindi,TCH000275,6-4
+TTB001197,6,C,Monday,Period 8,Mathematics,TCH000682,6-5
+TTB001198,6,C,Tuesday,Period 1,Social Science,,6-7
+TTB001199,6,C,Tuesday,Period 2,Hindi,TCH000516,6-4
+TTB001200,6,C,Tuesday,Period 3,English,TCH000450,6-5
+TTB001201,6,C,Tuesday,Period 4,Science,,6-2
+TTB001202,6,C,Tuesday,Lunch Break,Lunch,,6-1
+TTB001203,6,C,Tuesday,Period 5,Computer,,6-2
+TTB001204,6,C,Tuesday,Period 6,Mathematics,TCH000458,6-7
+TTB001205,6,C,Tuesday,Period 7,Social Science,,6-7
+TTB001206,6,C,Tuesday,Period 8,Hindi,TCH000629,6-8
+TTB001207,6,C,Wednesday,Period 1,Mathematics,TCH000902,6-7
+TTB001208,6,C,Wednesday,Period 2,Science,,6-6
+TTB001209,6,C,Wednesday,Period 3,Social Science,,6-2
+TTB001210,6,C,Wednesday,Period 4,Hindi,TCH000606,6-1
+TTB001211,6,C,Wednesday,Lunch Break,Lunch,,6-4
+TTB001212,6,C,Wednesday,Period 5,Computer,,6-4
+TTB001213,6,C,Wednesday,Period 6,English,TCH000954,6-5
+TTB001214,6,C,Wednesday,Period 7,Mathematics,TCH000046,6-2
+TTB001215,6,C,Wednesday,Period 8,Science,,6-5
+TTB001216,6,C,Thursday,Period 1,Mathematics,TCH000024,6-4
+TTB001217,6,C,Thursday,Period 2,Hindi,TCH000676,6-3
+TTB001218,6,C,Thursday,Period 3,Science,,6-7
+TTB001219,6,C,Thursday,Period 4,English,TCH000145,6-5
+TTB001220,6,C,Thursday,Lunch Break,Lunch,,6-3
+TTB001221,6,C,Thursday,Period 5,Computer,,6-4
+TTB001222,6,C,Thursday,Period 6,Social Science,,6-7
+TTB001223,6,C,Thursday,Period 7,Mathematics,TCH000731,6-6
+TTB001224,6,C,Thursday,Period 8,Hindi,TCH000396,6-3
+TTB001225,6,C,Friday,Period 1,Hindi,TCH000459,6-4
+TTB001226,6,C,Friday,Period 2,Science,,6-2
+TTB001227,6,C,Friday,Period 3,Social Science,,6-6
+TTB001228,6,C,Friday,Period 4,Mathematics,TCH000667,6-7
+TTB001229,6,C,Friday,Lunch Break,Lunch,,6-6
+TTB001230,6,C,Friday,Period 5,English,TCH000070,6-5
+TTB001231,6,C,Friday,Period 6,Computer,,6-8
+TTB001232,6,C,Friday,Period 7,Hindi,TCH000536,6-4
+TTB001233,6,C,Friday,Period 8,Science,,6-6
+TTB001234,6,C,Saturday,Period 1,Mathematics,TCH000113,6-5
+TTB001235,6,C,Saturday,Period 2,Hindi,TCH000283,6-2
+TTB001236,6,C,Saturday,Period 3,English,TCH000148,6-5
+TTB001237,6,C,Saturday,Period 4,Computer,,6-3
+TTB001238,6,C,Saturday,Lunch Break,Lunch,,6-7
+TTB001239,6,C,Saturday,Period 5,Science,,6-3
+TTB001240,6,C,Saturday,Period 6,Social Science,,6-7
+TTB001241,6,C,Saturday,Period 7,Mathematics,TCH000383,6-6
+TTB001242,6,C,Saturday,Period 8,Hindi,TCH000111,6-2
+TTB001243,6,D,Monday,Period 1,Computer,,6-2
+TTB001244,6,D,Monday,Period 2,Social Science,,6-3
+TTB001245,6,D,Monday,Period 3,Hindi,TCH000075,6-3
+TTB001246,6,D,Monday,Period 4,Science,,6-7
+TTB001247,6,D,Monday,Lunch Break,Lunch,,6-8
+TTB001248,6,D,Monday,Period 5,Mathematics,TCH000619,6-7
+TTB001249,6,D,Monday,Period 6,English,TCH000221,6-1
+TTB001250,6,D,Monday,Period 7,Computer,,6-2
+TTB001251,6,D,Monday,Period 8,Social Science,,6-6
+TTB001252,6,D,Tuesday,Period 1,Science,,6-5
+TTB001253,6,D,Tuesday,Period 2,Computer,,6-7
+TTB001254,6,D,Tuesday,Period 3,Hindi,TCH000396,6-2
+TTB001255,6,D,Tuesday,Period 4,Mathematics,TCH000770,6-4
+TTB001256,6,D,Tuesday,Lunch Break,Lunch,,6-3
+TTB001257,6,D,Tuesday,Period 5,English,TCH000784,6-3
+TTB001258,6,D,Tuesday,Period 6,Social Science,,6-3
+TTB001259,6,D,Tuesday,Period 7,Science,,6-5
+TTB001260,6,D,Tuesday,Period 8,Computer,,6-5
+TTB001261,6,D,Wednesday,Period 1,Social Science,,6-7
+TTB001262,6,D,Wednesday,Period 2,Computer,,6-5
+TTB001263,6,D,Wednesday,Period 3,English,TCH000859,6-5
+TTB001264,6,D,Wednesday,Period 4,Hindi,TCH000529,6-2
+TTB001265,6,D,Wednesday,Lunch Break,Lunch,,6-6
+TTB001266,6,D,Wednesday,Period 5,Science,,6-5
+TTB001267,6,D,Wednesday,Period 6,Mathematics,TCH000973,6-4
+TTB001268,6,D,Wednesday,Period 7,Social Science,,6-8
+TTB001269,6,D,Wednesday,Period 8,Computer,,6-4
+TTB001270,6,D,Thursday,Period 1,Mathematics,TCH000975,6-7
+TTB001271,6,D,Thursday,Period 2,Social Science,,6-6
+TTB001272,6,D,Thursday,Period 3,Computer,,6-7
+TTB001273,6,D,Thursday,Period 4,Hindi,TCH000337,6-8
+TTB001274,6,D,Thursday,Lunch Break,Lunch,,6-6
+TTB001275,6,D,Thursday,Period 5,English,TCH000888,6-3
+TTB001276,6,D,Thursday,Period 6,Science,,6-5
+TTB001277,6,D,Thursday,Period 7,Mathematics,TCH000385,6-4
+TTB001278,6,D,Thursday,Period 8,Social Science,,6-8
+TTB001279,6,D,Friday,Period 1,English,TCH000977,6-4
+TTB001280,6,D,Friday,Period 2,Computer,,6-6
+TTB001281,6,D,Friday,Period 3,Social Science,,6-7
+TTB001282,6,D,Friday,Period 4,Science,,6-5
+TTB001283,6,D,Friday,Lunch Break,Lunch,,6-7
+TTB001284,6,D,Friday,Period 5,Hindi,TCH000366,6-2
+TTB001285,6,D,Friday,Period 6,Mathematics,TCH000966,6-4
+TTB001286,6,D,Friday,Period 7,English,TCH000330,6-1
+TTB001287,6,D,Friday,Period 8,Computer,,6-8
+TTB001288,6,D,Saturday,Period 1,Mathematics,TCH000853,6-7
+TTB001289,6,D,Saturday,Period 2,English,TCH000992,6-3
+TTB001290,6,D,Saturday,Period 3,Social Science,,6-5
+TTB001291,6,D,Saturday,Period 4,Science,,6-4
+TTB001292,6,D,Saturday,Lunch Break,Lunch,,6-5
+TTB001293,6,D,Saturday,Period 5,Hindi,TCH000815,6-3
+TTB001294,6,D,Saturday,Period 6,Computer,,6-7
+TTB001295,6,D,Saturday,Period 7,Mathematics,TCH000827,6-7
+TTB001296,6,D,Saturday,Period 8,English,TCH000142,6-8
+TTB001297,7,A,Monday,Period 1,English,TCH000077,7-6
+TTB001298,7,A,Monday,Period 2,Hindi,TCH000867,7-2
+TTB001299,7,A,Monday,Period 3,Mathematics,TCH000133,7-4
+TTB001300,7,A,Monday,Period 4,Computer,,7-6
+TTB001301,7,A,Monday,Lunch Break,Lunch,,7-3
+TTB001302,7,A,Monday,Period 5,Science,,7-1
+TTB001303,7,A,Monday,Period 6,Social Science,,7-7
+TTB001304,7,A,Monday,Period 7,English,TCH000675,7-7
+TTB001305,7,A,Monday,Period 8,Hindi,TCH000111,7-1
+TTB001306,7,A,Tuesday,Period 1,Science,,7-8
+TTB001307,7,A,Tuesday,Period 2,Computer,,7-6
+TTB001308,7,A,Tuesday,Period 3,Social Science,,7-7
+TTB001309,7,A,Tuesday,Period 4,Hindi,TCH000520,7-3
+TTB001310,7,A,Tuesday,Lunch Break,Lunch,,7-6
+TTB001311,7,A,Tuesday,Period 5,Mathematics,TCH000033,7-8
+TTB001312,7,A,Tuesday,Period 6,English,TCH000221,7-5
+TTB001313,7,A,Tuesday,Period 7,Science,,7-7
+TTB001314,7,A,Tuesday,Period 8,Computer,,7-2
+TTB001315,7,A,Wednesday,Period 1,Computer,,7-8
+TTB001316,7,A,Wednesday,Period 2,Science,,7-4
+TTB001317,7,A,Wednesday,Period 3,Social Science,,7-8
+TTB001318,7,A,Wednesday,Period 4,Mathematics,TCH000400,7-8
+TTB001319,7,A,Wednesday,Lunch Break,Lunch,,7-2
+TTB001320,7,A,Wednesday,Period 5,Hindi,TCH000465,7-8
+TTB001321,7,A,Wednesday,Period 6,English,TCH000660,7-2
+TTB001322,7,A,Wednesday,Period 7,Computer,,7-5
+TTB001323,7,A,Wednesday,Period 8,Science,,7-1
+TTB001324,7,A,Thursday,Period 1,Mathematics,TCH000731,7-3
+TTB001325,7,A,Thursday,Period 2,Science,,7-4
+TTB001326,7,A,Thursday,Period 3,Hindi,TCH000590,7-3
+TTB001327,7,A,Thursday,Period 4,Social Science,,7-3
+TTB001328,7,A,Thursday,Lunch Break,Lunch,,7-6
+TTB001329,7,A,Thursday,Period 5,English,TCH000887,7-8
+TTB001330,7,A,Thursday,Period 6,Computer,,7-4
+TTB001331,7,A,Thursday,Period 7,Mathematics,TCH000829,7-7
+TTB001332,7,A,Thursday,Period 8,Science,,7-3
+TTB001333,7,A,Friday,Period 1,Computer,,7-8
+TTB001334,7,A,Friday,Period 2,Mathematics,TCH000653,7-7
+TTB001335,7,A,Friday,Period 3,English,TCH000794,7-1
+TTB001336,7,A,Friday,Period 4,Social Science,,7-4
+TTB001337,7,A,Friday,Lunch Break,Lunch,,7-4
+TTB001338,7,A,Friday,Period 5,Science,,7-5
+TTB001339,7,A,Friday,Period 6,Hindi,TCH000918,7-2
+TTB001340,7,A,Friday,Period 7,Computer,,7-2
+TTB001341,7,A,Friday,Period 8,Mathematics,TCH000829,7-3
+TTB001342,7,A,Saturday,Period 1,Social Science,,7-5
+TTB001343,7,A,Saturday,Period 2,English,TCH000977,7-6
+TTB001344,7,A,Saturday,Period 3,Science,,7-7
+TTB001345,7,A,Saturday,Period 4,Hindi,TCH000726,7-7
+TTB001346,7,A,Saturday,Lunch Break,Lunch,,7-2
+TTB001347,7,A,Saturday,Period 5,Computer,,7-6
+TTB001348,7,A,Saturday,Period 6,Mathematics,TCH000406,7-8
+TTB001349,7,A,Saturday,Period 7,Social Science,,7-3
+TTB001350,7,A,Saturday,Period 8,English,TCH000641,7-2
+TTB001351,7,B,Monday,Period 1,Social Science,,7-5
+TTB001352,7,B,Monday,Period 2,Science,,7-2
+TTB001353,7,B,Monday,Period 3,English,TCH000330,7-6
+TTB001354,7,B,Monday,Period 4,Mathematics,TCH000745,7-3
+TTB001355,7,B,Monday,Lunch Break,Lunch,,7-7
+TTB001356,7,B,Monday,Period 5,Hindi,TCH000440,7-3
+TTB001357,7,B,Monday,Period 6,Computer,,7-7
+TTB001358,7,B,Monday,Period 7,Social Science,,7-7
+TTB001359,7,B,Monday,Period 8,Science,,7-3
+TTB001360,7,B,Tuesday,Period 1,Computer,,7-8
+TTB001361,7,B,Tuesday,Period 2,English,TCH000609,7-3
+TTB001362,7,B,Tuesday,Period 3,Mathematics,TCH000214,7-6
+TTB001363,7,B,Tuesday,Period 4,Hindi,TCH000490,7-1
+TTB001364,7,B,Tuesday,Lunch Break,Lunch,,7-6
+TTB001365,7,B,Tuesday,Period 5,Social Science,,7-1
+TTB001366,7,B,Tuesday,Period 6,Science,,7-8
+TTB001367,7,B,Tuesday,Period 7,Computer,,7-3
+TTB001368,7,B,Tuesday,Period 8,English,TCH000386,7-7
+TTB001369,7,B,Wednesday,Period 1,English,TCH000848,7-8
+TTB001370,7,B,Wednesday,Period 2,Mathematics,TCH000567,7-3
+TTB001371,7,B,Wednesday,Period 3,Hindi,TCH000068,7-1
+TTB001372,7,B,Wednesday,Period 4,Science,,7-4
+TTB001373,7,B,Wednesday,Lunch Break,Lunch,,7-5
+TTB001374,7,B,Wednesday,Period 5,Computer,,7-1
+TTB001375,7,B,Wednesday,Period 6,Social Science,,7-5
+TTB001376,7,B,Wednesday,Period 7,English,TCH000450,7-5
+TTB001377,7,B,Wednesday,Period 8,Mathematics,TCH000187,7-8
+TTB001378,7,B,Thursday,Period 1,Hindi,TCH000299,7-6
+TTB001379,7,B,Thursday,Period 2,Computer,,7-1
+TTB001380,7,B,Thursday,Period 3,Mathematics,TCH000809,7-8
+TTB001381,7,B,Thursday,Period 4,English,TCH000437,7-7
+TTB001382,7,B,Thursday,Lunch Break,Lunch,,7-2
+TTB001383,7,B,Thursday,Period 5,Science,,7-4
+TTB001384,7,B,Thursday,Period 6,Social Science,,7-5
+TTB001385,7,B,Thursday,Period 7,Hindi,TCH000028,7-8
+TTB001386,7,B,Thursday,Period 8,Computer,,7-5
+TTB001387,7,B,Friday,Period 1,Hindi,TCH000230,7-6
+TTB001388,7,B,Friday,Period 2,Computer,,7-7
+TTB001389,7,B,Friday,Period 3,Social Science,,7-3
+TTB001390,7,B,Friday,Period 4,Science,,7-3
+TTB001391,7,B,Friday,Lunch Break,Lunch,,7-4
+TTB001392,7,B,Friday,Period 5,English,TCH000410,7-1
+TTB001393,7,B,Friday,Period 6,Mathematics,TCH000622,7-6
+TTB001394,7,B,Friday,Period 7,Hindi,TCH000618,7-5
+TTB001395,7,B,Friday,Period 8,Computer,,7-3
+TTB001396,7,B,Saturday,Period 1,English,TCH000182,7-3
+TTB001397,7,B,Saturday,Period 2,Hindi,TCH000918,7-7
+TTB001398,7,B,Saturday,Period 3,Science,,7-1
+TTB001399,7,B,Saturday,Period 4,Social Science,,7-5
+TTB001400,7,B,Saturday,Lunch Break,Lunch,,7-3
+TTB001401,7,B,Saturday,Period 5,Computer,,7-3
+TTB001402,7,B,Saturday,Period 6,Mathematics,TCH000316,7-3
+TTB001403,7,B,Saturday,Period 7,English,TCH000672,7-4
+TTB001404,7,B,Saturday,Period 8,Hindi,TCH000920,7-7
+TTB001405,7,C,Monday,Period 1,English,TCH000783,7-8
+TTB001406,7,C,Monday,Period 2,Social Science,,7-2
+TTB001407,7,C,Monday,Period 3,Computer,,7-2
+TTB001408,7,C,Monday,Period 4,Mathematics,TCH000458,7-5
+TTB001409,7,C,Monday,Lunch Break,Lunch,,7-6
+TTB001410,7,C,Monday,Period 5,Hindi,TCH000516,7-8
+TTB001411,7,C,Monday,Period 6,Science,,7-6
+TTB001412,7,C,Monday,Period 7,English,TCH000007,7-2
+TTB001413,7,C,Monday,Period 8,Social Science,,7-8
+TTB001414,7,C,Tuesday,Period 1,Science,,7-4
+TTB001415,7,C,Tuesday,Period 2,Hindi,TCH000451,7-4
+TTB001416,7,C,Tuesday,Period 3,Social Science,,7-8
+TTB001417,7,C,Tuesday,Period 4,English,TCH000581,7-6
+TTB001418,7,C,Tuesday,Lunch Break,Lunch,,7-5
+TTB001419,7,C,Tuesday,Period 5,Mathematics,TCH000392,7-3
+TTB001420,7,C,Tuesday,Period 6,Computer,,7-8
+TTB001421,7,C,Tuesday,Period 7,Science,,7-6
+TTB001422,7,C,Tuesday,Period 8,Hindi,TCH000847,7-1
+TTB001423,7,C,Wednesday,Period 1,Hindi,TCH000199,7-8
+TTB001424,7,C,Wednesday,Period 2,Mathematics,TCH000533,7-1
+TTB001425,7,C,Wednesday,Period 3,Social Science,,7-7
+TTB001426,7,C,Wednesday,Period 4,Science,,7-4
+TTB001427,7,C,Wednesday,Lunch Break,Lunch,,7-3
+TTB001428,7,C,Wednesday,Period 5,Computer,,7-5
+TTB001429,7,C,Wednesday,Period 6,English,TCH000290,7-5
+TTB001430,7,C,Wednesday,Period 7,Hindi,TCH000075,7-6
+TTB001431,7,C,Wednesday,Period 8,Mathematics,TCH000320,7-2
+TTB001432,7,C,Thursday,Period 1,Science,,7-4
+TTB001433,7,C,Thursday,Period 2,Computer,,7-7
+TTB001434,7,C,Thursday,Period 3,Social Science,,7-2
+TTB001435,7,C,Thursday,Period 4,English,TCH000182,7-1
+TTB001436,7,C,Thursday,Lunch Break,Lunch,,7-4
+TTB001437,7,C,Thursday,Period 5,Hindi,TCH000529,7-2
+TTB001438,7,C,Thursday,Period 6,Mathematics,TCH000163,7-4
+TTB001439,7,C,Thursday,Period 7,Science,,7-8
+TTB001440,7,C,Thursday,Period 8,Computer,,7-1
+TTB001441,7,C,Friday,Period 1,Social Science,,7-8
+TTB001442,7,C,Friday,Period 2,Science,,7-2
+TTB001443,7,C,Friday,Period 3,Hindi,TCH000266,7-7
+TTB001444,7,C,Friday,Period 4,Computer,,7-2
+TTB001445,7,C,Friday,Lunch Break,Lunch,,7-2
+TTB001446,7,C,Friday,Period 5,Mathematics,TCH000133,7-6
+TTB001447,7,C,Friday,Period 6,English,TCH000766,7-5
+TTB001448,7,C,Friday,Period 7,Social Science,,7-3
+TTB001449,7,C,Friday,Period 8,Science,,7-7
+TTB001450,7,C,Saturday,Period 1,Social Science,,7-3
+TTB001451,7,C,Saturday,Period 2,Science,,7-8
+TTB001452,7,C,Saturday,Period 3,Mathematics,TCH000400,7-4
+TTB001453,7,C,Saturday,Period 4,English,TCH000272,7-7
+TTB001454,7,C,Saturday,Lunch Break,Lunch,,7-8
+TTB001455,7,C,Saturday,Period 5,Computer,,7-4
+TTB001456,7,C,Saturday,Period 6,Hindi,TCH000075,7-2
+TTB001457,7,C,Saturday,Period 7,Social Science,,7-3
+TTB001458,7,C,Saturday,Period 8,Science,,7-2
+TTB001459,7,D,Monday,Period 1,English,TCH000265,7-4
+TTB001460,7,D,Monday,Period 2,Computer,,7-5
+TTB001461,7,D,Monday,Period 3,Hindi,TCH000801,7-2
+TTB001462,7,D,Monday,Period 4,Mathematics,TCH000316,7-5
+TTB001463,7,D,Monday,Lunch Break,Lunch,,7-1
+TTB001464,7,D,Monday,Period 5,Science,,7-5
+TTB001465,7,D,Monday,Period 6,Social Science,,7-4
+TTB001466,7,D,Monday,Period 7,English,TCH000372,7-7
+TTB001467,7,D,Monday,Period 8,Computer,,7-5
+TTB001468,7,D,Tuesday,Period 1,Social Science,,7-2
+TTB001469,7,D,Tuesday,Period 2,Mathematics,TCH000312,7-8
+TTB001470,7,D,Tuesday,Period 3,Science,,7-2
+TTB001471,7,D,Tuesday,Period 4,Hindi,TCH000606,7-1
+TTB001472,7,D,Tuesday,Lunch Break,Lunch,,7-6
+TTB001473,7,D,Tuesday,Period 5,English,TCH000660,7-3
+TTB001474,7,D,Tuesday,Period 6,Computer,,7-7
+TTB001475,7,D,Tuesday,Period 7,Social Science,,7-7
+TTB001476,7,D,Tuesday,Period 8,Mathematics,TCH000408,7-3
+TTB001477,7,D,Wednesday,Period 1,Hindi,TCH000002,7-5
+TTB001478,7,D,Wednesday,Period 2,Computer,,7-4
+TTB001479,7,D,Wednesday,Period 3,Mathematics,TCH000046,7-1
+TTB001480,7,D,Wednesday,Period 4,Social Science,,7-7
+TTB001481,7,D,Wednesday,Lunch Break,Lunch,,7-5
+TTB001482,7,D,Wednesday,Period 5,English,TCH000996,7-7
+TTB001483,7,D,Wednesday,Period 6,Science,,7-7
+TTB001484,7,D,Wednesday,Period 7,Hindi,TCH000867,7-7
+TTB001485,7,D,Wednesday,Period 8,Computer,,7-2
+TTB001486,7,D,Thursday,Period 1,Mathematics,TCH000374,7-2
+TTB001487,7,D,Thursday,Period 2,English,TCH000410,7-3
+TTB001488,7,D,Thursday,Period 3,Science,,7-6
+TTB001489,7,D,Thursday,Period 4,Hindi,TCH000399,7-2
+TTB001490,7,D,Thursday,Lunch Break,Lunch,,7-5
+TTB001491,7,D,Thursday,Period 5,Social Science,,7-7
+TTB001492,7,D,Thursday,Period 6,Computer,,7-4
+TTB001493,7,D,Thursday,Period 7,Mathematics,TCH000074,7-4
+TTB001494,7,D,Thursday,Period 8,English,TCH000172,7-7
+TTB001495,7,D,Friday,Period 1,Mathematics,TCH000158,7-1
+TTB001496,7,D,Friday,Period 2,Social Science,,7-3
+TTB001497,7,D,Friday,Period 3,Hindi,TCH000867,7-1
+TTB001498,7,D,Friday,Period 4,Computer,,7-3
+TTB001499,7,D,Friday,Lunch Break,Lunch,,7-8
+TTB001500,7,D,Friday,Period 5,Science,,7-6
+TTB001501,7,D,Friday,Period 6,English,TCH000564,7-3
+TTB001502,7,D,Friday,Period 7,Mathematics,TCH000412,7-3
+TTB001503,7,D,Friday,Period 8,Social Science,,7-5
+TTB001504,7,D,Saturday,Period 1,Science,,7-5
+TTB001505,7,D,Saturday,Period 2,Mathematics,TCH000594,7-2
+TTB001506,7,D,Saturday,Period 3,Hindi,TCH000294,7-2
+TTB001507,7,D,Saturday,Period 4,Social Science,,7-8
+TTB001508,7,D,Saturday,Lunch Break,Lunch,,7-8
+TTB001509,7,D,Saturday,Period 5,English,TCH000756,7-1
+TTB001510,7,D,Saturday,Period 6,Computer,,7-8
+TTB001511,7,D,Saturday,Period 7,Science,,7-3
+TTB001512,7,D,Saturday,Period 8,Mathematics,TCH000412,7-3
+TTB001513,8,A,Monday,Period 1,Hindi,TCH000043,8-1
+TTB001514,8,A,Monday,Period 2,Computer,,8-4
+TTB001515,8,A,Monday,Period 3,Science,,8-1
+TTB001516,8,A,Monday,Period 4,Social Science,,8-8
+TTB001517,8,A,Monday,Lunch Break,Lunch,,8-6
+TTB001518,8,A,Monday,Period 5,English,TCH000792,8-3
+TTB001519,8,A,Monday,Period 6,Mathematics,TCH000205,8-1
+TTB001520,8,A,Monday,Period 7,Hindi,TCH000629,8-7
+TTB001521,8,A,Monday,Period 8,Computer,,8-4
+TTB001522,8,A,Tuesday,Period 1,English,TCH000586,8-2
+TTB001523,8,A,Tuesday,Period 2,Social Science,,8-6
+TTB001524,8,A,Tuesday,Period 3,Computer,,8-2
+TTB001525,8,A,Tuesday,Period 4,Science,,8-1
+TTB001526,8,A,Tuesday,Lunch Break,Lunch,,8-3
+TTB001527,8,A,Tuesday,Period 5,Hindi,TCH000234,8-1
+TTB001528,8,A,Tuesday,Period 6,Mathematics,TCH000982,8-7
+TTB001529,8,A,Tuesday,Period 7,English,TCH000132,8-8
+TTB001530,8,A,Tuesday,Period 8,Social Science,,8-5
+TTB001531,8,A,Wednesday,Period 1,Science,,8-1
+TTB001532,8,A,Wednesday,Period 2,Hindi,TCH000368,8-4
+TTB001533,8,A,Wednesday,Period 3,Social Science,,8-5
+TTB001534,8,A,Wednesday,Period 4,English,TCH000651,8-4
+TTB001535,8,A,Wednesday,Lunch Break,Lunch,,8-8
+TTB001536,8,A,Wednesday,Period 5,Computer,,8-6
+TTB001537,8,A,Wednesday,Period 6,Mathematics,TCH000653,8-8
+TTB001538,8,A,Wednesday,Period 7,Science,,8-4
+TTB001539,8,A,Wednesday,Period 8,Hindi,TCH000901,8-4
+TTB001540,8,A,Thursday,Period 1,Computer,,8-6
+TTB001541,8,A,Thursday,Period 2,Mathematics,TCH000693,8-1
+TTB001542,8,A,Thursday,Period 3,Social Science,,8-6
+TTB001543,8,A,Thursday,Period 4,Science,,8-1
+TTB001544,8,A,Thursday,Lunch Break,Lunch,,8-7
+TTB001545,8,A,Thursday,Period 5,English,TCH000656,8-2
+TTB001546,8,A,Thursday,Period 6,Hindi,TCH000230,8-4
+TTB001547,8,A,Thursday,Period 7,Computer,,8-7
+TTB001548,8,A,Thursday,Period 8,Mathematics,TCH000567,8-1
+TTB001549,8,A,Friday,Period 1,Computer,,8-7
+TTB001550,8,A,Friday,Period 2,Social Science,,8-6
+TTB001551,8,A,Friday,Period 3,Science,,8-8
+TTB001552,8,A,Friday,Period 4,English,TCH000148,8-2
+TTB001553,8,A,Friday,Lunch Break,Lunch,,8-3
+TTB001554,8,A,Friday,Period 5,Mathematics,TCH000693,8-7
+TTB001555,8,A,Friday,Period 6,Hindi,TCH000057,8-1
+TTB001556,8,A,Friday,Period 7,Computer,,8-7
+TTB001557,8,A,Friday,Period 8,Social Science,,8-3
+TTB001558,8,A,Saturday,Period 1,English,TCH000674,8-6
+TTB001559,8,A,Saturday,Period 2,Science,,8-8
+TTB001560,8,A,Saturday,Period 3,Computer,,8-5
+TTB001561,8,A,Saturday,Period 4,Social Science,,8-4
+TTB001562,8,A,Saturday,Lunch Break,Lunch,,8-2
+TTB001563,8,A,Saturday,Period 5,Mathematics,TCH000973,8-4
+TTB001564,8,A,Saturday,Period 6,Hindi,TCH000174,8-2
+TTB001565,8,A,Saturday,Period 7,English,TCH000284,8-2
+TTB001566,8,A,Saturday,Period 8,Science,,8-3
+TTB001567,8,B,Monday,Period 1,Social Science,,8-6
+TTB001568,8,B,Monday,Period 2,English,TCH000411,8-8
+TTB001569,8,B,Monday,Period 3,Hindi,TCH000325,8-8
+TTB001570,8,B,Monday,Period 4,Mathematics,TCH000329,8-2
+TTB001571,8,B,Monday,Lunch Break,Lunch,,8-2
+TTB001572,8,B,Monday,Period 5,Computer,,8-3
+TTB001573,8,B,Monday,Period 6,Science,,8-5
+TTB001574,8,B,Monday,Period 7,Social Science,,8-1
+TTB001575,8,B,Monday,Period 8,English,TCH000437,8-6
+TTB001576,8,B,Tuesday,Period 1,Social Science,,8-1
+TTB001577,8,B,Tuesday,Period 2,Mathematics,TCH000731,8-5
+TTB001578,8,B,Tuesday,Period 3,Science,,8-5
+TTB001579,8,B,Tuesday,Period 4,Computer,,8-3
+TTB001580,8,B,Tuesday,Lunch Break,Lunch,,8-1
+TTB001581,8,B,Tuesday,Period 5,English,TCH000814,8-8
+TTB001582,8,B,Tuesday,Period 6,Hindi,TCH000635,8-4
+TTB001583,8,B,Tuesday,Period 7,Social Science,,8-2
+TTB001584,8,B,Tuesday,Period 8,Mathematics,TCH000542,8-2
+TTB001585,8,B,Wednesday,Period 1,Computer,,8-3
+TTB001586,8,B,Wednesday,Period 2,Mathematics,TCH000217,8-7
+TTB001587,8,B,Wednesday,Period 3,Science,,8-6
+TTB001588,8,B,Wednesday,Period 4,Social Science,,8-2
+TTB001589,8,B,Wednesday,Lunch Break,Lunch,,8-5
+TTB001590,8,B,Wednesday,Period 5,English,TCH000145,8-1
+TTB001591,8,B,Wednesday,Period 6,Hindi,TCH000052,8-4
+TTB001592,8,B,Wednesday,Period 7,Computer,,8-8
+TTB001593,8,B,Wednesday,Period 8,Mathematics,TCH000839,8-3
+TTB001594,8,B,Thursday,Period 1,Social Science,,8-1
+TTB001595,8,B,Thursday,Period 2,Hindi,TCH000202,8-7
+TTB001596,8,B,Thursday,Period 3,Science,,8-7
+TTB001597,8,B,Thursday,Period 4,Computer,,8-8
+TTB001598,8,B,Thursday,Lunch Break,Lunch,,8-1
+TTB001599,8,B,Thursday,Period 5,Mathematics,TCH000436,8-7
+TTB001600,8,B,Thursday,Period 6,English,TCH000323,8-6
+TTB001601,8,B,Thursday,Period 7,Social Science,,8-4
+TTB001602,8,B,Thursday,Period 8,Hindi,TCH000208,8-5
+TTB001603,8,B,Friday,Period 1,Social Science,,8-5
+TTB001604,8,B,Friday,Period 2,Computer,,8-8
+TTB001605,8,B,Friday,Period 3,English,TCH000831,8-8
+TTB001606,8,B,Friday,Period 4,Hindi,TCH000050,8-2
+TTB001607,8,B,Friday,Lunch Break,Lunch,,8-5
+TTB001608,8,B,Friday,Period 5,Science,,8-7
+TTB001609,8,B,Friday,Period 6,Mathematics,TCH000167,8-7
+TTB001610,8,B,Friday,Period 7,Social Science,,8-4
+TTB001611,8,B,Friday,Period 8,Computer,,8-4
+TTB001612,8,B,Saturday,Period 1,Science,,8-8
+TTB001613,8,B,Saturday,Period 2,Mathematics,TCH000608,8-8
+TTB001614,8,B,Saturday,Period 3,Hindi,TCH000357,8-6
+TTB001615,8,B,Saturday,Period 4,English,TCH000794,8-5
+TTB001616,8,B,Saturday,Lunch Break,Lunch,,8-3
+TTB001617,8,B,Saturday,Period 5,Social Science,,8-1
+TTB001618,8,B,Saturday,Period 6,Computer,,8-6
+TTB001619,8,B,Saturday,Period 7,Science,,8-4
+TTB001620,8,B,Saturday,Period 8,Mathematics,TCH000033,8-5
+TTB001621,8,C,Monday,Period 1,Hindi,TCH000199,8-2
+TTB001622,8,C,Monday,Period 2,Computer,,8-4
+TTB001623,8,C,Monday,Period 3,Social Science,,8-4
+TTB001624,8,C,Monday,Period 4,Mathematics,TCH000345,8-1
+TTB001625,8,C,Monday,Lunch Break,Lunch,,8-4
+TTB001626,8,C,Monday,Period 5,Science,,8-7
+TTB001627,8,C,Monday,Period 6,English,TCH000741,8-3
+TTB001628,8,C,Monday,Period 7,Hindi,TCH000207,8-4
+TTB001629,8,C,Monday,Period 8,Computer,,8-6
+TTB001630,8,C,Tuesday,Period 1,Science,,8-3
+TTB001631,8,C,Tuesday,Period 2,Hindi,TCH000652,8-4
+TTB001632,8,C,Tuesday,Period 3,Social Science,,8-8
+TTB001633,8,C,Tuesday,Period 4,English,TCH000657,8-3
+TTB001634,8,C,Tuesday,Lunch Break,Lunch,,8-8
+TTB001635,8,C,Tuesday,Period 5,Mathematics,TCH000040,8-2
+TTB001636,8,C,Tuesday,Period 6,Computer,,8-1
+TTB001637,8,C,Tuesday,Period 7,Science,,8-4
+TTB001638,8,C,Tuesday,Period 8,Hindi,TCH000724,8-4
+TTB001639,8,C,Wednesday,Period 1,Mathematics,TCH000963,8-4
+TTB001640,8,C,Wednesday,Period 2,Hindi,TCH000162,8-6
+TTB001641,8,C,Wednesday,Period 3,Computer,,8-3
+TTB001642,8,C,Wednesday,Period 4,Science,,8-6
+TTB001643,8,C,Wednesday,Lunch Break,Lunch,,8-1
+TTB001644,8,C,Wednesday,Period 5,Social Science,,8-1
+TTB001645,8,C,Wednesday,Period 6,English,TCH000271,8-3
+TTB001646,8,C,Wednesday,Period 7,Mathematics,TCH000823,8-2
+TTB001647,8,C,Wednesday,Period 8,Hindi,TCH000606,8-6
+TTB001648,8,C,Thursday,Period 1,Hindi,TCH000340,8-5
+TTB001649,8,C,Thursday,Period 2,Computer,,8-6
+TTB001650,8,C,Thursday,Period 3,Social Science,,8-3
+TTB001651,8,C,Thursday,Period 4,Science,,8-3
+TTB001652,8,C,Thursday,Lunch Break,Lunch,,8-7
+TTB001653,8,C,Thursday,Period 5,Mathematics,TCH000827,8-8
+TTB001654,8,C,Thursday,Period 6,English,TCH000660,8-3
+TTB001655,8,C,Thursday,Period 7,Hindi,TCH000879,8-6
+TTB001656,8,C,Thursday,Period 8,Computer,,8-4
+TTB001657,8,C,Friday,Period 1,English,TCH000632,8-3
+TTB001658,8,C,Friday,Period 2,Mathematics,TCH000205,8-1
+TTB001659,8,C,Friday,Period 3,Science,,8-7
+TTB001660,8,C,Friday,Period 4,Hindi,TCH000926,8-1
+TTB001661,8,C,Friday,Lunch Break,Lunch,,8-3
+TTB001662,8,C,Friday,Period 5,Social Science,,8-6
+TTB001663,8,C,Friday,Period 6,Computer,,8-4
+TTB001664,8,C,Friday,Period 7,English,TCH000221,8-8
+TTB001665,8,C,Friday,Period 8,Mathematics,TCH000168,8-6
+TTB001666,8,C,Saturday,Period 1,Social Science,,8-3
+TTB001667,8,C,Saturday,Period 2,Mathematics,TCH000693,8-2
+TTB001668,8,C,Saturday,Period 3,Science,,8-6
+TTB001669,8,C,Saturday,Period 4,Hindi,TCH000490,8-1
+TTB001670,8,C,Saturday,Lunch Break,Lunch,,8-5
+TTB001671,8,C,Saturday,Period 5,English,TCH000411,8-4
+TTB001672,8,C,Saturday,Period 6,Computer,,8-2
+TTB001673,8,C,Saturday,Period 7,Social Science,,8-6
+TTB001674,8,C,Saturday,Period 8,Mathematics,TCH000320,8-2
+TTB001675,8,D,Monday,Period 1,Science,,8-7
+TTB001676,8,D,Monday,Period 2,Mathematics,TCH000986,8-3
+TTB001677,8,D,Monday,Period 3,Hindi,TCH000427,8-8
+TTB001678,8,D,Monday,Period 4,Social Science,,8-7
+TTB001679,8,D,Monday,Lunch Break,Lunch,,8-6
+TTB001680,8,D,Monday,Period 5,English,TCH000783,8-2
+TTB001681,8,D,Monday,Period 6,Computer,,8-8
+TTB001682,8,D,Monday,Period 7,Science,,8-4
+TTB001683,8,D,Monday,Period 8,Mathematics,TCH000180,8-8
+TTB001684,8,D,Tuesday,Period 1,Science,,8-5
+TTB001685,8,D,Tuesday,Period 2,Hindi,TCH000111,8-2
+TTB001686,8,D,Tuesday,Period 3,Social Science,,8-6
+TTB001687,8,D,Tuesday,Period 4,Mathematics,TCH000187,8-7
+TTB001688,8,D,Tuesday,Lunch Break,Lunch,,8-3
+TTB001689,8,D,Tuesday,Period 5,Computer,,8-2
+TTB001690,8,D,Tuesday,Period 6,English,TCH000177,8-6
+TTB001691,8,D,Tuesday,Period 7,Science,,8-8
+TTB001692,8,D,Tuesday,Period 8,Hindi,TCH000879,8-1
+TTB001693,8,D,Wednesday,Period 1,Social Science,,8-2
+TTB001694,8,D,Wednesday,Period 2,Mathematics,TCH000390,8-4
+TTB001695,8,D,Wednesday,Period 3,English,TCH000372,8-7
+TTB001696,8,D,Wednesday,Period 4,Computer,,8-5
+TTB001697,8,D,Wednesday,Lunch Break,Lunch,,8-5
+TTB001698,8,D,Wednesday,Period 5,Hindi,TCH000322,8-4
+TTB001699,8,D,Wednesday,Period 6,Science,,8-2
+TTB001700,8,D,Wednesday,Period 7,Social Science,,8-1
+TTB001701,8,D,Wednesday,Period 8,Mathematics,TCH000447,8-8
+TTB001702,8,D,Thursday,Period 1,Science,,8-2
+TTB001703,8,D,Thursday,Period 2,Computer,,8-5
+TTB001704,8,D,Thursday,Period 3,Social Science,,8-8
+TTB001705,8,D,Thursday,Period 4,Mathematics,TCH000217,8-2
+TTB001706,8,D,Thursday,Lunch Break,Lunch,,8-1
+TTB001707,8,D,Thursday,Period 5,English,TCH000410,8-3
+TTB001708,8,D,Thursday,Period 6,Hindi,TCH000767,8-5
+TTB001709,8,D,Thursday,Period 7,Science,,8-2
+TTB001710,8,D,Thursday,Period 8,Computer,,8-8
+TTB001711,8,D,Friday,Period 1,Computer,,8-5
+TTB001712,8,D,Friday,Period 2,Social Science,,8-2
+TTB001713,8,D,Friday,Period 3,Hindi,TCH000801,8-7
+TTB001714,8,D,Friday,Period 4,Science,,8-3
+TTB001715,8,D,Friday,Lunch Break,Lunch,,8-6
+TTB001716,8,D,Friday,Period 5,Mathematics,TCH000949,8-7
+TTB001717,8,D,Friday,Period 6,English,TCH000766,8-3
+TTB001718,8,D,Friday,Period 7,Computer,,8-8
+TTB001719,8,D,Friday,Period 8,Social Science,,8-1
+TTB001720,8,D,Saturday,Period 1,Computer,,8-5
+TTB001721,8,D,Saturday,Period 2,English,TCH000119,8-3
+TTB001722,8,D,Saturday,Period 3,Hindi,TCH000918,8-2
+TTB001723,8,D,Saturday,Period 4,Social Science,,8-2
+TTB001724,8,D,Saturday,Lunch Break,Lunch,,8-6
+TTB001725,8,D,Saturday,Period 5,Science,,8-7
+TTB001726,8,D,Saturday,Period 6,Mathematics,TCH000986,8-4
+TTB001727,8,D,Saturday,Period 7,Computer,,8-1
+TTB001728,8,D,Saturday,Period 8,English,TCH000794,8-7
+TTB001729,9,A,Monday,Period 1,English,TCH000147,9-7
+TTB001730,9,A,Monday,Period 2,Mathematics,TCH000955,9-1
+TTB001731,9,A,Monday,Period 3,Computer,,9-3
+TTB001732,9,A,Monday,Period 4,Hindi,TCH000135,9-8
+TTB001733,9,A,Monday,Lunch Break,Lunch,,9-3
+TTB001734,9,A,Monday,Period 5,Science,,9-3
+TTB001735,9,A,Monday,Period 6,Social Science,,9-4
+TTB001736,9,A,Monday,Period 7,English,TCH000386,9-3
+TTB001737,9,A,Monday,Period 8,Mathematics,TCH000046,9-7
+TTB001738,9,A,Tuesday,Period 1,Social Science,,9-5
+TTB001739,9,A,Tuesday,Period 2,Computer,,9-6
+TTB001740,9,A,Tuesday,Period 3,Mathematics,TCH000961,9-2
+TTB001741,9,A,Tuesday,Period 4,Hindi,TCH000075,9-7
+TTB001742,9,A,Tuesday,Lunch Break,Lunch,,9-7
+TTB001743,9,A,Tuesday,Period 5,Science,,9-6
+TTB001744,9,A,Tuesday,Period 6,English,TCH000598,9-8
+TTB001745,9,A,Tuesday,Period 7,Social Science,,9-1
+TTB001746,9,A,Tuesday,Period 8,Computer,,9-7
+TTB001747,9,A,Wednesday,Period 1,Social Science,,9-2
+TTB001748,9,A,Wednesday,Period 2,Mathematics,TCH000622,9-2
+TTB001749,9,A,Wednesday,Period 3,Computer,,9-5
+TTB001750,9,A,Wednesday,Period 4,Hindi,TCH000618,9-6
+TTB001751,9,A,Wednesday,Lunch Break,Lunch,,9-7
+TTB001752,9,A,Wednesday,Period 5,Science,,9-5
+TTB001753,9,A,Wednesday,Period 6,English,TCH000792,9-8
+TTB001754,9,A,Wednesday,Period 7,Social Science,,9-8
+TTB001755,9,A,Wednesday,Period 8,Mathematics,TCH000040,9-3
+TTB001756,9,A,Thursday,Period 1,English,TCH000077,9-7
+TTB001757,9,A,Thursday,Period 2,Social Science,,9-6
+TTB001758,9,A,Thursday,Period 3,Computer,,9-4
+TTB001759,9,A,Thursday,Period 4,Hindi,TCH000047,9-8
+TTB001760,9,A,Thursday,Lunch Break,Lunch,,9-5
+TTB001761,9,A,Thursday,Period 5,Science,,9-6
+TTB001762,9,A,Thursday,Period 6,Mathematics,TCH000024,9-6
+TTB001763,9,A,Thursday,Period 7,English,TCH000651,9-5
+TTB001764,9,A,Thursday,Period 8,Social Science,,9-5
+TTB001765,9,A,Friday,Period 1,Mathematics,TCH000986,9-8
+TTB001766,9,A,Friday,Period 2,Computer,,9-6
+TTB001767,9,A,Friday,Period 3,Social Science,,9-5
+TTB001768,9,A,Friday,Period 4,Hindi,TCH000901,9-7
+TTB001769,9,A,Friday,Lunch Break,Lunch,,9-2
+TTB001770,9,A,Friday,Period 5,English,TCH000372,9-8
+TTB001771,9,A,Friday,Period 6,Science,,9-4
+TTB001772,9,A,Friday,Period 7,Mathematics,TCH000961,9-7
+TTB001773,9,A,Friday,Period 8,Computer,,9-8
+TTB001774,9,A,Saturday,Period 1,Hindi,TCH000052,9-5
+TTB001775,9,A,Saturday,Period 2,Science,,9-7
+TTB001776,9,A,Saturday,Period 3,Computer,,9-3
+TTB001777,9,A,Saturday,Period 4,English,TCH000070,9-3
+TTB001778,9,A,Saturday,Lunch Break,Lunch,,9-4
+TTB001779,9,A,Saturday,Period 5,Mathematics,TCH000931,9-4
+TTB001780,9,A,Saturday,Period 6,Social Science,,9-1
+TTB001781,9,A,Saturday,Period 7,Hindi,TCH000283,9-1
+TTB001782,9,A,Saturday,Period 8,Science,,9-8
+TTB001783,9,B,Monday,Period 1,Computer,,9-8
+TTB001784,9,B,Monday,Period 2,Social Science,,9-7
+TTB001785,9,B,Monday,Period 3,Science,,9-2
+TTB001786,9,B,Monday,Period 4,Hindi,TCH000847,9-1
+TTB001787,9,B,Monday,Lunch Break,Lunch,,9-4
+TTB001788,9,B,Monday,Period 5,Mathematics,TCH000412,9-8
+TTB001789,9,B,Monday,Period 6,English,TCH000908,9-3
+TTB001790,9,B,Monday,Period 7,Computer,,9-8
+TTB001791,9,B,Monday,Period 8,Social Science,,9-6
+TTB001792,9,B,Tuesday,Period 1,Social Science,,9-5
+TTB001793,9,B,Tuesday,Period 2,English,TCH000070,9-7
+TTB001794,9,B,Tuesday,Period 3,Science,,9-1
+TTB001795,9,B,Tuesday,Period 4,Computer,,9-3
+TTB001796,9,B,Tuesday,Lunch Break,Lunch,,9-4
+TTB001797,9,B,Tuesday,Period 5,Hindi,TCH000234,9-4
+TTB001798,9,B,Tuesday,Period 6,Mathematics,TCH000731,9-4
+TTB001799,9,B,Tuesday,Period 7,Social Science,,9-5
+TTB001800,9,B,Tuesday,Period 8,English,TCH000828,9-1
+TTB001801,9,B,Wednesday,Period 1,Hindi,TCH000683,9-1
+TTB001802,9,B,Wednesday,Period 2,Mathematics,TCH000241,9-5
+TTB001803,9,B,Wednesday,Period 3,Social Science,,9-5
+TTB001804,9,B,Wednesday,Period 4,Science,,9-5
+TTB001805,9,B,Wednesday,Lunch Break,Lunch,,9-7
+TTB001806,9,B,Wednesday,Period 5,English,TCH000783,9-6
+TTB001807,9,B,Wednesday,Period 6,Computer,,9-8
+TTB001808,9,B,Wednesday,Period 7,Hindi,TCH000289,9-4
+TTB001809,9,B,Wednesday,Period 8,Mathematics,TCH000542,9-5
+TTB001810,9,B,Thursday,Period 1,Hindi,TCH000001,9-6
+TTB001811,9,B,Thursday,Period 2,English,TCH000602,9-5
+TTB001812,9,B,Thursday,Period 3,Mathematics,TCH000734,9-2
+TTB001813,9,B,Thursday,Period 4,Science,,9-8
+TTB001814,9,B,Thursday,Lunch Break,Lunch,,9-2
+TTB001815,9,B,Thursday,Period 5,Social Science,,9-6
+TTB001816,9,B,Thursday,Period 6,Computer,,9-5
+TTB001817,9,B,Thursday,Period 7,Hindi,TCH000767,9-6
+TTB001818,9,B,Thursday,Period 8,English,TCH000598,9-5
+TTB001819,9,B,Friday,Period 1,Science,,9-1
+TTB001820,9,B,Friday,Period 2,Social Science,,9-7
+TTB001821,9,B,Friday,Period 3,English,TCH000660,9-3
+TTB001822,9,B,Friday,Period 4,Hindi,TCH000899,9-1
+TTB001823,9,B,Friday,Lunch Break,Lunch,,9-8
+TTB001824,9,B,Friday,Period 5,Mathematics,TCH000369,9-5
+TTB001825,9,B,Friday,Period 6,Computer,,9-7
+TTB001826,9,B,Friday,Period 7,Science,,9-7
+TTB001827,9,B,Friday,Period 8,Social Science,,9-7
+TTB001828,9,B,Saturday,Period 1,Mathematics,TCH000734,9-8
+TTB001829,9,B,Saturday,Period 2,Social Science,,9-6
+TTB001830,9,B,Saturday,Period 3,Science,,9-5
+TTB001831,9,B,Saturday,Period 4,Hindi,TCH000202,9-3
+TTB001832,9,B,Saturday,Lunch Break,Lunch,,9-5
+TTB001833,9,B,Saturday,Period 5,English,TCH000182,9-8
+TTB001834,9,B,Saturday,Period 6,Computer,,9-3
+TTB001835,9,B,Saturday,Period 7,Mathematics,TCH000780,9-5
+TTB001836,9,B,Saturday,Period 8,Social Science,,9-3
+TTB001837,9,C,Monday,Period 1,Social Science,,9-4
+TTB001838,9,C,Monday,Period 2,Hindi,TCH000915,9-5
+TTB001839,9,C,Monday,Period 3,Science,,9-7
+TTB001840,9,C,Monday,Period 4,English,TCH000675,9-6
+TTB001841,9,C,Monday,Lunch Break,Lunch,,9-5
+TTB001842,9,C,Monday,Period 5,Mathematics,TCH000644,9-5
+TTB001843,9,C,Monday,Period 6,Computer,,9-8
+TTB001844,9,C,Monday,Period 7,Social Science,,9-2
+TTB001845,9,C,Monday,Period 8,Hindi,TCH000527,9-1
+TTB001846,9,C,Tuesday,Period 1,Mathematics,TCH000571,9-2
+TTB001847,9,C,Tuesday,Period 2,Science,,9-7
+TTB001848,9,C,Tuesday,Period 3,Hindi,TCH000606,9-5
+TTB001849,9,C,Tuesday,Period 4,English,TCH000831,9-1
+TTB001850,9,C,Tuesday,Lunch Break,Lunch,,9-3
+TTB001851,9,C,Tuesday,Period 5,Social Science,,9-3
+TTB001852,9,C,Tuesday,Period 6,Computer,,9-4
+TTB001853,9,C,Tuesday,Period 7,Mathematics,TCH000392,9-7
+TTB001854,9,C,Tuesday,Period 8,Science,,9-8
+TTB001855,9,C,Wednesday,Period 1,Social Science,,9-6
+TTB001856,9,C,Wednesday,Period 2,Science,,9-3
+TTB001857,9,C,Wednesday,Period 3,English,TCH000659,9-1
+TTB001858,9,C,Wednesday,Period 4,Computer,,9-1
+TTB001859,9,C,Wednesday,Lunch Break,Lunch,,9-8
+TTB001860,9,C,Wednesday,Period 5,Mathematics,TCH000347,9-4
+TTB001861,9,C,Wednesday,Period 6,Hindi,TCH000920,9-3
+TTB001862,9,C,Wednesday,Period 7,Social Science,,9-3
+TTB001863,9,C,Wednesday,Period 8,Science,,9-8
+TTB001864,9,C,Thursday,Period 1,Computer,,9-7
+TTB001865,9,C,Thursday,Period 2,Social Science,,9-7
+TTB001866,9,C,Thursday,Period 3,Mathematics,TCH000983,9-8
+TTB001867,9,C,Thursday,Period 4,Science,,9-7
+TTB001868,9,C,Thursday,Lunch Break,Lunch,,9-1
+TTB001869,9,C,Thursday,Period 5,Hindi,TCH000028,9-4
+TTB001870,9,C,Thursday,Period 6,English,TCH000776,9-1
+TTB001871,9,C,Thursday,Period 7,Computer,,9-6
+TTB001872,9,C,Thursday,Period 8,Social Science,,9-4
+TTB001873,9,C,Friday,Period 1,Mathematics,TCH000374,9-3
+TTB001874,9,C,Friday,Period 2,Science,,9-2
+TTB001875,9,C,Friday,Period 3,Social Science,,9-7
+TTB001876,9,C,Friday,Period 4,Hindi,TCH000560,9-5
+TTB001877,9,C,Friday,Lunch Break,Lunch,,9-3
+TTB001878,9,C,Friday,Period 5,Computer,,9-2
+TTB001879,9,C,Friday,Period 6,English,TCH000082,9-5
+TTB001880,9,C,Friday,Period 7,Mathematics,TCH000975,9-5
+TTB001881,9,C,Friday,Period 8,Science,,9-8
+TTB001882,9,C,Saturday,Period 1,Science,,9-6
+TTB001883,9,C,Saturday,Period 2,English,TCH000977,9-6
+TTB001884,9,C,Saturday,Period 3,Hindi,TCH000918,9-4
+TTB001885,9,C,Saturday,Period 4,Mathematics,TCH000187,9-7
+TTB001886,9,C,Saturday,Lunch Break,Lunch,,9-1
+TTB001887,9,C,Saturday,Period 5,Social Science,,9-4
+TTB001888,9,C,Saturday,Period 6,Computer,,9-4
+TTB001889,9,C,Saturday,Period 7,Science,,9-3
+TTB001890,9,C,Saturday,Period 8,English,TCH000425,9-1
+TTB001891,9,D,Monday,Period 1,Mathematics,TCH000768,9-1
+TTB001892,9,D,Monday,Period 2,Science,,9-7
+TTB001893,9,D,Monday,Period 3,English,TCH000538,9-1
+TTB001894,9,D,Monday,Period 4,Hindi,TCH000683,9-1
+TTB001895,9,D,Monday,Lunch Break,Lunch,,9-2
+TTB001896,9,D,Monday,Period 5,Computer,,9-1
+TTB001897,9,D,Monday,Period 6,Social Science,,9-1
+TTB001898,9,D,Monday,Period 7,Mathematics,TCH000745,9-2
+TTB001899,9,D,Monday,Period 8,Science,,9-7
+TTB001900,9,D,Tuesday,Period 1,Social Science,,9-8
+TTB001901,9,D,Tuesday,Period 2,Hindi,TCH000867,9-3
+TTB001902,9,D,Tuesday,Period 3,Mathematics,TCH000229,9-1
+TTB001903,9,D,Tuesday,Period 4,English,TCH000651,9-7
+TTB001904,9,D,Tuesday,Lunch Break,Lunch,,9-2
+TTB001905,9,D,Tuesday,Period 5,Computer,,9-5
+TTB001906,9,D,Tuesday,Period 6,Science,,9-3
+TTB001907,9,D,Tuesday,Period 7,Social Science,,9-7
+TTB001908,9,D,Tuesday,Period 8,Hindi,TCH000111,9-2
+TTB001909,9,D,Wednesday,Period 1,Computer,,9-4
+TTB001910,9,D,Wednesday,Period 2,Science,,9-5
+TTB001911,9,D,Wednesday,Period 3,Hindi,TCH000590,9-4
+TTB001912,9,D,Wednesday,Period 4,Social Science,,9-6
+TTB001913,9,D,Wednesday,Lunch Break,Lunch,,9-7
+TTB001914,9,D,Wednesday,Period 5,English,TCH000632,9-3
+TTB001915,9,D,Wednesday,Period 6,Mathematics,TCH000046,9-8
+TTB001916,9,D,Wednesday,Period 7,Computer,,9-4
+TTB001917,9,D,Wednesday,Period 8,Science,,9-8
+TTB001918,9,D,Thursday,Period 1,Social Science,,9-2
+TTB001919,9,D,Thursday,Period 2,Computer,,9-8
+TTB001920,9,D,Thursday,Period 3,Science,,9-3
+TTB001921,9,D,Thursday,Period 4,English,TCH000177,9-2
+TTB001922,9,D,Thursday,Lunch Break,Lunch,,9-2
+TTB001923,9,D,Thursday,Period 5,Hindi,TCH000289,9-4
+TTB001924,9,D,Thursday,Period 6,Mathematics,TCH000533,9-5
+TTB001925,9,D,Thursday,Period 7,Social Science,,9-5
+TTB001926,9,D,Thursday,Period 8,Computer,,9-8
+TTB001927,9,D,Friday,Period 1,Mathematics,TCH000408,9-6
+TTB001928,9,D,Friday,Period 2,Science,,9-7
+TTB001929,9,D,Friday,Period 3,Social Science,,9-2
+TTB001930,9,D,Friday,Period 4,Hindi,TCH000092,9-1
+TTB001931,9,D,Friday,Lunch Break,Lunch,,9-1
+TTB001932,9,D,Friday,Period 5,Computer,,9-3
+TTB001933,9,D,Friday,Period 6,English,TCH000318,9-6
+TTB001934,9,D,Friday,Period 7,Mathematics,TCH000406,9-8
+TTB001935,9,D,Friday,Period 8,Science,,9-5
+TTB001936,9,D,Saturday,Period 1,Science,,9-2
+TTB001937,9,D,Saturday,Period 2,Social Science,,9-7
+TTB001938,9,D,Saturday,Period 3,Hindi,TCH000407,9-8
+TTB001939,9,D,Saturday,Period 4,Mathematics,TCH000345,9-7
+TTB001940,9,D,Saturday,Lunch Break,Lunch,,9-8
+TTB001941,9,D,Saturday,Period 5,English,TCH000859,9-3
+TTB001942,9,D,Saturday,Period 6,Computer,,9-2
+TTB001943,9,D,Saturday,Period 7,Science,,9-3
+TTB001944,9,D,Saturday,Period 8,Social Science,,9-1
+TTB001945,10,A,Monday,Period 1,Social Science,,10-8
+TTB001946,10,A,Monday,Period 2,Computer,,10-3
+TTB001947,10,A,Monday,Period 3,Mathematics,TCH000669,10-7
+TTB001948,10,A,Monday,Period 4,Science,,10-6
+TTB001949,10,A,Monday,Lunch Break,Lunch,,10-1
+TTB001950,10,A,Monday,Period 5,English,TCH000258,10-8
+TTB001951,10,A,Monday,Period 6,Hindi,TCH000536,10-2
+TTB001952,10,A,Monday,Period 7,Social Science,,10-7
+TTB001953,10,A,Monday,Period 8,Computer,,10-8
+TTB001954,10,A,Tuesday,Period 1,Social Science,,10-1
+TTB001955,10,A,Tuesday,Period 2,Hindi,TCH000879,10-4
+TTB001956,10,A,Tuesday,Period 3,Science,,10-6
+TTB001957,10,A,Tuesday,Period 4,Mathematics,TCH000591,10-2
+TTB001958,10,A,Tuesday,Lunch Break,Lunch,,10-7
+TTB001959,10,A,Tuesday,Period 5,Computer,,10-4
+TTB001960,10,A,Tuesday,Period 6,English,TCH000969,10-6
+TTB001961,10,A,Tuesday,Period 7,Social Science,,10-7
+TTB001962,10,A,Tuesday,Period 8,Hindi,TCH000185,10-1
+TTB001963,10,A,Wednesday,Period 1,Mathematics,TCH000112,10-8
+TTB001964,10,A,Wednesday,Period 2,Computer,,10-6
+TTB001965,10,A,Wednesday,Period 3,Social Science,,10-4
+TTB001966,10,A,Wednesday,Period 4,Science,,10-6
+TTB001967,10,A,Wednesday,Lunch Break,Lunch,,10-5
+TTB001968,10,A,Wednesday,Period 5,Hindi,TCH000047,10-4
+TTB001969,10,A,Wednesday,Period 6,English,TCH000783,10-7
+TTB001970,10,A,Wednesday,Period 7,Mathematics,TCH000853,10-4
+TTB001971,10,A,Wednesday,Period 8,Computer,,10-2
+TTB001972,10,A,Thursday,Period 1,Mathematics,TCH000526,10-6
+TTB001973,10,A,Thursday,Period 2,Hindi,TCH000135,10-8
+TTB001974,10,A,Thursday,Period 3,English,TCH000045,10-2
+TTB001975,10,A,Thursday,Period 4,Social Science,,10-7
+TTB001976,10,A,Thursday,Lunch Break,Lunch,,10-7
+TTB001977,10,A,Thursday,Period 5,Computer,,10-1
+TTB001978,10,A,Thursday,Period 6,Science,,10-1
+TTB001979,10,A,Thursday,Period 7,Mathematics,TCH000857,10-2
+TTB001980,10,A,Thursday,Period 8,Hindi,TCH000987,10-5
+TTB001981,10,A,Friday,Period 1,English,TCH000730,10-6
+TTB001982,10,A,Friday,Period 2,Science,,10-1
+TTB001983,10,A,Friday,Period 3,Mathematics,TCH000853,10-4
+TTB001984,10,A,Friday,Period 4,Hindi,TCH000516,10-6
+TTB001985,10,A,Friday,Lunch Break,Lunch,,10-8
+TTB001986,10,A,Friday,Period 5,Computer,,10-6
+TTB001987,10,A,Friday,Period 6,Social Science,,10-8
+TTB001988,10,A,Friday,Period 7,English,TCH000245,10-2
+TTB001989,10,A,Friday,Period 8,Science,,10-4
+TTB001990,10,A,Saturday,Period 1,Computer,,10-6
+TTB001991,10,A,Saturday,Period 2,Hindi,TCH000867,10-2
+TTB001992,10,A,Saturday,Period 3,Science,,10-1
+TTB001993,10,A,Saturday,Period 4,Social Science,,10-3
+TTB001994,10,A,Saturday,Lunch Break,Lunch,,10-8
+TTB001995,10,A,Saturday,Period 5,Mathematics,TCH000167,10-7
+TTB001996,10,A,Saturday,Period 6,English,TCH000239,10-5
+TTB001997,10,A,Saturday,Period 7,Computer,,10-4
+TTB001998,10,A,Saturday,Period 8,Hindi,TCH000212,10-2
+TTB001999,10,B,Monday,Period 1,Mathematics,TCH000133,10-7
+TTB002000,10,B,Monday,Period 2,Social Science,,10-1
+TTB002001,10,B,Monday,Period 3,English,TCH000254,10-8
+TTB002002,10,B,Monday,Period 4,Computer,,10-8
+TTB002003,10,B,Monday,Lunch Break,Lunch,,10-3
+TTB002004,10,B,Monday,Period 5,Hindi,TCH000537,10-1
+TTB002005,10,B,Monday,Period 6,Science,,10-1
+TTB002006,10,B,Monday,Period 7,Mathematics,TCH000614,10-7
+TTB002007,10,B,Monday,Period 8,Social Science,,10-8
+TTB002008,10,B,Tuesday,Period 1,Science,,10-2
+TTB002009,10,B,Tuesday,Period 2,English,TCH000794,10-6
+TTB002010,10,B,Tuesday,Period 3,Mathematics,TCH000571,10-7
+TTB002011,10,B,Tuesday,Period 4,Computer,,10-7
+TTB002012,10,B,Tuesday,Lunch Break,Lunch,,10-4
+TTB002013,10,B,Tuesday,Period 5,Hindi,TCH000308,10-7
+TTB002014,10,B,Tuesday,Period 6,Social Science,,10-6
+TTB002015,10,B,Tuesday,Period 7,Science,,10-5
+TTB002016,10,B,Tuesday,Period 8,English,TCH000921,10-3
+TTB002017,10,B,Wednesday,Period 1,English,TCH000437,10-4
+TTB002018,10,B,Wednesday,Period 2,Computer,,10-4
+TTB002019,10,B,Wednesday,Period 3,Social Science,,10-5
+TTB002020,10,B,Wednesday,Period 4,Mathematics,TCH000734,10-6
+TTB002021,10,B,Wednesday,Lunch Break,Lunch,,10-3
+TTB002022,10,B,Wednesday,Period 5,Science,,10-3
+TTB002023,10,B,Wednesday,Period 6,Hindi,TCH000560,10-6
+TTB002024,10,B,Wednesday,Period 7,English,TCH000245,10-6
+TTB002025,10,B,Wednesday,Period 8,Computer,,10-8
+TTB002026,10,B,Thursday,Period 1,English,TCH000868,10-1
+TTB002027,10,B,Thursday,Period 2,Hindi,TCH000590,10-2
+TTB002028,10,B,Thursday,Period 3,Mathematics,TCH000033,10-7
+TTB002029,10,B,Thursday,Period 4,Science,,10-3
+TTB002030,10,B,Thursday,Lunch Break,Lunch,,10-1
+TTB002031,10,B,Thursday,Period 5,Computer,,10-1
+TTB002032,10,B,Thursday,Period 6,Social Science,,10-4
+TTB002033,10,B,Thursday,Period 7,English,TCH000581,10-3
+TTB002034,10,B,Thursday,Period 8,Hindi,TCH000309,10-5
+TTB002035,10,B,Friday,Period 1,Computer,,10-6
+TTB002036,10,B,Friday,Period 2,Science,,10-8
+TTB002037,10,B,Friday,Period 3,Social Science,,10-2
+TTB002038,10,B,Friday,Period 4,Mathematics,TCH000669,10-4
+TTB002039,10,B,Friday,Lunch Break,Lunch,,10-7
+TTB002040,10,B,Friday,Period 5,English,TCH000472,10-5
+TTB002041,10,B,Friday,Period 6,Hindi,TCH000851,10-1
+TTB002042,10,B,Friday,Period 7,Computer,,10-7
+TTB002043,10,B,Friday,Period 8,Science,,10-7
+TTB002044,10,B,Saturday,Period 1,Social Science,,10-4
+TTB002045,10,B,Saturday,Period 2,Hindi,TCH000746,10-8
+TTB002046,10,B,Saturday,Period 3,Computer,,10-4
+TTB002047,10,B,Saturday,Period 4,English,TCH000766,10-4
+TTB002048,10,B,Saturday,Lunch Break,Lunch,,10-4
+TTB002049,10,B,Saturday,Period 5,Mathematics,TCH000369,10-8
+TTB002050,10,B,Saturday,Period 6,Science,,10-3
+TTB002051,10,B,Saturday,Period 7,Social Science,,10-2
+TTB002052,10,B,Saturday,Period 8,Hindi,TCH000208,10-3
+TTB002053,10,C,Monday,Period 1,Mathematics,TCH000495,10-5
+TTB002054,10,C,Monday,Period 2,Science,,10-5
+TTB002055,10,C,Monday,Period 3,Hindi,TCH000162,10-3
+TTB002056,10,C,Monday,Period 4,English,TCH000538,10-1
+TTB002057,10,C,Monday,Lunch Break,Lunch,,10-6
+TTB002058,10,C,Monday,Period 5,Social Science,,10-8
+TTB002059,10,C,Monday,Period 6,Computer,,10-3
+TTB002060,10,C,Monday,Period 7,Mathematics,TCH000046,10-3
+TTB002061,10,C,Monday,Period 8,Science,,10-6
+TTB002062,10,C,Tuesday,Period 1,Computer,,10-2
+TTB002063,10,C,Tuesday,Period 2,Science,,10-6
+TTB002064,10,C,Tuesday,Period 3,Hindi,TCH000606,10-4
+TTB002065,10,C,Tuesday,Period 4,Mathematics,TCH000982,10-3
+TTB002066,10,C,Tuesday,Lunch Break,Lunch,,10-2
+TTB002067,10,C,Tuesday,Period 5,English,TCH000999,10-3
+TTB002068,10,C,Tuesday,Period 6,Social Science,,10-7
+TTB002069,10,C,Tuesday,Period 7,Computer,,10-7
+TTB002070,10,C,Tuesday,Period 8,Science,,10-2
+TTB002071,10,C,Wednesday,Period 1,English,TCH000675,10-6
+TTB002072,10,C,Wednesday,Period 2,Science,,10-5
+TTB002073,10,C,Wednesday,Period 3,Computer,,10-4
+TTB002074,10,C,Wednesday,Period 4,Social Science,,10-8
+TTB002075,10,C,Wednesday,Lunch Break,Lunch,,10-1
+TTB002076,10,C,Wednesday,Period 5,Hindi,TCH000114,10-6
+TTB002077,10,C,Wednesday,Period 6,Mathematics,TCH000526,10-4
+TTB002078,10,C,Wednesday,Period 7,English,TCH000483,10-1
+TTB002079,10,C,Wednesday,Period 8,Science,,10-6
+TTB002080,10,C,Thursday,Period 1,Social Science,,10-1
+TTB002081,10,C,Thursday,Period 2,Mathematics,TCH000961,10-6
+TTB002082,10,C,Thursday,Period 3,Hindi,TCH000575,10-8
+TTB002083,10,C,Thursday,Period 4,Computer,,10-8
+TTB002084,10,C,Thursday,Lunch Break,Lunch,,10-1
+TTB002085,10,C,Thursday,Period 5,English,TCH000632,10-4
+TTB002086,10,C,Thursday,Period 6,Science,,10-6
+TTB002087,10,C,Thursday,Period 7,Social Science,,10-2
+TTB002088,10,C,Thursday,Period 8,Mathematics,TCH000975,10-2
+TTB002089,10,C,Friday,Period 1,Computer,,10-4
+TTB002090,10,C,Friday,Period 2,Science,,10-4
+TTB002091,10,C,Friday,Period 3,Mathematics,TCH000906,10-7
+TTB002092,10,C,Friday,Period 4,English,TCH000221,10-4
+TTB002093,10,C,Friday,Lunch Break,Lunch,,10-7
+TTB002094,10,C,Friday,Period 5,Social Science,,10-2
+TTB002095,10,C,Friday,Period 6,Hindi,TCH000915,10-3
+TTB002096,10,C,Friday,Period 7,Computer,,10-1
+TTB002097,10,C,Friday,Period 8,Science,,10-8
+TTB002098,10,C,Saturday,Period 1,Hindi,TCH000047,10-3
+TTB002099,10,C,Saturday,Period 2,Social Science,,10-5
+TTB002100,10,C,Saturday,Period 3,Science,,10-2
+TTB002101,10,C,Saturday,Period 4,English,TCH000457,10-5
+TTB002102,10,C,Saturday,Lunch Break,Lunch,,10-7
+TTB002103,10,C,Saturday,Period 5,Mathematics,TCH000446,10-8
+TTB002104,10,C,Saturday,Period 6,Computer,,10-7
+TTB002105,10,C,Saturday,Period 7,Hindi,TCH000459,10-6
+TTB002106,10,C,Saturday,Period 8,Social Science,,10-1
+TTB002107,10,D,Monday,Period 1,Hindi,TCH000918,10-1
+TTB002108,10,D,Monday,Period 2,Computer,,10-2
+TTB002109,10,D,Monday,Period 3,Mathematics,TCH000406,10-2
+TTB002110,10,D,Monday,Period 4,Social Science,,10-5
+TTB002111,10,D,Monday,Lunch Break,Lunch,,10-5
+TTB002112,10,D,Monday,Period 5,English,TCH000172,10-5
+TTB002113,10,D,Monday,Period 6,Science,,10-8
+TTB002114,10,D,Monday,Period 7,Hindi,TCH000377,10-7
+TTB002115,10,D,Monday,Period 8,Computer,,10-1
+TTB002116,10,D,Tuesday,Period 1,Mathematics,TCH000827,10-5
+TTB002117,10,D,Tuesday,Period 2,Computer,,10-3
+TTB002118,10,D,Tuesday,Period 3,English,TCH000641,10-6
+TTB002119,10,D,Tuesday,Period 4,Social Science,,10-1
+TTB002120,10,D,Tuesday,Lunch Break,Lunch,,10-3
+TTB002121,10,D,Tuesday,Period 5,Hindi,TCH000135,10-1
+TTB002122,10,D,Tuesday,Period 6,Science,,10-1
+TTB002123,10,D,Tuesday,Period 7,Mathematics,TCH000638,10-7
+TTB002124,10,D,Tuesday,Period 8,Computer,,10-2
+TTB002125,10,D,Wednesday,Period 1,Science,,10-3
+TTB002126,10,D,Wednesday,Period 2,Social Science,,10-3
+TTB002127,10,D,Wednesday,Period 3,English,TCH000365,10-4
+TTB002128,10,D,Wednesday,Period 4,Computer,,10-5
+TTB002129,10,D,Wednesday,Lunch Break,Lunch,,10-4
+TTB002130,10,D,Wednesday,Period 5,Hindi,TCH000114,10-3
+TTB002131,10,D,Wednesday,Period 6,Mathematics,TCH000727,10-1
+TTB002132,10,D,Wednesday,Period 7,Science,,10-8
+TTB002133,10,D,Wednesday,Period 8,Social Science,,10-2
+TTB002134,10,D,Thursday,Period 1,Hindi,TCH000899,10-8
+TTB002135,10,D,Thursday,Period 2,Science,,10-6
+TTB002136,10,D,Thursday,Period 3,Social Science,,10-6
+TTB002137,10,D,Thursday,Period 4,Computer,,10-3
+TTB002138,10,D,Thursday,Lunch Break,Lunch,,10-4
+TTB002139,10,D,Thursday,Period 5,English,TCH000209,10-5
+TTB002140,10,D,Thursday,Period 6,Mathematics,TCH000682,10-2
+TTB002141,10,D,Thursday,Period 7,Hindi,TCH000212,10-6
+TTB002142,10,D,Thursday,Period 8,Science,,10-8
+TTB002143,10,D,Friday,Period 1,Hindi,TCH000652,10-6
+TTB002144,10,D,Friday,Period 2,English,TCH000659,10-7
+TTB002145,10,D,Friday,Period 3,Computer,,10-3
+TTB002146,10,D,Friday,Period 4,Social Science,,10-1
+TTB002147,10,D,Friday,Lunch Break,Lunch,,10-6
+TTB002148,10,D,Friday,Period 5,Mathematics,TCH000316,10-4
+TTB002149,10,D,Friday,Period 6,Science,,10-7
+TTB002150,10,D,Friday,Period 7,Hindi,TCH000308,10-6
+TTB002151,10,D,Friday,Period 8,English,TCH000263,10-6
+TTB002152,10,D,Saturday,Period 1,English,TCH000974,10-2
+TTB002153,10,D,Saturday,Period 2,Mathematics,TCH000205,10-2
+TTB002154,10,D,Saturday,Period 3,Hindi,TCH000308,10-3
+TTB002155,10,D,Saturday,Period 4,Social Science,,10-4
+TTB002156,10,D,Saturday,Lunch Break,Lunch,,10-5
+TTB002157,10,D,Saturday,Period 5,Computer,,10-2
+TTB002158,10,D,Saturday,Period 6,Science,,10-2
+TTB002159,10,D,Saturday,Period 7,English,TCH000045,10-1
+TTB002160,10,D,Saturday,Period 8,Mathematics,TCH000853,10-7
+TTB002161,11,A,Monday,Period 1,Science,,11-8
+TTB002162,11,A,Monday,Period 2,Computer,,11-3
+TTB002163,11,A,Monday,Period 3,Mathematics,TCH000408,11-7
+TTB002164,11,A,Monday,Period 4,English,TCH000450,11-5
+TTB002165,11,A,Monday,Lunch Break,Lunch,,11-3
+TTB002166,11,A,Monday,Period 5,Hindi,TCH000520,11-2
+TTB002167,11,A,Monday,Period 6,Social Science,,11-7
+TTB002168,11,A,Monday,Period 7,Science,,11-6
+TTB002169,11,A,Monday,Period 8,Computer,,11-1
+TTB002170,11,A,Tuesday,Period 1,Science,,11-8
+TTB002171,11,A,Tuesday,Period 2,English,TCH000290,11-3
+TTB002172,11,A,Tuesday,Period 3,Mathematics,TCH000622,11-3
+TTB002173,11,A,Tuesday,Period 4,Social Science,,11-8
+TTB002174,11,A,Tuesday,Lunch Break,Lunch,,11-6
+TTB002175,11,A,Tuesday,Period 5,Hindi,TCH000043,11-4
+TTB002176,11,A,Tuesday,Period 6,Computer,,11-8
+TTB002177,11,A,Tuesday,Period 7,Science,,11-4
+TTB002178,11,A,Tuesday,Period 8,English,TCH000123,11-5
+TTB002179,11,A,Wednesday,Period 1,Social Science,,11-6
+TTB002180,11,A,Wednesday,Period 2,Science,,11-7
+TTB002181,11,A,Wednesday,Period 3,Computer,,11-8
+TTB002182,11,A,Wednesday,Period 4,English,TCH000923,11-1
+TTB002183,11,A,Wednesday,Lunch Break,Lunch,,11-1
+TTB002184,11,A,Wednesday,Period 5,Hindi,TCH000804,11-6
+TTB002185,11,A,Wednesday,Period 6,Mathematics,TCH000133,11-5
+TTB002186,11,A,Wednesday,Period 7,Social Science,,11-5
+TTB002187,11,A,Wednesday,Period 8,Science,,11-3
+TTB002188,11,A,Thursday,Period 1,Hindi,TCH000590,11-5
+TTB002189,11,A,Thursday,Period 2,English,TCH000783,11-4
+TTB002190,11,A,Thursday,Period 3,Social Science,,11-7
+TTB002191,11,A,Thursday,Period 4,Mathematics,TCH000406,11-6
+TTB002192,11,A,Thursday,Lunch Break,Lunch,,11-8
+TTB002193,11,A,Thursday,Period 5,Computer,,11-8
+TTB002194,11,A,Thursday,Period 6,Science,,11-1
+TTB002195,11,A,Thursday,Period 7,Hindi,TCH000560,11-3
+TTB002196,11,A,Thursday,Period 8,English,TCH000895,11-3
+TTB002197,11,A,Friday,Period 1,Computer,,11-3
+TTB002198,11,A,Friday,Period 2,Science,,11-3
+TTB002199,11,A,Friday,Period 3,Social Science,,11-6
+TTB002200,11,A,Friday,Period 4,Mathematics,TCH000667,11-2
+TTB002201,11,A,Friday,Lunch Break,Lunch,,11-4
+TTB002202,11,A,Friday,Period 5,English,TCH000848,11-6
+TTB002203,11,A,Friday,Period 6,Hindi,TCH000899,11-2
+TTB002204,11,A,Friday,Period 7,Computer,,11-8
+TTB002205,11,A,Friday,Period 8,Science,,11-8
+TTB002206,11,A,Saturday,Period 1,English,TCH000048,11-4
+TTB002207,11,A,Saturday,Period 2,Computer,,11-1
+TTB002208,11,A,Saturday,Period 3,Mathematics,TCH000163,11-3
+TTB002209,11,A,Saturday,Period 4,Social Science,,11-3
+TTB002210,11,A,Saturday,Lunch Break,Lunch,,11-1
+TTB002211,11,A,Saturday,Period 5,Hindi,TCH000655,11-3
+TTB002212,11,A,Saturday,Period 6,Science,,11-1
+TTB002213,11,A,Saturday,Period 7,English,TCH000306,11-5
+TTB002214,11,A,Saturday,Period 8,Computer,,11-3
+TTB002215,11,B,Monday,Period 1,Computer,,11-2
+TTB002216,11,B,Monday,Period 2,Hindi,TCH000233,11-8
+TTB002217,11,B,Monday,Period 3,Mathematics,TCH000667,11-8
+TTB002218,11,B,Monday,Period 4,English,TCH000969,11-3
+TTB002219,11,B,Monday,Lunch Break,Lunch,,11-4
+TTB002220,11,B,Monday,Period 5,Science,,11-7
+TTB002221,11,B,Monday,Period 6,Social Science,,11-3
+TTB002222,11,B,Monday,Period 7,Computer,,11-3
+TTB002223,11,B,Monday,Period 8,Hindi,TCH000746,11-5
+TTB002224,11,B,Tuesday,Period 1,Computer,,11-4
+TTB002225,11,B,Tuesday,Period 2,English,TCH000783,11-7
+TTB002226,11,B,Tuesday,Period 3,Social Science,,11-3
+TTB002227,11,B,Tuesday,Period 4,Science,,11-2
+TTB002228,11,B,Tuesday,Lunch Break,Lunch,,11-1
+TTB002229,11,B,Tuesday,Period 5,Mathematics,TCH000217,11-7
+TTB002230,11,B,Tuesday,Period 6,Hindi,TCH000185,11-2
+TTB002231,11,B,Tuesday,Period 7,Computer,,11-3
+TTB002232,11,B,Tuesday,Period 8,English,TCH000954,11-1
+TTB002233,11,B,Wednesday,Period 1,Mathematics,TCH000719,11-3
+TTB002234,11,B,Wednesday,Period 2,Hindi,TCH000724,11-1
+TTB002235,11,B,Wednesday,Period 3,Science,,11-7
+TTB002236,11,B,Wednesday,Period 4,English,TCH000859,11-6
+TTB002237,11,B,Wednesday,Lunch Break,Lunch,,11-1
+TTB002238,11,B,Wednesday,Period 5,Computer,,11-7
+TTB002239,11,B,Wednesday,Period 6,Social Science,,11-4
+TTB002240,11,B,Wednesday,Period 7,Mathematics,TCH000973,11-8
+TTB002241,11,B,Wednesday,Period 8,Hindi,TCH000987,11-7
+TTB002242,11,B,Thursday,Period 1,Computer,,11-5
+TTB002243,11,B,Thursday,Period 2,Science,,11-8
+TTB002244,11,B,Thursday,Period 3,Hindi,TCH000926,11-4
+TTB002245,11,B,Thursday,Period 4,English,TCH000148,11-5
+TTB002246,11,B,Thursday,Lunch Break,Lunch,,11-7
+TTB002247,11,B,Thursday,Period 5,Social Science,,11-5
+TTB002248,11,B,Thursday,Period 6,Mathematics,TCH000216,11-1
+TTB002249,11,B,Thursday,Period 7,Computer,,11-1
+TTB002250,11,B,Thursday,Period 8,Science,,11-2
+TTB002251,11,B,Friday,Period 1,Hindi,TCH000851,11-6
+TTB002252,11,B,Friday,Period 2,Computer,,11-7
+TTB002253,11,B,Friday,Period 3,Mathematics,TCH000408,11-2
+TTB002254,11,B,Friday,Period 4,Science,,11-3
+TTB002255,11,B,Friday,Lunch Break,Lunch,,11-7
+TTB002256,11,B,Friday,Period 5,English,TCH000517,11-5
+TTB002257,11,B,Friday,Period 6,Social Science,,11-7
+TTB002258,11,B,Friday,Period 7,Hindi,TCH000652,11-6
+TTB002259,11,B,Friday,Period 8,Computer,,11-5
+TTB002260,11,B,Saturday,Period 1,English,TCH000328,11-6
+TTB002261,11,B,Saturday,Period 2,Mathematics,TCH000619,11-8
+TTB002262,11,B,Saturday,Period 3,Social Science,,11-5
+TTB002263,11,B,Saturday,Period 4,Hindi,TCH000325,11-6
+TTB002264,11,B,Saturday,Lunch Break,Lunch,,11-7
+TTB002265,11,B,Saturday,Period 5,Science,,11-3
+TTB002266,11,B,Saturday,Period 6,Computer,,11-2
+TTB002267,11,B,Saturday,Period 7,English,TCH000457,11-8
+TTB002268,11,B,Saturday,Period 8,Mathematics,TCH000824,11-3
+TTB002269,11,C,Monday,Period 1,Mathematics,TCH000180,11-7
+TTB002270,11,C,Monday,Period 2,Computer,,11-1
+TTB002271,11,C,Monday,Period 3,Social Science,,11-2
+TTB002272,11,C,Monday,Period 4,Science,,11-3
+TTB002273,11,C,Monday,Lunch Break,Lunch,,11-8
+TTB002274,11,C,Monday,Period 5,Hindi,TCH000683,11-7
+TTB002275,11,C,Monday,Period 6,English,TCH000172,11-2
+TTB002276,11,C,Monday,Period 7,Mathematics,TCH000329,11-4
+TTB002277,11,C,Monday,Period 8,Computer,,11-6
+TTB002278,11,C,Tuesday,Period 1,Science,,11-7
+TTB002279,11,C,Tuesday,Period 2,Hindi,TCH000726,11-5
+TTB002280,11,C,Tuesday,Period 3,Mathematics,TCH000768,11-1
+TTB002281,11,C,Tuesday,Period 4,Computer,,11-3
+TTB002282,11,C,Tuesday,Lunch Break,Lunch,,11-8
+TTB002283,11,C,Tuesday,Period 5,Social Science,,11-8
+TTB002284,11,C,Tuesday,Period 6,English,TCH000031,11-4
+TTB002285,11,C,Tuesday,Period 7,Science,,11-5
+TTB002286,11,C,Tuesday,Period 8,Hindi,TCH000212,11-1
+TTB002287,11,C,Wednesday,Period 1,Science,,11-1
+TTB002288,11,C,Wednesday,Period 2,English,TCH000756,11-4
+TTB002289,11,C,Wednesday,Period 3,Mathematics,TCH000702,11-1
+TTB002290,11,C,Wednesday,Period 4,Hindi,TCH000199,11-2
+TTB002291,11,C,Wednesday,Lunch Break,Lunch,,11-5
+TTB002292,11,C,Wednesday,Period 5,Computer,,11-7
+TTB002293,11,C,Wednesday,Period 6,Social Science,,11-6
+TTB002294,11,C,Wednesday,Period 7,Science,,11-7
+TTB002295,11,C,Wednesday,Period 8,English,TCH000814,11-4
+TTB002296,11,C,Thursday,Period 1,Mathematics,TCH000770,11-6
+TTB002297,11,C,Thursday,Period 2,Hindi,TCH000357,11-5
+TTB002298,11,C,Thursday,Period 3,Science,,11-4
+TTB002299,11,C,Thursday,Period 4,Computer,,11-4
+TTB002300,11,C,Thursday,Lunch Break,Lunch,,11-8
+TTB002301,11,C,Thursday,Period 5,English,TCH000814,11-1
+TTB002302,11,C,Thursday,Period 6,Social Science,,11-5
+TTB002303,11,C,Thursday,Period 7,Mathematics,TCH000205,11-7
+TTB002304,11,C,Thursday,Period 8,Hindi,TCH000560,11-2
+TTB002305,11,C,Friday,Period 1,Science,,11-5
+TTB002306,11,C,Friday,Period 2,Computer,,11-5
+TTB002307,11,C,Friday,Period 3,Hindi,TCH000851,11-8
+TTB002308,11,C,Friday,Period 4,Mathematics,TCH000983,11-7
+TTB002309,11,C,Friday,Lunch Break,Lunch,,11-8
+TTB002310,11,C,Friday,Period 5,English,TCH000483,11-6
+TTB002311,11,C,Friday,Period 6,Social Science,,11-8
+TTB002312,11,C,Friday,Period 7,Science,,11-8
+TTB002313,11,C,Friday,Period 8,Computer,,11-1
+TTB002314,11,C,Saturday,Period 1,Computer,,11-4
+TTB002315,11,C,Saturday,Period 2,Hindi,TCH000842,11-4
+TTB002316,11,C,Saturday,Period 3,Social Science,,11-6
+TTB002317,11,C,Saturday,Period 4,Mathematics,TCH000487,11-6
+TTB002318,11,C,Saturday,Lunch Break,Lunch,,11-1
+TTB002319,11,C,Saturday,Period 5,English,TCH000570,11-4
+TTB002320,11,C,Saturday,Period 6,Science,,11-5
+TTB002321,11,C,Saturday,Period 7,Computer,,11-2
+TTB002322,11,C,Saturday,Period 8,Hindi,TCH000407,11-6
+TTB002323,11,D,Monday,Period 1,Computer,,11-6
+TTB002324,11,D,Monday,Period 2,Mathematics,TCH000237,11-5
+TTB002325,11,D,Monday,Period 3,Science,,11-3
+TTB002326,11,D,Monday,Period 4,Hindi,TCH000915,11-4
+TTB002327,11,D,Monday,Lunch Break,Lunch,,11-8
+TTB002328,11,D,Monday,Period 5,Social Science,,11-4
+TTB002329,11,D,Monday,Period 6,English,TCH000472,11-4
+TTB002330,11,D,Monday,Period 7,Computer,,11-5
+TTB002331,11,D,Monday,Period 8,Mathematics,TCH000229,11-4
+TTB002332,11,D,Tuesday,Period 1,Social Science,,11-2
+TTB002333,11,D,Tuesday,Period 2,Science,,11-2
+TTB002334,11,D,Tuesday,Period 3,English,TCH000984,11-1
+TTB002335,11,D,Tuesday,Period 4,Mathematics,TCH000809,11-1
+TTB002336,11,D,Tuesday,Lunch Break,Lunch,,11-8
+TTB002337,11,D,Tuesday,Period 5,Computer,,11-6
+TTB002338,11,D,Tuesday,Period 6,Hindi,TCH000746,11-6
+TTB002339,11,D,Tuesday,Period 7,Social Science,,11-8
+TTB002340,11,D,Tuesday,Period 8,Science,,11-5
+TTB002341,11,D,Wednesday,Period 1,Computer,,11-3
+TTB002342,11,D,Wednesday,Period 2,English,TCH000098,11-7
+TTB002343,11,D,Wednesday,Period 3,Social Science,,11-8
+TTB002344,11,D,Wednesday,Period 4,Mathematics,TCH000973,11-1
+TTB002345,11,D,Wednesday,Lunch Break,Lunch,,11-6
+TTB002346,11,D,Wednesday,Period 5,Hindi,TCH000399,11-3
+TTB002347,11,D,Wednesday,Period 6,Science,,11-8
+TTB002348,11,D,Wednesday,Period 7,Computer,,11-2
+TTB002349,11,D,Wednesday,Period 8,English,TCH000933,11-6
+TTB002350,11,D,Thursday,Period 1,Hindi,TCH000377,11-2
+TTB002351,11,D,Thursday,Period 2,Science,,11-6
+TTB002352,11,D,Thursday,Period 3,Mathematics,TCH000408,11-5
+TTB002353,11,D,Thursday,Period 4,Social Science,,11-3
+TTB002354,11,D,Thursday,Lunch Break,Lunch,,11-5
+TTB002355,11,D,Thursday,Period 5,English,TCH000472,11-5
+TTB002356,11,D,Thursday,Period 6,Computer,,11-8
+TTB002357,11,D,Thursday,Period 7,Hindi,TCH000726,11-6
+TTB002358,11,D,Thursday,Period 8,Science,,11-6
+TTB002359,11,D,Friday,Period 1,Mathematics,TCH000758,11-6
+TTB002360,11,D,Friday,Period 2,Computer,,11-6
+TTB002361,11,D,Friday,Period 3,English,TCH000807,11-5
+TTB002362,11,D,Friday,Period 4,Social Science,,11-8
+TTB002363,11,D,Friday,Lunch Break,Lunch,,11-3
+TTB002364,11,D,Friday,Period 5,Science,,11-3
+TTB002365,11,D,Friday,Period 6,Hindi,TCH000655,11-4
+TTB002366,11,D,Friday,Period 7,Mathematics,TCH000853,11-2
+TTB002367,11,D,Friday,Period 8,Computer,,11-5
+TTB002368,11,D,Saturday,Period 1,Mathematics,TCH000168,11-3
+TTB002369,11,D,Saturday,Period 2,English,TCH000954,11-1
+TTB002370,11,D,Saturday,Period 3,Computer,,11-3
+TTB002371,11,D,Saturday,Period 4,Science,,11-7
+TTB002372,11,D,Saturday,Lunch Break,Lunch,,11-8
+TTB002373,11,D,Saturday,Period 5,Social Science,,11-3
+TTB002374,11,D,Saturday,Period 6,Hindi,TCH000748,11-6
+TTB002375,11,D,Saturday,Period 7,Mathematics,TCH000824,11-8
+TTB002376,11,D,Saturday,Period 8,English,TCH000641,11-5
+TTB002377,12,A,Monday,Period 1,Mathematics,TCH000745,12-3
+TTB002378,12,A,Monday,Period 2,Science,,12-1
+TTB002379,12,A,Monday,Period 3,Hindi,TCH000233,12-5
+TTB002380,12,A,Monday,Period 4,English,TCH000954,12-2
+TTB002381,12,A,Monday,Lunch Break,Lunch,,12-8
+TTB002382,12,A,Monday,Period 5,Computer,,12-6
+TTB002383,12,A,Monday,Period 6,Social Science,,12-5
+TTB002384,12,A,Monday,Period 7,Mathematics,TCH000408,12-6
+TTB002385,12,A,Monday,Period 8,Science,,12-5
+TTB002386,12,A,Tuesday,Period 1,Computer,,12-4
+TTB002387,12,A,Tuesday,Period 2,Hindi,TCH000655,12-3
+TTB002388,12,A,Tuesday,Period 3,Social Science,,12-5
+TTB002389,12,A,Tuesday,Period 4,Science,,12-6
+TTB002390,12,A,Tuesday,Lunch Break,Lunch,,12-6
+TTB002391,12,A,Tuesday,Period 5,English,TCH000974,12-8
+TTB002392,12,A,Tuesday,Period 6,Mathematics,TCH000949,12-2
+TTB002393,12,A,Tuesday,Period 7,Computer,,12-7
+TTB002394,12,A,Tuesday,Period 8,Hindi,TCH000726,12-5
+TTB002395,12,A,Wednesday,Period 1,English,TCH000859,12-7
+TTB002396,12,A,Wednesday,Period 2,Computer,,12-2
+TTB002397,12,A,Wednesday,Period 3,Mathematics,TCH000113,12-3
+TTB002398,12,A,Wednesday,Period 4,Social Science,,12-6
+TTB002399,12,A,Wednesday,Lunch Break,Lunch,,12-4
+TTB002400,12,A,Wednesday,Period 5,Hindi,TCH000326,12-6
+TTB002401,12,A,Wednesday,Period 6,Science,,12-5
+TTB002402,12,A,Wednesday,Period 7,English,TCH000581,12-7
+TTB002403,12,A,Wednesday,Period 8,Computer,,12-5
+TTB002404,12,A,Thursday,Period 1,Social Science,,12-3
+TTB002405,12,A,Thursday,Period 2,English,TCH000048,12-3
+TTB002406,12,A,Thursday,Period 3,Hindi,TCH000901,12-4
+TTB002407,12,A,Thursday,Period 4,Computer,,12-5
+TTB002408,12,A,Thursday,Lunch Break,Lunch,,12-2
+TTB002409,12,A,Thursday,Period 5,Mathematics,TCH000229,12-3
+TTB002410,12,A,Thursday,Period 6,Science,,12-7
+TTB002411,12,A,Thursday,Period 7,Social Science,,12-2
+TTB002412,12,A,Thursday,Period 8,English,TCH000182,12-2
+TTB002413,12,A,Friday,Period 1,Mathematics,TCH000594,12-2
+TTB002414,12,A,Friday,Period 2,Hindi,TCH000111,12-5
+TTB002415,12,A,Friday,Period 3,Computer,,12-3
+TTB002416,12,A,Friday,Period 4,English,TCH000148,12-7
+TTB002417,12,A,Friday,Lunch Break,Lunch,,12-5
+TTB002418,12,A,Friday,Period 5,Social Science,,12-4
+TTB002419,12,A,Friday,Period 6,Science,,12-4
+TTB002420,12,A,Friday,Period 7,Mathematics,TCH000780,12-5
+TTB002421,12,A,Friday,Period 8,Hindi,TCH000465,12-3
+TTB002422,12,A,Saturday,Period 1,Science,,12-6
+TTB002423,12,A,Saturday,Period 2,Mathematics,TCH000906,12-6
+TTB002424,12,A,Saturday,Period 3,English,TCH000954,12-8
+TTB002425,12,A,Saturday,Period 4,Computer,,12-5
+TTB002426,12,A,Saturday,Lunch Break,Lunch,,12-8
+TTB002427,12,A,Saturday,Period 5,Social Science,,12-3
+TTB002428,12,A,Saturday,Period 6,Hindi,TCH000867,12-3
+TTB002429,12,A,Saturday,Period 7,Science,,12-8
+TTB002430,12,A,Saturday,Period 8,Mathematics,TCH000684,12-7
+TTB002431,12,B,Monday,Period 1,English,TCH000457,12-2
+TTB002432,12,B,Monday,Period 2,Science,,12-8
+TTB002433,12,B,Monday,Period 3,Hindi,TCH000325,12-6
+TTB002434,12,B,Monday,Period 4,Mathematics,TCH000487,12-5
+TTB002435,12,B,Monday,Lunch Break,Lunch,,12-3
+TTB002436,12,B,Monday,Period 5,Computer,,12-5
+TTB002437,12,B,Monday,Period 6,Social Science,,12-1
+TTB002438,12,B,Monday,Period 7,English,TCH000007,12-3
+TTB002439,12,B,Monday,Period 8,Science,,12-6
+TTB002440,12,B,Tuesday,Period 1,Social Science,,12-8
+TTB002441,12,B,Tuesday,Period 2,Hindi,TCH000322,12-1
+TTB002442,12,B,Tuesday,Period 3,Computer,,12-7
+TTB002443,12,B,Tuesday,Period 4,English,TCH000625,12-4
+TTB002444,12,B,Tuesday,Lunch Break,Lunch,,12-1
+TTB002445,12,B,Tuesday,Period 5,Science,,12-6
+TTB002446,12,B,Tuesday,Period 6,Mathematics,TCH000216,12-7
+TTB002447,12,B,Tuesday,Period 7,Social Science,,12-7
+TTB002448,12,B,Tuesday,Period 8,Hindi,TCH000399,12-4
+TTB002449,12,B,Wednesday,Period 1,Mathematics,TCH000113,12-7
+TTB002450,12,B,Wednesday,Period 2,Computer,,12-4
+TTB002451,12,B,Wednesday,Period 3,English,TCH000586,12-5
+TTB002452,12,B,Wednesday,Period 4,Social Science,,12-5
+TTB002453,12,B,Wednesday,Lunch Break,Lunch,,12-7
+TTB002454,12,B,Wednesday,Period 5,Science,,12-4
+TTB002455,12,B,Wednesday,Period 6,Hindi,TCH000052,12-3
+TTB002456,12,B,Wednesday,Period 7,Mathematics,TCH000167,12-5
+TTB002457,12,B,Wednesday,Period 8,Computer,,12-2
+TTB002458,12,B,Thursday,Period 1,English,TCH000372,12-6
+TTB002459,12,B,Thursday,Period 2,Mathematics,TCH000024,12-3
+TTB002460,12,B,Thursday,Period 3,Hindi,TCH000047,12-1
+TTB002461,12,B,Thursday,Period 4,Social Science,,12-3
+TTB002462,12,B,Thursday,Lunch Break,Lunch,,12-2
+TTB002463,12,B,Thursday,Period 5,Science,,12-5
+TTB002464,12,B,Thursday,Period 6,Computer,,12-5
+TTB002465,12,B,Thursday,Period 7,English,TCH000255,12-8
+TTB002466,12,B,Thursday,Period 8,Mathematics,TCH000775,12-1
+TTB002467,12,B,Friday,Period 1,Mathematics,TCH000237,12-6
+TTB002468,12,B,Friday,Period 2,Science,,12-7
+TTB002469,12,B,Friday,Period 3,Social Science,,12-5
+TTB002470,12,B,Friday,Period 4,Computer,,12-8
+TTB002471,12,B,Friday,Lunch Break,Lunch,,12-6
+TTB002472,12,B,Friday,Period 5,English,TCH000940,12-1
+TTB002473,12,B,Friday,Period 6,Hindi,TCH000337,12-2
+TTB002474,12,B,Friday,Period 7,Mathematics,TCH000882,12-3
+TTB002475,12,B,Friday,Period 8,Science,,12-1
+TTB002476,12,B,Saturday,Period 1,Social Science,,12-3
+TTB002477,12,B,Saturday,Period 2,Hindi,TCH000212,12-5
+TTB002478,12,B,Saturday,Period 3,Computer,,12-7
+TTB002479,12,B,Saturday,Period 4,English,TCH000036,12-2
+TTB002480,12,B,Saturday,Lunch Break,Lunch,,12-4
+TTB002481,12,B,Saturday,Period 5,Science,,12-7
+TTB002482,12,B,Saturday,Period 6,Mathematics,TCH000811,12-8
+TTB002483,12,B,Saturday,Period 7,Social Science,,12-4
+TTB002484,12,B,Saturday,Period 8,Hindi,TCH000913,12-1
+TTB002485,12,C,Monday,Period 1,Computer,,12-8
+TTB002486,12,C,Monday,Period 2,Social Science,,12-7
+TTB002487,12,C,Monday,Period 3,Mathematics,TCH000734,12-5
+TTB002488,12,C,Monday,Period 4,English,TCH000672,12-3
+TTB002489,12,C,Monday,Lunch Break,Lunch,,12-1
+TTB002490,12,C,Monday,Period 5,Science,,12-2
+TTB002491,12,C,Monday,Period 6,Hindi,TCH000289,12-8
+TTB002492,12,C,Monday,Period 7,Computer,,12-5
+TTB002493,12,C,Monday,Period 8,Social Science,,12-4
+TTB002494,12,C,Tuesday,Period 1,Science,,12-7
+TTB002495,12,C,Tuesday,Period 2,Computer,,12-6
+TTB002496,12,C,Tuesday,Period 3,Social Science,,12-1
+TTB002497,12,C,Tuesday,Period 4,Hindi,TCH000202,12-5
+TTB002498,12,C,Tuesday,Lunch Break,Lunch,,12-2
+TTB002499,12,C,Tuesday,Period 5,English,TCH000798,12-4
+TTB002500,12,C,Tuesday,Period 6,Mathematics,TCH000021,12-1
+TTB002501,12,C,Tuesday,Period 7,Science,,12-8
+TTB002502,12,C,Tuesday,Period 8,Computer,,12-3
+TTB002503,12,C,Wednesday,Period 1,Computer,,12-2
+TTB002504,12,C,Wednesday,Period 2,Science,,12-6
+TTB002505,12,C,Wednesday,Period 3,Social Science,,12-1
+TTB002506,12,C,Wednesday,Period 4,Hindi,TCH000050,12-6
+TTB002507,12,C,Wednesday,Lunch Break,Lunch,,12-3
+TTB002508,12,C,Wednesday,Period 5,English,TCH000239,12-3
+TTB002509,12,C,Wednesday,Period 6,Mathematics,TCH000567,12-4
+TTB002510,12,C,Wednesday,Period 7,Computer,,12-6
+TTB002511,12,C,Wednesday,Period 8,Science,,12-6
+TTB002512,12,C,Thursday,Period 1,Computer,,12-6
+TTB002513,12,C,Thursday,Period 2,Social Science,,12-3
+TTB002514,12,C,Thursday,Period 3,Mathematics,TCH000320,12-1
+TTB002515,12,C,Thursday,Period 4,English,TCH000974,12-8
+TTB002516,12,C,Thursday,Lunch Break,Lunch,,12-5
+TTB002517,12,C,Thursday,Period 5,Hindi,TCH000621,12-8
+TTB002518,12,C,Thursday,Period 6,Science,,12-4
+TTB002519,12,C,Thursday,Period 7,Computer,,12-3
+TTB002520,12,C,Thursday,Period 8,Social Science,,12-6
+TTB002521,12,C,Friday,Period 1,Hindi,TCH000052,12-3
+TTB002522,12,C,Friday,Period 2,English,TCH000921,12-5
+TTB002523,12,C,Friday,Period 3,Social Science,,12-5
+TTB002524,12,C,Friday,Period 4,Computer,,12-6
+TTB002525,12,C,Friday,Lunch Break,Lunch,,12-8
+TTB002526,12,C,Friday,Period 5,Science,,12-1
+TTB002527,12,C,Friday,Period 6,Mathematics,TCH000823,12-7
+TTB002528,12,C,Friday,Period 7,Hindi,TCH000901,12-3
+TTB002529,12,C,Friday,Period 8,English,TCH000045,12-6
+TTB002530,12,C,Saturday,Period 1,Computer,,12-7
+TTB002531,12,C,Saturday,Period 2,English,TCH000372,12-8
+TTB002532,12,C,Saturday,Period 3,Science,,12-3
+TTB002533,12,C,Saturday,Period 4,Mathematics,TCH000669,12-5
+TTB002534,12,C,Saturday,Lunch Break,Lunch,,12-6
+TTB002535,12,C,Saturday,Period 5,Hindi,TCH000427,12-6
+TTB002536,12,C,Saturday,Period 6,Social Science,,12-2
+TTB002537,12,C,Saturday,Period 7,Computer,,12-2
+TTB002538,12,C,Saturday,Period 8,English,TCH000132,12-1
+TTB002539,12,D,Monday,Period 1,Social Science,,12-8
+TTB002540,12,D,Monday,Period 2,Mathematics,TCH000216,12-2
+TTB002541,12,D,Monday,Period 3,Science,,12-1
+TTB002542,12,D,Monday,Period 4,English,TCH000794,12-8
+TTB002543,12,D,Monday,Lunch Break,Lunch,,12-5
+TTB002544,12,D,Monday,Period 5,Computer,,12-1
+TTB002545,12,D,Monday,Period 6,Hindi,TCH000366,12-4
+TTB002546,12,D,Monday,Period 7,Social Science,,12-2
+TTB002547,12,D,Monday,Period 8,Mathematics,TCH000021,12-4
+TTB002548,12,D,Tuesday,Period 1,Mathematics,TCH000408,12-7
+TTB002549,12,D,Tuesday,Period 2,Social Science,,12-6
+TTB002550,12,D,Tuesday,Period 3,Hindi,TCH000987,12-1
+TTB002551,12,D,Tuesday,Period 4,English,TCH000581,12-1
+TTB002552,12,D,Tuesday,Lunch Break,Lunch,,12-2
+TTB002553,12,D,Tuesday,Period 5,Science,,12-5
+TTB002554,12,D,Tuesday,Period 6,Computer,,12-2
+TTB002555,12,D,Tuesday,Period 7,Mathematics,TCH000973,12-4
+TTB002556,12,D,Tuesday,Period 8,Social Science,,12-2
+TTB002557,12,D,Wednesday,Period 1,Social Science,,12-4
+TTB002558,12,D,Wednesday,Period 2,Mathematics,TCH000622,12-3
+TTB002559,12,D,Wednesday,Period 3,Computer,,12-7
+TTB002560,12,D,Wednesday,Period 4,Science,,12-2
+TTB002561,12,D,Wednesday,Lunch Break,Lunch,,12-6
+TTB002562,12,D,Wednesday,Period 5,Hindi,TCH000842,12-8
+TTB002563,12,D,Wednesday,Period 6,English,TCH000887,12-2
+TTB002564,12,D,Wednesday,Period 7,Social Science,,12-3
+TTB002565,12,D,Wednesday,Period 8,Mathematics,TCH000827,12-3
+TTB002566,12,D,Thursday,Period 1,Hindi,TCH000618,12-8
+TTB002567,12,D,Thursday,Period 2,English,TCH000741,12-6
+TTB002568,12,D,Thursday,Period 3,Computer,,12-6
+TTB002569,12,D,Thursday,Period 4,Mathematics,TCH000902,12-6
+TTB002570,12,D,Thursday,Lunch Break,Lunch,,12-7
+TTB002571,12,D,Thursday,Period 5,Science,,12-7
+TTB002572,12,D,Thursday,Period 6,Social Science,,12-6
+TTB002573,12,D,Thursday,Period 7,Hindi,TCH000724,12-4
+TTB002574,12,D,Thursday,Period 8,English,TCH000425,12-7
+TTB002575,12,D,Friday,Period 1,English,TCH000798,12-1
+TTB002576,12,D,Friday,Period 2,Science,,12-1
+TTB002577,12,D,Friday,Period 3,Hindi,TCH000309,12-1
+TTB002578,12,D,Friday,Period 4,Computer,,12-3
+TTB002579,12,D,Friday,Lunch Break,Lunch,,12-5
+TTB002580,12,D,Friday,Period 5,Mathematics,TCH000008,12-5
+TTB002581,12,D,Friday,Period 6,Social Science,,12-4
+TTB002582,12,D,Friday,Period 7,English,TCH000425,12-6
+TTB002583,12,D,Friday,Period 8,Science,,12-1
+TTB002584,12,D,Saturday,Period 1,Science,,12-8
+TTB002585,12,D,Saturday,Period 2,Social Science,,12-6
+TTB002586,12,D,Saturday,Period 3,English,TCH000284,12-3
+TTB002587,12,D,Saturday,Period 4,Hindi,TCH000294,12-6
+TTB002588,12,D,Saturday,Lunch Break,Lunch,,12-4
+TTB002589,12,D,Saturday,Period 5,Mathematics,TCH000261,12-5
+TTB002590,12,D,Saturday,Period 6,Computer,,12-5
+TTB002591,12,D,Saturday,Period 7,Science,,12-2
+TTB002592,12,D,Saturday,Period 8,Social Science,,12-7

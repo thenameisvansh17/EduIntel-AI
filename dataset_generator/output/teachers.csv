@@ -1,0 +1,1001 @@
+teacher_id,first_name,last_name,gender,age,dob,phone,email,address,city,state,pincode,qualification,department,subject,experience,salary,joining_date,status
+TCH000001,Daksh,Bakshi,Male,24,21-05-2002,9433218196,daksh.bakshi@gmail.com,"H.No. 133, Bala Circle",Indore,Madhya Pradesh,863794,PhD,Hindi,Hindi,7,47500,29-04-2025,Inactive
+TCH000002,Aarush,Dutta,Male,24,17-02-2002,9654235116,aarush.dutta@school.edu,"H.No. 59, Bassi Road",Surat,Gujarat,816184,M.Sc,Hindi,Hindi,13,62500,31-08-2025,Inactive
+TCH000003,Radhika,Handa,Female,23,23-03-2003,9103413164,radhika.handa@outlook.com,"52/553, Bora Road",Bengaluru,Karnataka,832764,M.Tech,Computer Science,Information Technology,10,55000,11-06-2022,Active
+TCH000004,Imaran,Nair,Male,47,19-02-1979,9030564139,imaran.nair@school.edu,"767, Lanka Street",Kolkata,West Bengal,388496,MA,Computer Science,Information Technology,3,37500,25-06-2021,Active
+TCH000005,Sudiksha,Pathak,Female,28,10-10-1998,9328710122,sudiksha.pathak@gmail.com,"16/69, Wadhwa Chowk",Patna,Bihar,801845,M.Sc,Computer Science,Computer Science,5,42500,15-06-2013,Inactive
+TCH000006,Manan,Saran,Male,37,21-02-1989,9270482814,manan.saran@outlook.com,"528, Acharya Circle",Hyderabad,Telangana,701543,M.Tech,Social Science,Economics,24,90000,16-07-2012,Inactive
+TCH000007,Jai,Brar,Male,40,26-12-1986,9171822782,jai.brar@school.edu,"96/38, Muni Ganj",Lucknow,Uttar Pradesh,578713,MCA,English,English,11,57500,19-05-2015,Inactive
+TCH000008,Azad,Nigam,Male,43,29-01-1983,9098393010,azad.nigam@yahoo.com,"H.No. 051, Khanna Circle",Indore,Madhya Pradesh,738299,M.Ed,Mathematics,Mathematics,26,95000,07-08-2019,Active
+TCH000009,Keya,Solanki,Female,36,02-12-1990,9631165667,keya.solanki@yahoo.com,"10/651, Handa Ganj",Kochi,Kerala,872624,B.Sc,Physical Education,Physical Education,10,55000,05-06-2019,Active
+TCH000010,Kritika,Borra,Female,60,08-08-1966,9781080132,kritika.borra@outlook.com,"73, Bhargava Marg",Gurugram,Haryana,606474,MA,Physical Education,Physical Education,15,67500,02-10-2018,Inactive
+TCH000011,Yagnesh,Dubey,Male,26,26-02-2000,9343098050,yagnesh.dubey@school.edu,"78/82, Trivedi Nagar",Pune,Maharashtra,219136,MCA,English,English,5,42500,05-08-2013,Inactive
+TCH000012,Krishna,Baral,Female,58,06-01-1968,9916998543,krishna.baral@gmail.com,"462, Shankar Road",Mumbai,Maharashtra,107991,B.Tech,Commerce,Business Studies,22,85000,20-10-2012,Inactive
+TCH000013,Hredhaan,Toor,Male,52,02-01-1974,9425135427,hredhaan.toor@gmail.com,"80/84, Desai Zila",Bhopal,Madhya Pradesh,118244,B.Tech,Commerce,Accountancy,33,112500,05-11-2021,Active
+TCH000014,Henry,Oza,Male,46,23-03-1980,9348740164,henry.oza@school.edu,"H.No. 524, Sathe Street",Noida,Uttar Pradesh,801128,B.Ed,Commerce,Accountancy,21,82500,02-03-2012,Active
+TCH000015,Reva,Divan,Female,42,02-05-1984,9620450533,reva.divan@school.edu,"H.No. 86, Dubey",Jaipur,Rajasthan,226025,M.Ed,Hindi,Hindi,6,45000,12-11-2024,Active
+TCH000016,Samesh,Kothari,Male,53,09-10-1973,9421607337,samesh.kothari@outlook.com,"H.No. 33, Hans Nagar",Ahmedabad,Gujarat,541458,B.Tech,Social Science,Economics,14,65000,10-05-2018,Inactive
+TCH000017,Oni,Bala,Female,51,22-09-1975,9142940196,oni.bala@gmail.com,"56/981, Gupta Marg",Chennai,Tamil Nadu,60883,M.Tech,Science,Physics,15,67500,02-10-2017,Active
+TCH000018,Tanveer,Boase,Male,60,23-04-1966,9595148465,tanveer.boase@outlook.com,"48/236, Ghosh Marg",Delhi,Delhi,680443,M.Ed,Science,Biology,4,40000,14-11-2018,Active
+TCH000019,Oeshi,Shroff,Female,27,21-09-1999,9773872148,oeshi.shroff@outlook.com,"H.No. 343, Din Ganj",Indore,Madhya Pradesh,37917,PhD,Social Science,Economics,14,65000,10-08-2018,Inactive
+TCH000020,Gunbir,Rajagopalan,Male,53,28-07-1973,9763201632,gunbir.rajagopalan@yahoo.com,"H.No. 831, Deol Chowk",Surat,Gujarat,889579,MCA,Science,Physics,28,100000,03-06-2025,Inactive
+TCH000021,Yashawini,Sandhu,Female,26,10-12-2000,9872774348,yashawini.sandhu@gmail.com,"34/714, Magar Ganj",Mumbai,Maharashtra,581223,M.Sc,Mathematics,Mathematics,22,85000,27-01-2018,Active
+TCH000022,Faraj,Kala,Male,57,18-08-1969,9166587603,faraj.kala@school.edu,"90, Rai",Pune,Maharashtra,54668,M.Sc,Physical Education,Physical Education,18,75000,09-04-2024,Active
+TCH000023,Januja,Sura,Female,58,20-02-1968,9346706562,januja.sura@outlook.com,"980, Bala Marg",Jaipur,Rajasthan,627204,B.Sc,Commerce,Accountancy,6,45000,02-01-2018,Inactive
+TCH000024,Omisha,Kakar,Female,53,20-04-1973,9755646417,omisha.kakar@gmail.com,"80/531, Balasubramanian Nagar",Hyderabad,Telangana,309232,MCA,Mathematics,Mathematics,25,92500,12-08-2019,Inactive
+TCH000025,Deepa,Kamdar,Female,41,05-08-1985,9745299124,deepa.kamdar@yahoo.com,"04/96, Issac Marg",Noida,Uttar Pradesh,931491,M.Sc,Arts,Drawing,13,62500,06-02-2025,Active
+TCH000026,Ansh,Palan,Male,43,30-01-1983,9865185067,ansh.palan@gmail.com,"57, Saran Street",Jaipur,Rajasthan,849877,B.Sc,Arts,Drawing,4,40000,19-12-2018,Active
+TCH000027,Krish,Naidu,Male,38,25-07-1988,9314737996,krish.naidu@school.edu,"H.No. 752, Kala Chowk",Mumbai,Maharashtra,454948,PhD,Hindi,Hindi,6,45000,24-09-2011,Inactive
+TCH000028,Yauvani,Halder,Female,36,09-12-1990,9136783777,yauvani.halder@outlook.com,"H.No. 436, Mohan Ganj",Ranchi,Jharkhand,788568,B.Tech,Hindi,Hindi,26,95000,08-03-2017,Inactive
+TCH000029,Qushi,Setty,Female,27,05-01-1999,9444313518,qushi.setty@outlook.com,"374, Vohra",Chennai,Tamil Nadu,134352,MA,Science,Physics,35,117500,12-09-2016,Inactive
+TCH000030,Abhimanyu,Walla,Male,45,05-02-1981,9240084271,abhimanyu.walla@school.edu,"47/77, Gour Path",Indore,Madhya Pradesh,471167,MA,Computer Science,Information Technology,11,57500,25-10-2012,Inactive
+TCH000031,Avi,Doshi,Male,58,02-06-1968,9294131869,avi.doshi@gmail.com,"67/74, Sanghvi",Mumbai,Maharashtra,990913,MA,English,English,8,50000,13-03-2022,Active
+TCH000032,Jagvi,Lalla,Female,41,06-11-1985,9123281206,jagvi.lalla@school.edu,"97/403, Mandal Road",Surat,Gujarat,134936,B.Tech,Computer Science,Computer Science,17,72500,05-07-2013,Active
+TCH000033,Isaiah,Dixit,Male,50,21-05-1976,9421024994,isaiah.dixit@yahoo.com,"H.No. 746, Tella Road",Jaipur,Rajasthan,719065,B.Sc,Mathematics,Mathematics,9,52500,29-10-2021,Inactive
+TCH000034,Ladli,Bal,Female,58,05-01-1968,9139904902,ladli.bal@gmail.com,"74/29, Swamy Marg",Mumbai,Maharashtra,756551,M.Tech,Science,Biology,10,55000,23-02-2026,Active
+TCH000035,Gaurika,Narayan,Female,31,22-01-1995,9674680715,gaurika.narayan@outlook.com,"H.No. 16, Agarwal Circle",Patna,Bihar,603859,M.Sc,Computer Science,Computer Science,23,87500,04-06-2024,Active
+TCH000036,Yahvi,Sathe,Female,58,27-07-1968,9034824771,yahvi.sathe@outlook.com,"93/248, Reddy Nagar",Nagpur,Maharashtra,317127,MCA,English,English,11,57500,30-09-2023,Active
+TCH000037,Madhav,Upadhyay,Male,44,30-07-1982,9467737826,madhav.upadhyay@school.edu,"82/14, Oak Marg",Indore,Madhya Pradesh,44997,B.Ed,Social Science,Geography,7,47500,11-04-2026,Inactive
+TCH000038,Falan,Sekhon,Male,35,24-08-1991,9875588675,falan.sekhon@gmail.com,"39/636, Nadkarni Nagar",Kolkata,West Bengal,662702,M.Sc,Social Science,Geography,15,67500,07-02-2020,Inactive
+TCH000039,Oni,Chaudhry,Female,40,05-02-1986,9718702621,oni.chaudhry@yahoo.com,"H.No. 59, Buch Marg",Bhopal,Madhya Pradesh,865780,B.Ed,Computer Science,Information Technology,35,117500,22-01-2022,Active
+TCH000040,Bhavya,Keer,Female,34,24-10-1992,9431611724,bhavya.keer@yahoo.com,"H.No. 504, Prasad Path",Bhopal,Madhya Pradesh,238692,M.Tech,Mathematics,Mathematics,28,100000,13-06-2014,Inactive
+TCH000041,Gagan,Brar,Male,47,23-10-1979,9969379237,gagan.brar@gmail.com,"40, Mani Chowk",Surat,Gujarat,175946,MA,Social Science,History,28,100000,20-04-2023,Active
+TCH000042,Ladli,Shan,Female,50,05-02-1976,9436713695,ladli.shan@yahoo.com,"40/640, Bawa",Ranchi,Jharkhand,439533,MCA,Computer Science,Computer Science,20,80000,13-02-2022,Inactive
+TCH000043,Ladli,Devan,Female,41,11-10-1985,9104709521,ladli.devan@outlook.com,"H.No. 62, Deo Ganj",Pune,Maharashtra,884247,PhD,Hindi,Hindi,25,92500,11-04-2025,Inactive
+TCH000044,Neelima,Nigam,Female,58,01-01-1968,9171236851,neelima.nigam@yahoo.com,"H.No. 481, Pillay Chowk",Patna,Bihar,965137,MBA,Social Science,Geography,28,100000,25-12-2011,Inactive
+TCH000045,Omisha,Kant,Female,36,19-09-1990,9174612004,omisha.kant@yahoo.com,"H.No. 138, Rama Street",Kochi,Kerala,586926,M.Ed,English,English,19,77500,12-09-2022,Active
+TCH000046,Chavvi,Suri,Female,37,12-04-1989,9964053773,chavvi.suri@school.edu,"H.No. 585, Rao Nagar",Pune,Maharashtra,317139,PhD,Mathematics,Mathematics,16,70000,02-12-2011,Active
+TCH000047,Arya,Nath,Female,49,19-11-1977,9329318393,arya.nath@school.edu,"H.No. 29, Malhotra Nagar",Gurugram,Haryana,284210,M.Sc,Hindi,Hindi,32,110000,18-10-2013,Active
+TCH000048,Abhimanyu,Parmar,Male,29,06-08-1997,9395024026,abhimanyu.parmar@outlook.com,"17/758, Chopra",Indore,Madhya Pradesh,839084,M.Ed,English,English,4,40000,08-05-2019,Inactive
+TCH000049,Alexander,Bhat,Male,52,08-12-1974,9766177115,alexander.bhat@school.edu,"H.No. 249, Nair",Chandigarh,Chandigarh,984789,MA,Commerce,Business Studies,29,102500,16-11-2018,Inactive
+TCH000050,Chandran,Contractor,Male,53,19-08-1973,9836736576,chandran.contractor@school.edu,"15/654, Dua Path",Bhopal,Madhya Pradesh,111161,M.Sc,Hindi,Hindi,34,115000,22-03-2024,Inactive
+TCH000051,Ria,De,Female,27,27-05-1999,9809885165,ria.de@gmail.com,"04/945, Tripathi Zila",Indore,Madhya Pradesh,273158,B.Sc,Social Science,Political Science,21,82500,22-10-2017,Active
+TCH000052,Dakshesh,Mallick,Male,47,22-12-1979,9936899809,dakshesh.mallick@school.edu,"H.No. 244, Panchal Path",Pune,Maharashtra,229612,M.Tech,Hindi,Hindi,27,97500,29-02-2024,Inactive
+TCH000053,Amruta,Chand,Female,26,15-04-2000,9836675254,amruta.chand@school.edu,"91/02, Bawa Street",Bengaluru,Karnataka,476797,B.Ed,Physical Education,Physical Education,25,92500,08-08-2018,Inactive
+TCH000054,Madhavi,Kale,Female,47,03-08-1979,9815614978,madhavi.kale@outlook.com,"H.No. 369, Amble Nagar",Noida,Uttar Pradesh,432445,B.Tech,Commerce,Accountancy,32,110000,06-08-2013,Inactive
+TCH000055,Aarini,Tank,Female,24,19-07-2002,9622683885,aarini.tank@outlook.com,"06, Sharaf Nagar",Ranchi,Jharkhand,596966,PhD,Physical Education,Physical Education,30,105000,24-06-2016,Active
+TCH000056,Deepa,Ravel,Female,60,16-10-1966,9052975161,deepa.ravel@outlook.com,"96, Brar Circle",Delhi,Delhi,453521,MBA,Science,Biology,28,100000,29-03-2020,Active
+TCH000057,Dakshesh,Wali,Male,39,14-07-1987,9835523124,dakshesh.wali@yahoo.com,"921, Tak Street",Ranchi,Jharkhand,997995,MCA,Hindi,Hindi,21,82500,05-04-2026,Inactive
+TCH000058,Nisha,Dora,Female,39,11-02-1987,9717744905,nisha.dora@outlook.com,"H.No. 77, Bhandari Nagar",Kochi,Kerala,411998,M.Ed,Mathematics,Mathematics,23,87500,05-02-2018,Active
+TCH000059,Vihaan,Barman,Male,38,12-04-1988,9793597820,vihaan.barman@school.edu,"H.No. 518, Baral Street",Delhi,Delhi,778892,M.Ed,English,English,9,52500,30-09-2017,Active
+TCH000060,Ria,Mandal,Female,39,08-07-1987,9665905151,ria.mandal@gmail.com,"H.No. 49, Nath Street",Ahmedabad,Gujarat,925462,PhD,Science,Physics,20,80000,05-09-2021,Active
+TCH000061,Chaman,Mukherjee,Female,59,13-12-1967,9865281685,chaman.mukherjee@outlook.com,"H.No. 42, Om Ganj",Hyderabad,Telangana,332214,M.Ed,Physical Education,Physical Education,5,42500,03-12-2025,Inactive
+TCH000062,Chandresh,Tripathi,Male,59,22-01-1967,9880592962,chandresh.tripathi@gmail.com,"927, Roy Nagar",Kolkata,West Bengal,379473,MA,Commerce,Business Studies,24,90000,22-08-2020,Inactive
+TCH000063,Jagdish,More,Male,49,08-09-1977,9735977468,jagdish.more@outlook.com,"392, Ben Road",Mumbai,Maharashtra,581814,MCA,Physical Education,Physical Education,30,105000,25-12-2012,Active
+TCH000064,Gaurika,Mahajan,Female,57,05-09-1969,9782613750,gaurika.mahajan@outlook.com,"H.No. 685, Raju Ganj",Chennai,Tamil Nadu,530515,M.Ed,Physical Education,Physical Education,21,82500,07-01-2025,Inactive
+TCH000065,Eta,Devan,Female,38,25-08-1988,9047277901,eta.devan@school.edu,"H.No. 32, Wable Circle",Gurugram,Haryana,143410,M.Tech,Physical Education,Physical Education,2,35000,12-08-2015,Active
+TCH000066,Ubika,Shankar,Female,36,01-07-1990,9117980893,ubika.shankar@gmail.com,"H.No. 60, Pandit",Bhopal,Madhya Pradesh,962185,MA,Computer Science,Information Technology,18,75000,15-09-2012,Active
+TCH000067,Zehaan,Tripathi,Male,38,27-07-1988,9806706540,zehaan.tripathi@school.edu,"H.No. 531, Natarajan",Kochi,Kerala,58527,MBA,Commerce,Accountancy,31,107500,21-05-2023,Active
+TCH000068,Wriddhish,Gopal,Male,41,24-04-1985,9217043030,wriddhish.gopal@school.edu,"H.No. 86, Solanki Circle",Hyderabad,Telangana,34505,MA,Hindi,Hindi,24,90000,15-03-2016,Inactive
+TCH000069,Diya,Pillai,Female,58,18-06-1968,9667652775,diya.pillai@yahoo.com,"H.No. 616, Gole",Kolkata,West Bengal,511544,M.Sc,Arts,Music,20,80000,21-02-2019,Active
+TCH000070,Tanay,Ganesan,Male,43,03-03-1983,9757059640,tanay.ganesan@school.edu,"65/820, Sarma Street",Noida,Uttar Pradesh,213556,B.Tech,English,English,14,65000,16-03-2021,Inactive
+TCH000071,Amol,Dube,Male,35,01-06-1991,9755719285,amol.dube@gmail.com,"H.No. 43, Bal Zila",Indore,Madhya Pradesh,786814,MA,Computer Science,Computer Science,20,80000,27-09-2024,Active
+TCH000072,Leena,Sehgal,Female,25,28-01-2001,9394731217,leena.sehgal@gmail.com,"71/551, Mannan Circle",Noida,Uttar Pradesh,225831,B.Ed,Social Science,Geography,32,110000,22-12-2014,Inactive
+TCH000073,Ekiya,Khalsa,Female,53,14-08-1973,9705895782,ekiya.khalsa@school.edu,"H.No. 467, Roy Circle",Ranchi,Jharkhand,912517,M.Ed,English,English,17,72500,25-06-2019,Active
+TCH000074,Yauvani,Padmanabhan,Female,54,07-02-1972,9289226801,yauvani.padmanabhan@yahoo.com,"H.No. 22, Kar Path",Gurugram,Haryana,841438,M.Ed,Mathematics,Mathematics,10,55000,23-03-2016,Active
+TCH000075,Dev,Mitter,Male,58,01-08-1968,9981829922,dev.mitter@school.edu,"00/10, Lanka",Nagpur,Maharashtra,969078,B.Tech,Hindi,Hindi,29,102500,25-06-2016,Inactive
+TCH000076,Nidhi,Subramanian,Female,59,14-11-1967,9364710276,nidhi.subramanian@yahoo.com,"35, Dhawan",Jaipur,Rajasthan,556258,M.Ed,Science,Physics,14,65000,09-02-2021,Active
+TCH000077,Chatresh,Nagar,Male,34,09-10-1992,9371473210,chatresh.nagar@school.edu,"96, Dutta Ganj",Lucknow,Uttar Pradesh,953278,PhD,English,English,27,97500,01-07-2019,Inactive
+TCH000078,Yahvi,Morar,Female,25,29-04-2001,9701687339,yahvi.morar@outlook.com,"H.No. 047, Singhal",Patna,Bihar,801624,B.Tech,Social Science,Economics,5,42500,07-12-2023,Active
+TCH000079,Rajeshri,Rau,Female,30,05-10-1996,9506098358,rajeshri.rau@gmail.com,"H.No. 687, Mammen Circle",Indore,Madhya Pradesh,216558,B.Ed,English,English,10,55000,10-10-2017,Active
+TCH000080,Eshana,Issac,Female,59,28-05-1967,9986800025,eshana.issac@school.edu,"72/98, Narang Street",Chennai,Tamil Nadu,269495,B.Tech,Science,Chemistry,20,80000,09-03-2020,Inactive
+TCH000081,Yashoda,Walia,Female,28,03-11-1998,9794705516,yashoda.walia@gmail.com,"09/749, Kari",Jaipur,Rajasthan,972896,M.Ed,Physical Education,Physical Education,17,72500,26-01-2014,Active
+TCH000082,Jairaj,Balay,Male,40,23-10-1986,9913075626,jairaj.balay@school.edu,"89, Bhatia Chowk",Jaipur,Rajasthan,838578,B.Tech,English,English,34,115000,19-12-2017,Active
+TCH000083,Nirja,Ghose,Female,54,16-02-1972,9785854973,nirja.ghose@yahoo.com,"H.No. 84, Mishra Ganj",Kochi,Kerala,375758,M.Ed,Computer Science,Information Technology,22,85000,01-02-2025,Active
+TCH000084,Mahika,Mani,Female,49,22-12-1977,9198665240,mahika.mani@school.edu,"15/747, Jaggi Ganj",Kochi,Kerala,842199,M.Ed,Social Science,Economics,3,37500,17-08-2015,Inactive
+TCH000085,Keya,Bedi,Female,43,01-03-1983,9833016571,keya.bedi@school.edu,"H.No. 826, Sood Chowk",Hyderabad,Telangana,454019,MCA,Commerce,Accountancy,35,117500,04-07-2015,Active
+TCH000086,Anirudh,Gill,Male,56,05-07-1970,9620672400,anirudh.gill@outlook.com,"91/54, Viswanathan Chowk",Nagpur,Maharashtra,287431,B.Tech,Arts,Music,4,40000,07-03-2017,Active
+TCH000087,Gautami,Shanker,Female,51,24-12-1975,9420549329,gautami.shanker@outlook.com,"85, Rattan Zila",Kochi,Kerala,227530,B.Tech,Science,Physics,16,70000,29-12-2015,Active
+TCH000088,Sanaya,Keer,Female,28,26-04-1998,9745499045,sanaya.keer@school.edu,"H.No. 174, Ravi Street",Mumbai,Maharashtra,145933,B.Tech,Arts,Drawing,10,55000,29-10-2013,Inactive
+TCH000089,Waida,Dua,Female,53,30-08-1973,9795687833,waida.dua@outlook.com,"78/51, Choudhury",Indore,Madhya Pradesh,883982,PhD,Arts,Drawing,25,92500,10-05-2014,Active
+TCH000090,Nihal,Venkatesh,Male,40,01-08-1986,9713971870,nihal.venkatesh@yahoo.com,"867, Bhardwaj",Ranchi,Jharkhand,406403,B.Tech,Commerce,Business Studies,1,32500,24-05-2021,Inactive
+TCH000091,Balhaar,Bath,Male,51,03-10-1975,9651801704,balhaar.bath@school.edu,"265, Sen Marg",Kochi,Kerala,618251,MBA,Computer Science,Information Technology,35,117500,04-08-2014,Inactive
+TCH000092,Ronith,Wadhwa,Male,38,19-10-1988,9230047868,ronith.wadhwa@yahoo.com,"375, Majumdar Street",Hyderabad,Telangana,106903,MBA,Hindi,Hindi,3,37500,23-01-2015,Inactive
+TCH000093,Bhavna,Chaudhuri,Female,32,11-09-1994,9907903067,bhavna.chaudhuri@school.edu,"30/28, Kaur Road",Jaipur,Rajasthan,995342,M.Ed,English,English,7,47500,15-10-2022,Inactive
+TCH000094,Indrajit,Sachdev,Male,32,29-07-1994,9440892687,indrajit.sachdev@yahoo.com,"H.No. 68, Saha Path",Pune,Maharashtra,246287,PhD,Science,Chemistry,17,72500,28-08-2015,Inactive
+TCH000095,Isaiah,Mital,Male,44,12-12-1982,9270866882,isaiah.mital@gmail.com,"435, Sengupta Zila",Noida,Uttar Pradesh,183046,PhD,Physical Education,Physical Education,32,110000,07-01-2023,Active
+TCH000096,Anmol,Bora,Male,41,27-04-1985,9398373540,anmol.bora@school.edu,"173, Jayaraman",Lucknow,Uttar Pradesh,385467,B.Sc,Physical Education,Physical Education,7,47500,19-08-2020,Inactive
+TCH000097,Praneel,Morar,Male,25,16-06-2001,9458771753,praneel.morar@school.edu,"H.No. 60, Kant",Jaipur,Rajasthan,48996,B.Sc,Social Science,Political Science,24,90000,30-07-2016,Active
+TCH000098,Ganga,Hayre,Female,59,16-12-1967,9536937854,ganga.hayre@school.edu,"77/252, Suresh Street",Ahmedabad,Gujarat,808010,PhD,English,English,6,45000,23-07-2024,Active
+TCH000099,Aarini,Sachar,Female,60,15-03-1966,9231203875,aarini.sachar@yahoo.com,"97/70, Wali Nagar",Indore,Madhya Pradesh,8484,B.Ed,Arts,Music,30,105000,06-11-2011,Inactive
+TCH000100,Yashasvi,Sani,Female,57,22-03-1969,9211823398,yashasvi.sani@school.edu,"H.No. 46, Prakash Zila",Lucknow,Uttar Pradesh,793341,B.Tech,Arts,Music,20,80000,05-09-2022,Inactive
+TCH000101,Anamika,Chander,Female,35,16-07-1991,9666870021,anamika.chander@yahoo.com,"59, Wable Zila",Kochi,Kerala,339740,PhD,Science,Physics,25,92500,26-10-2012,Inactive
+TCH000102,Meera,Bali,Female,24,04-12-2002,9250392614,meera.bali@school.edu,"39/68, Rajagopalan Path",Hyderabad,Telangana,185016,B.Tech,Social Science,History,4,40000,04-07-2015,Active
+TCH000103,Bishakha,Oak,Female,37,22-11-1989,9999650477,bishakha.oak@gmail.com,"H.No. 86, Grewal Marg",Surat,Gujarat,194311,B.Tech,Social Science,Geography,7,47500,12-02-2016,Inactive
+TCH000104,Faraj,Rai,Male,60,06-07-1966,9265511047,faraj.rai@school.edu,"H.No. 12, Grover Zila",Pune,Maharashtra,788861,B.Sc,Science,Chemistry,21,82500,02-01-2012,Active
+TCH000105,Chaitanya,Pandya,Male,57,07-07-1969,9819956046,chaitanya.pandya@yahoo.com,"H.No. 839, Gara Circle",Chandigarh,Chandigarh,224447,MBA,Commerce,Business Studies,11,57500,14-01-2014,Inactive
+TCH000106,Bhavika,Ganesh,Female,30,27-08-1996,9646471543,bhavika.ganesh@yahoo.com,"93/71, Modi Street",Lucknow,Uttar Pradesh,659657,M.Ed,English,English,26,95000,01-04-2017,Inactive
+TCH000107,Tanveer,Deshpande,Male,39,02-10-1987,9459375265,tanveer.deshpande@school.edu,"79/356, Ramaswamy Road",Mumbai,Maharashtra,193982,M.Tech,Arts,Music,17,72500,26-02-2023,Active
+TCH000108,Agastya,Shenoy,Male,53,13-01-1973,9374167243,agastya.shenoy@gmail.com,"26/617, Srinivas",Nagpur,Maharashtra,886805,MBA,Commerce,Business Studies,15,67500,29-06-2023,Inactive
+TCH000109,Chaman,Chopra,Female,30,12-03-1996,9352909656,chaman.chopra@gmail.com,"H.No. 143, Venkataraman Circle",Jaipur,Rajasthan,756798,M.Ed,Mathematics,Mathematics,32,110000,13-02-2014,Active
+TCH000110,Orinder,Bakshi,Male,47,21-08-1979,9714611254,orinder.bakshi@school.edu,"38, Pall Chowk",Kolkata,West Bengal,177514,M.Ed,Commerce,Business Studies,10,55000,25-04-2012,Inactive
+TCH000111,Deepa,Bajaj,Female,40,17-01-1986,9512382825,deepa.bajaj@outlook.com,"36, Grewal Street",Kolkata,West Bengal,609379,M.Tech,Hindi,Hindi,29,102500,12-11-2018,Active
+TCH000112,Saumya,Agrawal,Female,57,27-11-1969,9334191825,saumya.agrawal@outlook.com,"714, Wable Chowk",Kolkata,West Bengal,969691,M.Ed,Mathematics,Mathematics,18,75000,22-06-2017,Inactive
+TCH000113,Patrick,Shankar,Male,36,25-11-1990,9924991251,patrick.shankar@outlook.com,"H.No. 12, Dhaliwal Path",Nagpur,Maharashtra,692966,B.Sc,Mathematics,Mathematics,22,85000,19-09-2014,Active
+TCH000114,Yagnesh,Yogi,Male,58,16-04-1968,9282742257,yagnesh.yogi@outlook.com,"H.No. 07, Hayer Street",Gurugram,Haryana,887676,PhD,Hindi,Hindi,22,85000,21-08-2023,Active
+TCH000115,Vamakshi,Suresh,Female,32,08-03-1994,9219034043,vamakshi.suresh@gmail.com,"797, Vaidya Circle",Noida,Uttar Pradesh,914858,B.Sc,Social Science,Geography,8,50000,20-07-2025,Active
+TCH000116,Anvi,Sastry,Female,38,28-10-1988,9836134074,anvi.sastry@gmail.com,"H.No. 713, Panchal Ganj",Ranchi,Jharkhand,292330,B.Sc,Mathematics,Mathematics,17,72500,03-04-2021,Inactive
+TCH000117,Parth,Walia,Male,27,01-09-1999,9498254494,parth.walia@outlook.com,"604, Deo Street",Chennai,Tamil Nadu,253672,PhD,Computer Science,Computer Science,29,102500,18-05-2021,Active
+TCH000118,Lipika,Sachdeva,Female,52,26-11-1974,9671168457,lipika.sachdeva@school.edu,"H.No. 90, Shanker Zila",Delhi,Delhi,186363,M.Ed,Mathematics,Mathematics,26,95000,22-12-2019,Inactive
+TCH000119,Lipika,Naidu,Female,27,11-02-1999,9458929750,lipika.naidu@yahoo.com,"H.No. 701, Sastry Street",Ranchi,Jharkhand,63242,PhD,English,English,9,52500,07-06-2026,Inactive
+TCH000120,Mahika,Chander,Female,56,31-05-1970,9541520643,mahika.chander@gmail.com,"11/037, Deo Zila",Chennai,Tamil Nadu,870051,MA,Commerce,Business Studies,7,47500,11-03-2026,Active
+TCH000121,Udyati,Deo,Female,51,27-04-1975,9713611155,udyati.deo@school.edu,"622, Wali Zila",Bengaluru,Karnataka,927532,M.Ed,Computer Science,Information Technology,26,95000,24-07-2018,Inactive
+TCH000122,Vaishnavi,Kalla,Female,43,07-12-1983,9112196565,vaishnavi.kalla@gmail.com,"413, Mane Circle",Bhopal,Madhya Pradesh,438983,M.Ed,Computer Science,Computer Science,31,107500,11-04-2024,Active
+TCH000123,Rohan,Merchant,Male,50,19-02-1976,9037613791,rohan.merchant@gmail.com,"H.No. 52, Salvi Marg",Kolkata,West Bengal,827109,MCA,English,English,22,85000,14-09-2012,Inactive
+TCH000124,Advika,Lala,Female,26,27-05-2000,9300684866,advika.lala@outlook.com,"H.No. 889, Mall Street",Nagpur,Maharashtra,418328,B.Sc,Social Science,Political Science,7,47500,11-02-2017,Inactive
+TCH000125,Rohan,Bhatti,Male,29,29-06-1997,9463031617,rohan.bhatti@outlook.com,"H.No. 21, Devan Nagar",Noida,Uttar Pradesh,275884,MCA,Computer Science,Computer Science,18,75000,25-05-2014,Active
+TCH000126,Ria,Date,Female,24,03-04-2002,9410564814,ria.date@gmail.com,"78, Bhakta Path",Bhopal,Madhya Pradesh,925241,B.Sc,Social Science,Political Science,23,87500,27-04-2021,Active
+TCH000127,Devika,Kari,Female,27,14-03-1999,9800030756,devika.kari@outlook.com,"086, Nagy Ganj",Delhi,Delhi,654195,MCA,Science,Biology,34,115000,02-08-2013,Inactive
+TCH000128,Yashasvi,Ben,Female,44,22-03-1982,9238061744,yashasvi.ben@gmail.com,"H.No. 870, Iyer Path",Kolkata,West Bengal,949375,B.Sc,Social Science,Political Science,6,45000,15-08-2021,Active
+TCH000129,Yatin,Hayre,Male,28,20-05-1998,9832060385,yatin.hayre@school.edu,"H.No. 06, Chawla Road",Chennai,Tamil Nadu,836702,B.Tech,Physical Education,Physical Education,29,102500,31-08-2023,Active
+TCH000130,Logan,Chander,Male,45,09-08-1981,9038657191,logan.chander@yahoo.com,"61/990, De Marg",Mumbai,Maharashtra,445655,B.Ed,Social Science,Economics,34,115000,05-04-2019,Active
+TCH000131,Madhavi,Kaur,Female,26,04-01-2000,9132912127,madhavi.kaur@yahoo.com,"H.No. 61, Parmar Circle",Surat,Gujarat,747411,B.Tech,Social Science,Geography,9,52500,28-03-2014,Inactive
+TCH000132,Max,Baria,Male,23,12-09-2003,9352135680,max.baria@outlook.com,"H.No. 20, Sethi Marg",Bengaluru,Karnataka,171210,MA,English,English,25,92500,09-08-2012,Inactive
+TCH000133,Indrajit,De,Male,48,22-01-1978,9365199410,indrajit.de@yahoo.com,"721, Das Path",Bengaluru,Karnataka,702966,PhD,Mathematics,Mathematics,5,42500,30-12-2019,Inactive
+TCH000134,Amruta,Raja,Female,49,29-05-1977,9625324472,amruta.raja@outlook.com,"99/34, Sabharwal Chowk",Mumbai,Maharashtra,14626,PhD,Physical Education,Physical Education,21,82500,13-12-2014,Inactive
+TCH000135,Zansi,Krish,Female,28,12-08-1998,9806578759,zansi.krish@gmail.com,"42, Nagar Nagar",Mumbai,Maharashtra,40785,MCA,Hindi,Hindi,26,95000,07-08-2024,Inactive
+TCH000136,Kamala,Dutta,Female,37,20-06-1989,9133480396,kamala.dutta@outlook.com,"239, Parmer Path",Ahmedabad,Gujarat,599293,M.Tech,Science,Biology,8,50000,16-10-2025,Inactive
+TCH000137,Yatin,More,Male,38,22-02-1988,9270103930,yatin.more@outlook.com,"H.No. 593, Oak Street",Pune,Maharashtra,500292,M.Ed,Social Science,Geography,12,60000,23-09-2024,Active
+TCH000138,Dayamai,Vora,Female,52,16-10-1974,9515691545,dayamai.vora@outlook.com,"675, Parikh Street",Gurugram,Haryana,926442,MBA,Arts,Music,21,82500,31-07-2014,Active
+TCH000139,Aachal,Raman,Female,51,20-11-1975,9902959391,aachal.raman@gmail.com,"513, Nagarajan Path",Patna,Bihar,157043,B.Tech,Social Science,History,23,87500,20-10-2015,Inactive
+TCH000140,Bhavna,Palla,Female,25,30-01-2001,9410067626,bhavna.palla@school.edu,"58, Chaudhuri Marg",Kolkata,West Bengal,932710,MBA,Social Science,History,6,45000,28-07-2016,Active
+TCH000141,Aishani,Nagar,Female,59,30-11-1967,9411526218,aishani.nagar@outlook.com,"H.No. 99, Balasubramanian Chowk",Surat,Gujarat,296201,B.Ed,Computer Science,Information Technology,33,112500,10-03-2017,Inactive
+TCH000142,Harshil,Gupta,Male,44,13-02-1982,9688444310,harshil.gupta@school.edu,"87/20, Aggarwal Path",Chandigarh,Chandigarh,149731,MBA,English,English,16,70000,29-12-2011,Active
+TCH000143,Ishanvi,Garde,Female,46,24-05-1980,9417146774,ishanvi.garde@yahoo.com,"86/256, Grover Path",Hyderabad,Telangana,47743,M.Ed,Physical Education,Physical Education,4,40000,18-10-2025,Inactive
+TCH000144,Krish,Bhatia,Male,58,13-12-1968,9211586938,krish.bhatia@yahoo.com,"86, Soman Circle",Hyderabad,Telangana,741608,M.Ed,Social Science,Political Science,10,55000,10-04-2021,Active
+TCH000145,Yauvani,Din,Female,42,01-12-1984,9172233206,yauvani.din@school.edu,"63/294, Bhavsar Path",Hyderabad,Telangana,686854,M.Tech,English,English,20,80000,25-05-2020,Active
+TCH000146,Veer,Arora,Male,50,17-09-1976,9998616229,veer.arora@outlook.com,"H.No. 914, Padmanabhan Circle",Kolkata,West Bengal,467997,M.Sc,Mathematics,Mathematics,20,80000,11-03-2012,Inactive
+TCH000147,Harini,Majumdar,Female,35,26-04-1991,9629960653,harini.majumdar@gmail.com,"74/505, Mukhopadhyay Road",Pune,Maharashtra,713247,MA,English,English,19,77500,21-09-2024,Active
+TCH000148,Oeshi,Luthra,Female,31,02-11-1995,9691373678,oeshi.luthra@outlook.com,"H.No. 821, Toor Road",Hyderabad,Telangana,289023,MBA,English,English,12,60000,12-06-2026,Active
+TCH000149,Irya,Bhardwaj,Female,46,12-12-1980,9307053457,irya.bhardwaj@outlook.com,"10/357, Sehgal",Indore,Madhya Pradesh,798552,MA,Arts,Music,29,102500,21-10-2025,Active
+TCH000150,Leela,Chana,Female,53,10-04-1973,9406029333,leela.chana@school.edu,"H.No. 68, Andra Nagar",Kolkata,West Bengal,229034,MA,Arts,Music,19,77500,27-11-2021,Inactive
+TCH000151,Michael,Maharaj,Male,35,06-11-1991,9665743748,michael.maharaj@yahoo.com,"10/85, Mandal Circle",Pune,Maharashtra,171545,MA,Social Science,History,31,107500,19-03-2026,Active
+TCH000152,Lakshit,Lal,Male,41,12-02-1985,9432830965,lakshit.lal@outlook.com,"07/446, Rama Marg",Ahmedabad,Gujarat,993538,MCA,Social Science,Economics,33,112500,01-06-2022,Active
+TCH000153,Wazir,Parmer,Male,51,28-06-1975,9842824172,wazir.parmer@yahoo.com,"82/513, Kapoor Path",Delhi,Delhi,655494,M.Sc,Physical Education,Physical Education,26,95000,12-06-2019,Inactive
+TCH000154,Daniel,Singhal,Male,46,24-04-1980,9099917381,daniel.singhal@outlook.com,"46/02, Iyer Street",Delhi,Delhi,697252,B.Sc,Computer Science,Computer Science,22,85000,22-10-2024,Active
+TCH000155,Chaitaly,Sura,Female,53,23-12-1973,9525007432,chaitaly.sura@gmail.com,"12, Saraf",Pune,Maharashtra,667600,B.Ed,Arts,Music,1,32500,20-08-2020,Inactive
+TCH000156,Harish,Prakash,Male,32,08-10-1994,9058300335,harish.prakash@yahoo.com,"168, Mohan",Nagpur,Maharashtra,104478,M.Sc,Commerce,Business Studies,8,50000,13-09-2021,Inactive
+TCH000157,Om,Saraf,Male,26,02-05-2000,9257532603,om.saraf@school.edu,"23/098, Dasgupta Street",Bengaluru,Karnataka,64890,PhD,Arts,Drawing,8,50000,29-08-2021,Active
+TCH000158,Arjun,Chokshi,Male,32,30-05-1994,9001676184,arjun.chokshi@school.edu,"23/046, Venkatesh Zila",Bengaluru,Karnataka,992618,B.Sc,Mathematics,Mathematics,16,70000,14-10-2023,Active
+TCH000159,Dhriti,Mandal,Female,27,27-09-1999,9117393483,dhriti.mandal@school.edu,"64/208, Johal Chowk",Noida,Uttar Pradesh,530011,B.Ed,Commerce,Accountancy,25,92500,06-10-2025,Inactive
+TCH000160,Xiti,Dixit,Female,39,09-01-1987,9181143744,xiti.dixit@gmail.com,"H.No. 120, Parsa Road",Kolkata,West Bengal,611002,PhD,Science,Chemistry,16,70000,03-11-2022,Inactive
+TCH000161,Frederick,Narasimhan,Male,25,30-06-2001,9579415521,frederick.narasimhan@school.edu,"74, Sridhar Marg",Noida,Uttar Pradesh,212021,B.Sc,Computer Science,Computer Science,30,105000,20-08-2018,Active
+TCH000162,Wyatt,Sarma,Male,52,19-01-1974,9296590277,wyatt.sarma@gmail.com,"70, Lal Zila",Patna,Bihar,89935,M.Tech,Hindi,Hindi,13,62500,21-05-2020,Inactive
+TCH000163,Yutika,Chandran,Female,57,31-08-1969,9637562890,yutika.chandran@yahoo.com,"28/772, Swamy Zila",Bhopal,Madhya Pradesh,354083,B.Ed,Mathematics,Mathematics,19,77500,02-12-2020,Inactive
+TCH000164,Saanvi,Rau,Female,30,07-07-1996,9317797177,saanvi.rau@yahoo.com,"H.No. 701, Sachar Marg",Bengaluru,Karnataka,880199,B.Sc,Physical Education,Physical Education,25,92500,27-05-2022,Inactive
+TCH000165,Nidra,Trivedi,Female,46,22-09-1980,9837550375,nidra.trivedi@gmail.com,"57/113, Om Nagar",Bhopal,Madhya Pradesh,488510,MCA,Science,Biology,28,100000,08-05-2014,Active
+TCH000166,Xiti,Dey,Female,43,22-02-1983,9614933163,xiti.dey@school.edu,"516, Dasgupta Nagar",Lucknow,Uttar Pradesh,798270,PhD,Computer Science,Information Technology,20,80000,30-07-2020,Inactive
+TCH000167,Arjun,Sant,Male,51,29-06-1975,9978292216,arjun.sant@yahoo.com,"66/93, Rao Road",Chennai,Tamil Nadu,472269,B.Ed,Mathematics,Mathematics,28,100000,19-06-2023,Active
+TCH000168,Yashvi,Mistry,Female,46,19-09-1980,9858333945,yashvi.mistry@gmail.com,"28/851, Srinivasan Path",Ahmedabad,Gujarat,846081,B.Sc,Mathematics,Mathematics,29,102500,27-12-2011,Active
+TCH000169,Rayaan,Dhillon,Male,46,04-07-1980,9003424420,rayaan.dhillon@yahoo.com,"805, Chaudry Chowk",Hyderabad,Telangana,863840,M.Tech,Mathematics,Mathematics,29,102500,18-01-2018,Inactive
+TCH000170,Rishi,Saha,Male,59,12-03-1967,9580043973,rishi.saha@yahoo.com,"89/33, Sen Road",Chandigarh,Chandigarh,122816,M.Sc,Computer Science,Information Technology,21,82500,31-03-2012,Active
+TCH000171,Tanish,Mallick,Male,34,12-09-1992,9842294057,tanish.mallick@yahoo.com,"H.No. 259, Mitra Nagar",Chandigarh,Chandigarh,985158,MBA,Physical Education,Physical Education,17,72500,19-04-2015,Active
+TCH000172,Hiral,Verma,Female,54,12-04-1972,9182688615,hiral.verma@outlook.com,"555, Kamdar Road",Mumbai,Maharashtra,801573,MBA,English,English,29,102500,25-06-2022,Active
+TCH000173,Keya,Baral,Female,45,30-12-1981,9561648408,keya.baral@outlook.com,"87/70, Hans Road",Lucknow,Uttar Pradesh,811288,B.Sc,Commerce,Business Studies,20,80000,06-09-2011,Inactive
+TCH000174,Bachittar,Kade,Male,30,12-04-1996,9361386120,bachittar.kade@yahoo.com,"50/110, Krishnamurthy Street",Pune,Maharashtra,934667,MA,Hindi,Hindi,2,35000,12-04-2022,Inactive
+TCH000175,Tanmayi,Sant,Female,58,07-03-1968,9506180919,tanmayi.sant@school.edu,"15/814, Chadha Road",Nagpur,Maharashtra,766072,MBA,Science,Physics,20,80000,18-08-2020,Inactive
+TCH000176,Januja,Deshpande,Female,59,07-02-1967,9684245088,januja.deshpande@school.edu,"H.No. 009, Ramesh",Pune,Maharashtra,435368,MA,Computer Science,Computer Science,29,102500,24-12-2013,Inactive
+TCH000177,Faris,Gour,Male,58,23-11-1968,9394312908,faris.gour@gmail.com,"81/414, Hora Zila",Gurugram,Haryana,552314,M.Ed,English,English,28,100000,04-02-2022,Active
+TCH000178,Bhavya,Hari,Female,33,24-03-1993,9577594929,bhavya.hari@yahoo.com,"H.No. 62, Munshi Nagar",Ranchi,Jharkhand,364525,M.Ed,Hindi,Hindi,34,115000,28-06-2026,Inactive
+TCH000179,Wriddhish,Shere,Male,58,20-05-1968,9754781291,wriddhish.shere@outlook.com,"834, Borra Zila",Pune,Maharashtra,809969,PhD,Social Science,History,33,112500,06-03-2015,Active
+TCH000180,Andrew,Lad,Male,44,16-10-1982,9887256394,andrew.lad@yahoo.com,"88, Ranganathan Zila",Jaipur,Rajasthan,803928,M.Sc,Mathematics,Mathematics,3,37500,11-12-2013,Inactive
+TCH000181,Udant,Dutta,Male,54,17-11-1972,9299275037,udant.dutta@outlook.com,"H.No. 453, Jhaveri Nagar",Noida,Uttar Pradesh,677005,MCA,Social Science,Political Science,31,107500,24-04-2013,Inactive
+TCH000182,Yoshita,Mahal,Female,27,19-12-1999,9498926659,yoshita.mahal@school.edu,"46/38, Pandit Marg",Jaipur,Rajasthan,779082,MBA,English,English,27,97500,15-01-2019,Active
+TCH000183,Gayathri,Karpe,Female,32,10-06-1994,9184322259,gayathri.karpe@yahoo.com,"36/517, Srinivas Chowk",Ranchi,Jharkhand,926030,MA,Computer Science,Information Technology,9,52500,24-09-2013,Active
+TCH000184,Gaurika,Desai,Female,38,26-08-1988,9809202428,gaurika.desai@outlook.com,"90/41, Sen Ganj",Mumbai,Maharashtra,723692,M.Ed,Social Science,Economics,16,70000,27-01-2025,Active
+TCH000185,Hemani,Vaidya,Female,47,12-11-1979,9425799136,hemani.vaidya@yahoo.com,"103, Thaman Circle",Bengaluru,Karnataka,291279,M.Sc,Hindi,Hindi,21,82500,05-10-2021,Active
+TCH000186,Anjali,Wali,Female,55,28-08-1971,9811729806,anjali.wali@gmail.com,"H.No. 08, Karnik Marg",Kochi,Kerala,659916,MCA,Social Science,Economics,2,35000,31-10-2013,Inactive
+TCH000187,Joshua,Sood,Male,36,26-10-1990,9314986430,joshua.sood@school.edu,"81/80, Jha Marg",Kolkata,West Bengal,651269,PhD,Mathematics,Mathematics,19,77500,15-11-2015,Inactive
+TCH000188,Leena,Wason,Female,57,05-01-1969,9695946368,leena.wason@yahoo.com,"588, Kulkarni Chowk",Mumbai,Maharashtra,956213,MCA,Physical Education,Physical Education,17,72500,26-02-2019,Inactive
+TCH000189,Faris,Chaudhry,Male,48,27-01-1978,9386589026,faris.chaudhry@yahoo.com,"H.No. 279, Chakrabarti Marg",Gurugram,Haryana,435190,M.Ed,Commerce,Accountancy,24,90000,18-11-2023,Inactive
+TCH000190,Sanaya,Rattan,Female,58,23-05-1968,9984902770,sanaya.rattan@school.edu,"84/309, Varty Circle",Nagpur,Maharashtra,920530,M.Tech,Science,Physics,7,47500,27-03-2014,Inactive
+TCH000191,Chameli,Majumdar,Female,32,12-04-1994,9656693801,chameli.majumdar@gmail.com,"48/95, Malhotra Path",Nagpur,Maharashtra,937690,B.Ed,Commerce,Business Studies,33,112500,31-12-2015,Active
+TCH000192,Gagan,Ray,Male,44,31-08-1982,9818184518,gagan.ray@outlook.com,"94/76, Sule",Chandigarh,Chandigarh,577907,M.Tech,Arts,Drawing,33,112500,14-07-2013,Inactive
+TCH000193,Kai,Bir,Male,48,12-11-1978,9633565880,kai.bir@school.edu,"416, Borra Path",Patna,Bihar,755394,B.Ed,Computer Science,Information Technology,20,80000,31-08-2014,Inactive
+TCH000194,Ikshita,Tara,Female,30,01-08-1996,9333433339,ikshita.tara@yahoo.com,"111, Ahuja Chowk",Gurugram,Haryana,759579,PhD,Social Science,History,31,107500,03-05-2026,Active
+TCH000195,Laksh,Swaminathan,Male,60,03-09-1966,9284639208,laksh.swaminathan@outlook.com,"80, Palan Circle",Ahmedabad,Gujarat,271875,B.Ed,Commerce,Business Studies,10,55000,13-04-2023,Active
+TCH000196,Aayush,Arora,Male,24,14-08-2002,9369155942,aayush.arora@outlook.com,"479, Pau Path",Ranchi,Jharkhand,763655,MCA,Physical Education,Physical Education,27,97500,02-02-2026,Inactive
+TCH000197,Sai,Mammen,Male,31,23-09-1995,9729293143,sai.mammen@school.edu,"32, Solanki Street",Surat,Gujarat,267288,M.Tech,Commerce,Business Studies,31,107500,25-10-2023,Active
+TCH000198,Nisha,Sur,Female,57,25-06-1969,9448906120,nisha.sur@outlook.com,"H.No. 71, Natt Chowk",Noida,Uttar Pradesh,558845,M.Sc,Computer Science,Information Technology,31,107500,23-11-2011,Inactive
+TCH000199,Tripti,Dara,Female,37,02-06-1989,9593998245,tripti.dara@school.edu,"87/716, Mangat",Patna,Bihar,225699,M.Tech,Hindi,Hindi,21,82500,11-06-2018,Inactive
+TCH000200,Bimala,Buch,Female,30,20-10-1996,9253554496,bimala.buch@outlook.com,"59, Seshadri Circle",Noida,Uttar Pradesh,220234,B.Tech,Physical Education,Physical Education,23,87500,18-03-2024,Active
+TCH000201,Chaaya,Kade,Female,28,27-06-1998,9261117800,chaaya.kade@outlook.com,"11/49, Chad Street",Chennai,Tamil Nadu,433472,MA,Social Science,Economics,14,65000,15-10-2013,Inactive
+TCH000202,Zansi,Garde,Female,31,25-02-1995,9005577848,zansi.garde@outlook.com,"829, Shan",Nagpur,Maharashtra,884578,M.Sc,Hindi,Hindi,4,40000,03-06-2015,Active
+TCH000203,Chaitanya,Sathe,Male,49,19-06-1977,9456424008,chaitanya.sathe@gmail.com,"H.No. 47, Anand Circle",Kochi,Kerala,740649,MA,Science,Biology,9,52500,28-06-2015,Active
+TCH000204,Aarini,Prakash,Female,53,02-09-1973,9368663266,aarini.prakash@gmail.com,"H.No. 16, Varughese Ganj",Surat,Gujarat,484631,M.Ed,Social Science,Political Science,19,77500,29-08-2014,Active
+TCH000205,Ekansh,Mann,Male,34,01-08-1992,9179749735,ekansh.mann@outlook.com,"080, Chaudry Street",Ahmedabad,Gujarat,427031,B.Tech,Mathematics,Mathematics,32,110000,13-02-2014,Active
+TCH000206,Abhimanyu,Tak,Male,42,17-10-1984,9356475705,abhimanyu.tak@school.edu,"046, Singhal Zila",Nagpur,Maharashtra,346013,MA,Science,Chemistry,19,77500,07-02-2018,Inactive
+TCH000207,Timothy,Kota,Male,55,28-08-1971,9037183764,timothy.kota@outlook.com,"088, Kulkarni Zila",Bhopal,Madhya Pradesh,435031,MBA,Hindi,Hindi,22,85000,28-07-2015,Inactive
+TCH000208,Teerth,Nair,Male,23,22-06-2003,9024916300,teerth.nair@school.edu,"92/513, Tata Street",Patna,Bihar,950052,MA,Hindi,Hindi,26,95000,27-06-2023,Inactive
+TCH000209,Chatresh,Dass,Male,48,09-12-1978,9735857306,chatresh.dass@yahoo.com,"24/077, Menon Circle",Mumbai,Maharashtra,392855,M.Sc,English,English,31,107500,06-01-2024,Active
+TCH000210,Vinaya,Maharaj,Female,47,01-05-1979,9982182744,vinaya.maharaj@gmail.com,"08, Goyal Marg",Chennai,Tamil Nadu,959351,B.Tech,Social Science,Political Science,20,80000,03-10-2022,Inactive
+TCH000211,Rishi,Gupta,Male,26,07-12-2000,9878294565,rishi.gupta@school.edu,"H.No. 810, Gokhale Street",Mumbai,Maharashtra,317310,MA,Arts,Music,11,57500,09-04-2021,Inactive
+TCH000212,Rishi,Suri,Male,41,08-07-1985,9899405391,rishi.suri@school.edu,"717, Patel Nagar",Nagpur,Maharashtra,509480,B.Sc,Hindi,Hindi,9,52500,18-01-2024,Inactive
+TCH000213,Bimala,Modi,Female,49,26-12-1977,9138113863,bimala.modi@gmail.com,"39/28, Sagar Circle",Noida,Uttar Pradesh,957612,MA,Arts,Drawing,16,70000,14-01-2025,Inactive
+TCH000214,Hemangini,Ratti,Female,27,16-10-1999,9852897558,hemangini.ratti@outlook.com,"H.No. 66, Khosla Path",Mumbai,Maharashtra,684577,B.Sc,Mathematics,Mathematics,35,117500,24-04-2018,Inactive
+TCH000215,Aachal,Banerjee,Female,30,14-12-1996,9490824043,aachal.banerjee@school.edu,"H.No. 04, Vaidya Circle",Surat,Gujarat,107522,B.Ed,Arts,Drawing,33,112500,24-01-2016,Inactive
+TCH000216,Qadim,Krish,Male,55,01-08-1971,9344196931,qadim.krish@gmail.com,"27, Chandran",Chennai,Tamil Nadu,96105,MCA,Mathematics,Mathematics,20,80000,22-06-2017,Inactive
+TCH000217,Teerth,Saha,Male,36,24-10-1990,9139060480,teerth.saha@gmail.com,"92/58, Dua Ganj",Lucknow,Uttar Pradesh,679981,MA,Mathematics,Mathematics,23,87500,02-05-2015,Active
+TCH000218,Tarak,Mann,Male,53,17-01-1973,9622517908,tarak.mann@school.edu,"H.No. 16, Saraf Circle",Patna,Bihar,278376,M.Tech,Physical Education,Physical Education,9,52500,26-08-2022,Inactive
+TCH000219,Indira,Viswanathan,Female,47,12-07-1979,9331465911,indira.viswanathan@gmail.com,"55, Nagi Ganj",Lucknow,Uttar Pradesh,904259,B.Sc,Commerce,Accountancy,23,87500,14-07-2025,Inactive
+TCH000220,Timothy,Dhingra,Male,37,02-01-1989,9703352110,timothy.dhingra@school.edu,"24/05, Mody Zila",Delhi,Delhi,705383,MA,Social Science,Economics,35,117500,09-01-2015,Inactive
+TCH000221,Kai,Subramanian,Male,38,23-08-1988,9920698042,kai.subramanian@gmail.com,"H.No. 39, Bera Road",Kolkata,West Bengal,16451,B.Ed,English,English,13,62500,18-11-2011,Inactive
+TCH000222,Madhav,Raju,Male,38,15-04-1988,9368157981,madhav.raju@school.edu,"878, Baral Nagar",Lucknow,Uttar Pradesh,845762,PhD,Science,Biology,3,37500,14-11-2011,Active
+TCH000223,Oscar,Pandey,Male,25,25-07-2001,9543840460,oscar.pandey@outlook.com,"256, Chahal Street",Chennai,Tamil Nadu,893639,MA,Hindi,Hindi,4,40000,26-02-2014,Inactive
+TCH000224,Tanay,Muni,Male,59,13-06-1967,9957823298,tanay.muni@outlook.com,"482, Dhillon Marg",Gurugram,Haryana,518812,MA,Computer Science,Computer Science,20,80000,16-12-2016,Active
+TCH000225,Eta,Balan,Female,42,20-05-1984,9566474231,eta.balan@school.edu,"099, Kashyap Road",Jaipur,Rajasthan,305172,B.Ed,Commerce,Accountancy,28,100000,07-02-2020,Inactive
+TCH000226,Vrinda,Prakash,Female,56,13-06-1970,9267722330,vrinda.prakash@school.edu,"H.No. 463, Jayaraman Ganj",Bengaluru,Karnataka,279757,B.Sc,Physical Education,Physical Education,20,80000,03-10-2015,Inactive
+TCH000227,Tanay,Ravel,Male,37,03-06-1989,9096569998,tanay.ravel@school.edu,"17/70, Venkataraman Ganj",Pune,Maharashtra,86803,MA,Arts,Drawing,27,97500,05-07-2016,Active
+TCH000228,Urvi,Rao,Female,38,10-05-1988,9447264908,urvi.rao@yahoo.com,"71, Chowdhury Circle",Surat,Gujarat,982665,M.Ed,Computer Science,Computer Science,29,102500,24-03-2019,Active
+TCH000229,Advik,Gola,Male,40,13-07-1986,9793714521,advik.gola@outlook.com,"H.No. 751, Rajagopalan Circle",Nagpur,Maharashtra,686025,MBA,Mathematics,Mathematics,13,62500,05-03-2021,Active
+TCH000230,Falguni,Gaba,Female,42,08-01-1984,9220644742,falguni.gaba@outlook.com,"309, Arora Road",Surat,Gujarat,778097,PhD,Hindi,Hindi,31,107500,09-08-2015,Active
+TCH000231,Janani,Soni,Female,38,09-10-1988,9767199038,janani.soni@yahoo.com,"83/02, Bhakta Street",Ranchi,Jharkhand,20994,B.Tech,Social Science,Economics,30,105000,10-03-2017,Inactive
+TCH000232,Chameli,Bawa,Female,55,12-09-1971,9162249998,chameli.bawa@yahoo.com,"95, Chander Nagar",Chennai,Tamil Nadu,556168,M.Sc,Science,Biology,31,107500,29-08-2012,Inactive
+TCH000233,Mugdha,Sinha,Female,49,24-01-1977,9214586833,mugdha.sinha@yahoo.com,"H.No. 981, Mani Chowk",Gurugram,Haryana,954899,MA,Hindi,Hindi,2,35000,29-07-2017,Inactive
+TCH000234,Eiravati,Taneja,Female,32,11-04-1994,9877293430,eiravati.taneja@school.edu,"H.No. 713, Sachdeva",Ranchi,Jharkhand,55830,MA,Hindi,Hindi,16,70000,15-06-2022,Inactive
+TCH000235,Isha,Manda,Female,54,24-11-1972,9414488501,isha.manda@outlook.com,"H.No. 69, Balakrishnan",Kochi,Kerala,355770,B.Sc,Arts,Drawing,23,87500,16-07-2022,Inactive
+TCH000236,Ekansh,Subramaniam,Male,57,25-11-1969,9278576084,ekansh.subramaniam@gmail.com,"80/39, Pandya Path",Jaipur,Rajasthan,240568,B.Ed,Commerce,Accountancy,5,42500,20-11-2025,Inactive
+TCH000237,Fitan,Ramachandran,Male,37,04-02-1989,9291450461,fitan.ramachandran@school.edu,"574, Vohra Ganj",Pune,Maharashtra,215031,M.Tech,Mathematics,Mathematics,33,112500,08-02-2019,Active
+TCH000238,Yashica,Bakshi,Female,54,09-01-1972,9782357845,yashica.bakshi@gmail.com,"H.No. 823, Sharaf Nagar",Delhi,Delhi,810409,MA,Commerce,Business Studies,1,32500,22-05-2026,Inactive
+TCH000239,Chameli,Nath,Female,24,15-09-2002,9701840943,chameli.nath@outlook.com,"344, Nagar Circle",Bengaluru,Karnataka,142241,M.Sc,English,English,7,47500,25-10-2011,Active
+TCH000240,Yasti,Chaudry,Female,45,17-05-1981,9385854249,yasti.chaudry@school.edu,"149, Zachariah Path",Hyderabad,Telangana,20701,PhD,Science,Chemistry,26,95000,30-01-2018,Active
+TCH000241,Avi,Chadha,Male,42,16-12-1984,9662997954,avi.chadha@school.edu,"817, Deep",Lucknow,Uttar Pradesh,717477,MCA,Mathematics,Mathematics,26,95000,01-07-2015,Inactive
+TCH000242,Isaac,Dhawan,Male,23,26-12-2003,9945625577,isaac.dhawan@yahoo.com,"H.No. 715, Shenoy Chowk",Ahmedabad,Gujarat,459928,PhD,Science,Chemistry,28,100000,22-04-2013,Active
+TCH000243,Samaksh,Chhabra,Male,37,19-04-1989,9581487696,samaksh.chhabra@gmail.com,"38/27, Bhatti Marg",Gurugram,Haryana,396695,B.Tech,Arts,Music,3,37500,26-10-2020,Active
+TCH000244,Jacob,Ghose,Male,43,09-01-1983,9197199758,jacob.ghose@yahoo.com,"24, Boase Marg",Surat,Gujarat,965701,B.Sc,English,English,5,42500,05-04-2015,Active
+TCH000245,Ekiya,Acharya,Female,57,19-06-1969,9227846997,ekiya.acharya@yahoo.com,"549, Saran Road",Hyderabad,Telangana,190986,B.Ed,English,English,33,112500,23-12-2025,Active
+TCH000246,Eesha,Menon,Female,37,08-02-1989,9058008514,eesha.menon@yahoo.com,"696, Raja Path",Ranchi,Jharkhand,668327,MBA,Physical Education,Physical Education,2,35000,03-12-2013,Inactive
+TCH000247,Girindra,Rajagopalan,Male,45,11-10-1981,9562422010,girindra.rajagopalan@gmail.com,"76/212, Shah Marg",Hyderabad,Telangana,927868,PhD,Physical Education,Physical Education,25,92500,04-07-2025,Inactive
+TCH000248,Umang,Rajagopalan,Male,27,12-02-1999,9532690973,umang.rajagopalan@school.edu,"89, Bandi Path",Bhopal,Madhya Pradesh,975197,M.Tech,English,English,10,55000,21-04-2023,Inactive
+TCH000249,Balveer,Dhar,Male,28,03-01-1998,9847818913,balveer.dhar@gmail.com,"18/949, Oza Nagar",Patna,Bihar,778795,B.Sc,Arts,Music,18,75000,20-09-2018,Active
+TCH000250,Patrick,Menon,Male,50,17-08-1976,9420949407,patrick.menon@gmail.com,"04/90, Sundaram Road",Noida,Uttar Pradesh,281442,M.Ed,Commerce,Business Studies,7,47500,12-01-2022,Inactive
+TCH000251,Logan,Maharaj,Male,43,17-07-1983,9401929275,logan.maharaj@gmail.com,"H.No. 37, Wable Street",Delhi,Delhi,512927,MA,Social Science,Economics,25,92500,12-05-2024,Active
+TCH000252,Samuel,Rajagopal,Male,47,28-03-1979,9372395041,samuel.rajagopal@school.edu,"767, Soni Road",Pune,Maharashtra,667428,B.Sc,Social Science,Political Science,18,75000,12-05-2026,Active
+TCH000253,Teerth,Arora,Male,50,21-05-1976,9476580185,teerth.arora@yahoo.com,"45/44, Kumer Zila",Bengaluru,Karnataka,739385,B.Tech,Social Science,Economics,5,42500,01-02-2023,Active
+TCH000254,Hemangini,Munshi,Female,35,23-08-1991,9800106181,hemangini.munshi@school.edu,"H.No. 34, Hans Road",Mumbai,Maharashtra,91093,M.Tech,English,English,1,32500,02-10-2021,Inactive
+TCH000255,Divya,Dar,Female,51,21-06-1975,9192692124,divya.dar@outlook.com,"17, Sane Road",Bengaluru,Karnataka,421406,MBA,English,English,21,82500,02-03-2018,Inactive
+TCH000256,Ojas,Bhasin,Male,48,13-06-1978,9442717396,ojas.bhasin@school.edu,"71/286, Cherian Ganj",Patna,Bihar,410119,B.Tech,Arts,Drawing,21,82500,07-12-2023,Inactive
+TCH000257,Ladli,Sehgal,Female,30,15-10-1996,9072006425,ladli.sehgal@school.edu,"08/77, Raval Marg",Surat,Gujarat,830671,M.Sc,Commerce,Accountancy,2,35000,16-03-2021,Inactive
+TCH000258,Rachita,Nath,Female,27,29-07-1999,9460158517,rachita.nath@yahoo.com,"32/806, Mistry Ganj",Kochi,Kerala,157173,B.Sc,English,English,16,70000,08-12-2013,Inactive
+TCH000259,Anita,Hans,Female,27,18-08-1999,9093761847,anita.hans@school.edu,"H.No. 050, Basak Path",Nagpur,Maharashtra,138782,MA,Arts,Music,35,117500,29-02-2024,Active
+TCH000260,Kamala,Bora,Female,57,01-11-1969,9027079032,kamala.bora@outlook.com,"041, Garde Chowk",Lucknow,Uttar Pradesh,117993,PhD,Science,Physics,23,87500,18-08-2012,Active
+TCH000261,Isha,Sandhu,Female,44,09-08-1982,9565198253,isha.sandhu@outlook.com,"25/11, Dhaliwal Road",Mumbai,Maharashtra,258273,MA,Mathematics,Mathematics,17,72500,16-06-2021,Active
+TCH000262,Anusha,Deol,Female,46,19-07-1980,9196207100,anusha.deol@gmail.com,"H.No. 946, Date Chowk",Chennai,Tamil Nadu,248763,MBA,Commerce,Accountancy,23,87500,11-07-2014,Active
+TCH000263,Anjali,Gole,Female,49,13-02-1977,9791456083,anjali.gole@yahoo.com,"H.No. 819, Zacharia Path",Mumbai,Maharashtra,734031,MBA,English,English,20,80000,08-02-2025,Active
+TCH000264,Falguni,Som,Female,45,01-09-1981,9722005436,falguni.som@gmail.com,"H.No. 97, Chawla Nagar",Mumbai,Maharashtra,822078,B.Tech,Arts,Music,21,82500,13-07-2013,Active
+TCH000265,Balendra,Keer,Male,24,25-06-2002,9799563531,balendra.keer@outlook.com,"136, Prashad Ganj",Mumbai,Maharashtra,179706,MA,English,English,34,115000,08-01-2014,Active
+TCH000266,Janaki,Sha,Female,58,06-08-1968,9265273543,janaki.sha@outlook.com,"090, Deshpande Road",Chennai,Tamil Nadu,776253,MCA,Hindi,Hindi,12,60000,30-07-2016,Inactive
+TCH000267,Farhan,Garde,Male,35,19-08-1991,9983168739,farhan.garde@outlook.com,"40, Koshy Marg",Gurugram,Haryana,569392,M.Sc,Physical Education,Physical Education,1,32500,25-04-2021,Inactive
+TCH000268,Aarnav,Sahni,Male,59,22-02-1967,9007806867,aarnav.sahni@outlook.com,"73, Arora Zila",Noida,Uttar Pradesh,325431,MBA,English,English,21,82500,29-10-2011,Active
+TCH000269,Wakeeta,Mody,Female,54,27-09-1972,9279907726,wakeeta.mody@yahoo.com,"H.No. 70, Rajan Zila",Ranchi,Jharkhand,804649,M.Tech,Physical Education,Physical Education,8,50000,13-10-2020,Inactive
+TCH000270,Hemang,Buch,Male,42,10-11-1984,9950850165,hemang.buch@yahoo.com,"05/52, Bhavsar Circle",Gurugram,Haryana,253817,M.Ed,Science,Biology,9,52500,06-02-2024,Active
+TCH000271,Jagrati,Kar,Female,30,03-04-1996,9554864015,jagrati.kar@outlook.com,"78, Das Circle",Kolkata,West Bengal,884795,PhD,English,English,27,97500,01-03-2025,Inactive
+TCH000272,Bhavini,Guha,Female,34,06-09-1992,9711624112,bhavini.guha@yahoo.com,"H.No. 272, Verma Ganj",Noida,Uttar Pradesh,468275,B.Sc,English,English,32,110000,14-09-2018,Active
+TCH000273,Vamakshi,Bail,Female,51,14-11-1975,9431038569,vamakshi.bail@outlook.com,"57/988, Shankar Chowk",Jaipur,Rajasthan,924243,M.Sc,Computer Science,Computer Science,32,110000,17-10-2019,Inactive
+TCH000274,Ria,Mani,Female,49,17-12-1977,9025472928,ria.mani@outlook.com,"222, Dada Ganj",Kochi,Kerala,592745,M.Ed,Physical Education,Physical Education,32,110000,11-09-2014,Active
+TCH000275,Harshil,Banerjee,Male,41,17-01-1985,9552578284,harshil.banerjee@school.edu,"H.No. 672, Nagarajan Chowk",Bhopal,Madhya Pradesh,88547,PhD,Hindi,Hindi,11,57500,26-06-2016,Inactive
+TCH000276,Ethan,Sathe,Male,59,28-02-1967,9517028140,ethan.sathe@gmail.com,"37/51, Bhakta Path",Bhopal,Madhya Pradesh,983430,MBA,Commerce,Business Studies,35,117500,23-12-2012,Active
+TCH000277,Vansha,Chahal,Female,29,01-12-1997,9863759980,vansha.chahal@yahoo.com,"26, Raju Path",Indore,Madhya Pradesh,45547,M.Tech,Social Science,History,29,102500,06-06-2026,Active
+TCH000278,Chameli,Kale,Female,30,01-05-1996,9767426629,chameli.kale@outlook.com,"347, Nayak Circle",Surat,Gujarat,961064,M.Sc,Computer Science,Information Technology,11,57500,10-08-2018,Active
+TCH000279,Gagan,Shere,Male,59,29-06-1967,9923264870,gagan.shere@yahoo.com,"47/87, Bala Ganj",Noida,Uttar Pradesh,244714,B.Tech,Social Science,Geography,21,82500,27-08-2018,Inactive
+TCH000280,Gaurav,Swamy,Male,31,30-07-1995,9301471959,gaurav.swamy@outlook.com,"64/71, Vala Path",Jaipur,Rajasthan,429025,B.Sc,Social Science,Geography,9,52500,26-05-2019,Inactive
+TCH000281,Ekansh,Parikh,Male,48,08-09-1978,9204565044,ekansh.parikh@school.edu,"32/19, Naidu Street",Pune,Maharashtra,445189,M.Ed,Social Science,Economics,25,92500,15-07-2017,Active
+TCH000282,Eshana,Arya,Female,55,23-05-1971,9284576521,eshana.arya@gmail.com,"833, Vora Circle",Kolkata,West Bengal,671120,M.Ed,Arts,Music,21,82500,18-09-2019,Inactive
+TCH000283,Priya,Muni,Female,27,01-10-1999,9527985240,priya.muni@school.edu,"223, Dass Road",Hyderabad,Telangana,216110,B.Tech,Hindi,Hindi,14,65000,25-09-2024,Inactive
+TCH000284,Warhi,Sankar,Female,44,08-10-1982,9031089071,warhi.sankar@gmail.com,"H.No. 140, Dasgupta Zila",Gurugram,Haryana,932501,B.Ed,English,English,22,85000,12-01-2014,Active
+TCH000285,Maya,Pall,Female,24,05-03-2002,9528938911,maya.pall@school.edu,"33/42, Agrawal Circle",Ahmedabad,Gujarat,387592,M.Sc,Arts,Music,1,32500,13-01-2019,Active
+TCH000286,Damyanti,Golla,Female,33,21-05-1993,9566383615,damyanti.golla@yahoo.com,"18, Tandon Street",Lucknow,Uttar Pradesh,480157,B.Sc,Computer Science,Information Technology,6,45000,11-07-2013,Active
+TCH000287,Sanya,Mander,Female,42,24-12-1984,9794738646,sanya.mander@gmail.com,"H.No. 752, Swamy Nagar",Indore,Madhya Pradesh,678112,M.Sc,Physical Education,Physical Education,7,47500,10-04-2018,Inactive
+TCH000288,Sai,Chaudry,Male,31,31-10-1995,9215353961,sai.chaudry@gmail.com,"74, Mahajan",Indore,Madhya Pradesh,579678,M.Tech,Commerce,Business Studies,1,32500,19-04-2016,Active
+TCH000289,Falak,Sha,Female,31,02-09-1995,9114773201,falak.sha@gmail.com,"H.No. 702, Narain Marg",Lucknow,Uttar Pradesh,499118,M.Ed,Hindi,Hindi,6,45000,12-08-2024,Inactive
+TCH000290,Xiti,Shukla,Female,42,11-03-1984,9347784858,xiti.shukla@gmail.com,"H.No. 616, Murty Chowk",Hyderabad,Telangana,770028,PhD,English,English,5,42500,10-10-2022,Active
+TCH000291,Nidra,Gala,Female,45,20-04-1981,9762467197,nidra.gala@gmail.com,"82, Bhalla Circle",Pune,Maharashtra,479695,M.Ed,Physical Education,Physical Education,14,65000,05-08-2024,Active
+TCH000292,Lucky,Nagi,Male,60,16-07-1966,9009025590,lucky.nagi@outlook.com,"16, Parikh Path",Kolkata,West Bengal,503334,B.Tech,Physical Education,Physical Education,9,52500,20-08-2021,Active
+TCH000293,Brijesh,Bhatti,Male,58,03-11-1968,9415208507,brijesh.bhatti@outlook.com,"86/40, Bains Chowk",Nagpur,Maharashtra,696591,MA,Social Science,History,20,80000,22-04-2025,Active
+TCH000294,Wishi,Chaudhry,Female,41,27-11-1985,9357852945,wishi.chaudhry@gmail.com,"718, Mani Ganj",Jaipur,Rajasthan,49639,M.Sc,Hindi,Hindi,25,92500,12-03-2024,Inactive
+TCH000295,Chakradhar,Chandran,Male,56,07-01-1970,9954198763,chakradhar.chandran@school.edu,"H.No. 484, Zacharia Marg",Kolkata,West Bengal,366498,M.Tech,Computer Science,Computer Science,25,92500,08-04-2019,Active
+TCH000296,Hemangini,Bahl,Female,27,09-01-1999,9829737489,hemangini.bahl@outlook.com,"08/35, Divan Chowk",Gurugram,Haryana,246651,B.Ed,Science,Physics,17,72500,05-05-2022,Active
+TCH000297,Ishani,Sachar,Female,55,27-05-1971,9442493631,ishani.sachar@gmail.com,"034, Sunder Chowk",Chandigarh,Chandigarh,603242,MA,Physical Education,Physical Education,26,95000,20-01-2012,Active
+TCH000298,Leela,Mall,Female,28,08-06-1998,9820700159,leela.mall@yahoo.com,"H.No. 651, Dey Marg",Lucknow,Uttar Pradesh,198189,MCA,Commerce,Accountancy,10,55000,28-09-2024,Active
+TCH000299,Zaitra,Krishnamurthy,Female,50,02-05-1976,9713915596,zaitra.krishnamurthy@gmail.com,"32, Gill Zila",Jaipur,Rajasthan,476490,MBA,Hindi,Hindi,28,100000,24-11-2019,Active
+TCH000300,Ridhi,Chowdhury,Female,34,02-03-1992,9586734257,ridhi.chowdhury@school.edu,"H.No. 09, Bhagat Nagar",Delhi,Delhi,486451,M.Tech,English,English,11,57500,27-08-2020,Inactive
+TCH000301,Jagat,Savant,Male,46,05-03-1980,9606441343,jagat.savant@school.edu,"56, Mahal Nagar",Bhopal,Madhya Pradesh,776561,B.Tech,Science,Physics,22,85000,31-07-2025,Active
+TCH000302,Gaurika,Lal,Female,59,18-11-1967,9815698570,gaurika.lal@yahoo.com,"27/206, Mody Ganj",Lucknow,Uttar Pradesh,911238,B.Ed,Arts,Music,33,112500,11-09-2023,Inactive
+TCH000303,Dhruv,Roy,Male,46,21-03-1980,9577242954,dhruv.roy@outlook.com,"H.No. 652, Purohit Marg",Bhopal,Madhya Pradesh,8931,MA,Science,Biology,8,50000,04-06-2019,Active
+TCH000304,Hardik,Lala,Male,23,06-05-2003,9206969421,hardik.lala@outlook.com,"910, Saran Circle",Jaipur,Rajasthan,713334,B.Sc,Arts,Music,25,92500,15-06-2016,Active
+TCH000305,Yachana,Raja,Female,37,14-06-1989,9263934362,yachana.raja@gmail.com,"044, Seshadri Ganj",Indore,Madhya Pradesh,597107,PhD,Physical Education,Physical Education,18,75000,27-10-2013,Inactive
+TCH000306,Neel,Rao,Male,55,11-12-1971,9366941180,neel.rao@gmail.com,"H.No. 37, Bath Path",Jaipur,Rajasthan,489646,MCA,English,English,34,115000,23-12-2022,Active
+TCH000307,Reva,Deo,Female,41,09-06-1985,9809242875,reva.deo@gmail.com,"158, Dhar Marg",Ranchi,Jharkhand,150274,M.Tech,Science,Biology,30,105000,11-04-2024,Active
+TCH000308,Radha,Sani,Female,59,05-06-1967,9449485625,radha.sani@school.edu,"870, Dixit Ganj",Nagpur,Maharashtra,320742,M.Sc,Hindi,Hindi,24,90000,26-07-2023,Active
+TCH000309,Vivaan,Sarin,Male,23,29-07-2003,9170758777,vivaan.sarin@yahoo.com,"21/513, Gole Road",Delhi,Delhi,849939,B.Ed,Hindi,Hindi,1,32500,17-08-2011,Inactive
+TCH000310,Zansi,Gole,Female,29,16-04-1997,9613715041,zansi.gole@gmail.com,"H.No. 91, Dube Path",Chandigarh,Chandigarh,177749,B.Sc,Hindi,Hindi,32,110000,01-10-2022,Inactive
+TCH000311,Aarnav,Narayan,Male,25,29-04-2001,9097592304,aarnav.narayan@gmail.com,"H.No. 189, Chanda Marg",Chandigarh,Chandigarh,423610,PhD,Physical Education,Physical Education,30,105000,21-01-2026,Active
+TCH000312,Hemang,Gaba,Male,48,08-02-1978,9664214764,hemang.gaba@outlook.com,"H.No. 15, Iyengar Circle",Gurugram,Haryana,767499,B.Tech,Mathematics,Mathematics,9,52500,02-10-2018,Inactive
+TCH000313,Chandani,Sami,Female,48,25-12-1978,9592661085,chandani.sami@outlook.com,"32/788, Mannan Zila",Ranchi,Jharkhand,617422,M.Ed,Computer Science,Information Technology,18,75000,14-03-2023,Active
+TCH000314,Mason,Kothari,Male,60,25-02-1966,9864908108,mason.kothari@school.edu,"66/17, Kulkarni",Pune,Maharashtra,491801,M.Tech,Science,Physics,29,102500,26-02-2024,Inactive
+TCH000315,Vihaan,Gola,Male,57,03-07-1969,9260164597,vihaan.gola@yahoo.com,"45/23, Brar Street",Surat,Gujarat,168006,M.Ed,Arts,Music,30,105000,17-07-2013,Active
+TCH000316,Abeer,Garg,Male,42,26-12-1984,9776974995,abeer.garg@outlook.com,"H.No. 12, Atwal Street",Nagpur,Maharashtra,103037,M.Ed,Mathematics,Mathematics,21,82500,04-08-2022,Active
+TCH000317,Eta,Khurana,Female,48,20-09-1978,9683147276,eta.khurana@gmail.com,"H.No. 227, Sinha Chowk",Jaipur,Rajasthan,793349,MCA,Social Science,Political Science,12,60000,01-09-2025,Inactive
+TCH000318,Rohan,Behl,Male,29,25-08-1997,9501667998,rohan.behl@gmail.com,"H.No. 767, Sura Circle",Mumbai,Maharashtra,80695,M.Sc,English,English,1,32500,19-12-2020,Active
+TCH000319,Azad,Loyal,Male,48,10-07-1978,9671795760,azad.loyal@gmail.com,"H.No. 37, Sarma Path",Lucknow,Uttar Pradesh,839597,M.Sc,Social Science,History,2,35000,14-10-2013,Inactive
+TCH000320,Manan,Ramakrishnan,Male,28,19-06-1998,9657293417,manan.ramakrishnan@outlook.com,"329, Chaudhuri Chowk",Mumbai,Maharashtra,743380,PhD,Mathematics,Mathematics,4,40000,12-11-2011,Inactive
+TCH000321,Rachita,Lal,Female,54,16-01-1972,9522801561,rachita.lal@outlook.com,"H.No. 837, Oak Road",Hyderabad,Telangana,84289,B.Sc,Physical Education,Physical Education,23,87500,12-12-2022,Inactive
+TCH000322,Damini,Bedi,Female,51,18-03-1975,9771199180,damini.bedi@school.edu,"135, Master Street",Jaipur,Rajasthan,871255,MA,Hindi,Hindi,32,110000,29-06-2025,Inactive
+TCH000323,Ekapad,Das,Male,28,24-05-1998,9376037548,ekapad.das@outlook.com,"H.No. 456, Korpal Path",Hyderabad,Telangana,863266,MA,English,English,13,62500,09-07-2018,Active
+TCH000324,Vasudha,Varty,Female,45,03-09-1981,9507208115,vasudha.varty@yahoo.com,"26, Ramaswamy Nagar",Noida,Uttar Pradesh,290846,MCA,Arts,Music,33,112500,24-05-2018,Inactive
+TCH000325,Max,Murthy,Male,24,13-06-2002,9504892673,max.murthy@gmail.com,"56/341, Yogi Nagar",Nagpur,Maharashtra,628843,MBA,Hindi,Hindi,18,75000,18-02-2013,Inactive
+TCH000326,Nachiket,Verma,Male,33,21-02-1993,9520089434,nachiket.verma@gmail.com,"10/54, Pandya Circle",Indore,Madhya Pradesh,17490,M.Sc,Hindi,Hindi,35,117500,07-04-2019,Inactive
+TCH000327,Pallavi,Keer,Female,34,31-03-1992,9998935449,pallavi.keer@yahoo.com,"68/315, Hans Circle",Indore,Madhya Pradesh,712661,PhD,Computer Science,Information Technology,2,35000,15-02-2013,Active
+TCH000328,Azaan,Sandal,Male,54,04-10-1972,9273715869,azaan.sandal@gmail.com,"H.No. 97, Sarraf Marg",Patna,Bihar,622827,B.Ed,English,English,3,37500,27-08-2023,Active
+TCH000329,Veer,Dayal,Male,24,27-09-2002,9881377028,veer.dayal@outlook.com,"H.No. 961, Pingle Zila",Kochi,Kerala,82154,M.Tech,Mathematics,Mathematics,13,62500,04-12-2017,Active
+TCH000330,Nidra,Menon,Female,26,12-01-2000,9702296044,nidra.menon@yahoo.com,"701, Palla Circle",Pune,Maharashtra,67949,M.Ed,English,English,34,115000,02-04-2019,Inactive
+TCH000331,Pahal,Purohit,Female,60,21-02-1966,9792287772,pahal.purohit@outlook.com,"H.No. 996, Kaul Marg",Ranchi,Jharkhand,580741,MCA,Social Science,Political Science,9,52500,15-04-2026,Inactive
+TCH000332,Gayathri,Bakshi,Female,34,28-12-1992,9948181398,gayathri.bakshi@school.edu,"83/78, Dara Nagar",Noida,Uttar Pradesh,43397,B.Tech,Computer Science,Computer Science,12,60000,29-12-2012,Inactive
+TCH000333,Naveen,Ratti,Male,34,01-01-1992,9907056260,naveen.ratti@yahoo.com,"41, Chaudhary Zila",Gurugram,Haryana,422412,PhD,Physical Education,Physical Education,12,60000,10-10-2016,Active
+TCH000334,Samar,Gara,Male,54,13-03-1972,9095200461,samar.gara@yahoo.com,"654, Dara Marg",Ranchi,Jharkhand,339937,B.Sc,Science,Physics,23,87500,17-03-2020,Active
+TCH000335,Yashawini,Rajan,Female,51,06-01-1975,9140578617,yashawini.rajan@yahoo.com,"30, Chaudhuri Road",Bhopal,Madhya Pradesh,824967,B.Tech,Hindi,Hindi,5,42500,25-12-2012,Active
+TCH000336,Zashil,Jani,Male,26,16-07-2000,9258238687,zashil.jani@school.edu,"H.No. 794, Acharya Street",Chennai,Tamil Nadu,749465,MCA,Physical Education,Physical Education,27,97500,20-11-2025,Inactive
+TCH000337,Jagvi,Uppal,Female,29,03-09-1997,9402891416,jagvi.uppal@gmail.com,"846, Thaman Ganj",Gurugram,Haryana,547435,B.Ed,Hindi,Hindi,29,102500,14-05-2017,Inactive
+TCH000338,Henry,Sharaf,Male,43,14-05-1983,9950209700,henry.sharaf@school.edu,"87, Yohannan Marg",Mumbai,Maharashtra,180715,B.Sc,Science,Chemistry,11,57500,20-05-2025,Active
+TCH000339,Raghav,Parmar,Male,44,01-11-1982,9620175370,raghav.parmar@outlook.com,"04/531, Mitter",Nagpur,Maharashtra,375047,PhD,Arts,Drawing,28,100000,14-07-2023,Inactive
+TCH000340,Henry,Amble,Male,26,21-02-2000,9361498728,henry.amble@yahoo.com,"99/921, Dave",Ranchi,Jharkhand,249384,B.Tech,Hindi,Hindi,27,97500,27-10-2014,Inactive
+TCH000341,Advay,Walia,Male,29,26-01-1997,9948706056,advay.walia@gmail.com,"H.No. 18, Tandon Chowk",Hyderabad,Telangana,803046,M.Tech,Commerce,Business Studies,10,55000,12-08-2020,Active
+TCH000342,Vanya,Mutti,Female,28,31-05-1998,9063519036,vanya.mutti@gmail.com,"325, Bhatnagar Road",Nagpur,Maharashtra,76095,M.Sc,Arts,Drawing,7,47500,08-11-2025,Active
+TCH000343,Ladli,Kota,Female,28,31-08-1998,9173505831,ladli.kota@school.edu,"H.No. 791, Bhat Zila",Mumbai,Maharashtra,651207,B.Tech,Social Science,Economics,31,107500,27-06-2012,Active
+TCH000344,Nidhi,Sankaran,Female,34,08-07-1992,9110804661,nidhi.sankaran@gmail.com,"990, Rajagopalan Chowk",Hyderabad,Telangana,699150,B.Tech,Computer Science,Computer Science,29,102500,13-04-2019,Inactive
+TCH000345,Yauvani,Narasimhan,Female,39,26-04-1987,9931109193,yauvani.narasimhan@gmail.com,"84/567, Saxena",Bhopal,Madhya Pradesh,320024,M.Tech,Mathematics,Mathematics,7,47500,02-07-2021,Inactive
+TCH000346,Tejas,Varghese,Male,58,01-02-1968,9549822749,tejas.varghese@school.edu,"H.No. 50, Dhillon Circle",Hyderabad,Telangana,388065,PhD,Commerce,Business Studies,35,117500,18-11-2014,Active
+TCH000347,Irya,Jaggi,Female,42,10-02-1984,9153779599,irya.jaggi@school.edu,"46/52, Sha Zila",Hyderabad,Telangana,730337,B.Sc,Mathematics,Mathematics,8,50000,03-03-2022,Active
+TCH000348,Hredhaan,Khare,Male,35,06-03-1991,9756362050,hredhaan.khare@outlook.com,"H.No. 08, Dhar Zila",Jaipur,Rajasthan,739500,B.Sc,Physical Education,Physical Education,28,100000,11-12-2014,Inactive
+TCH000349,Ira,Mander,Female,27,14-02-1999,9234258323,ira.mander@yahoo.com,"410, Raghavan Street",Hyderabad,Telangana,534735,MA,Commerce,Business Studies,21,82500,29-04-2025,Inactive
+TCH000350,Quincy,Garg,Male,60,25-09-1966,9896112233,quincy.garg@outlook.com,"55/963, Gulati Nagar",Bengaluru,Karnataka,253042,PhD,Science,Chemistry,10,55000,16-01-2026,Active
+TCH000351,Yash,Kadakia,Male,59,21-02-1967,9179128685,yash.kadakia@yahoo.com,"72/55, Subramanian Circle",Patna,Bihar,749690,MCA,Commerce,Business Studies,27,97500,30-01-2015,Inactive
+TCH000352,Januja,Jain,Female,25,30-03-2001,9736346692,januja.jain@gmail.com,"H.No. 81, Chad Street",Bhopal,Madhya Pradesh,785390,MCA,Physical Education,Physical Education,26,95000,21-06-2019,Inactive
+TCH000353,Om,Sandhu,Male,26,31-08-2000,9776657546,om.sandhu@yahoo.com,"734, Parmer Zila",Bhopal,Madhya Pradesh,488814,B.Tech,Computer Science,Computer Science,22,85000,07-06-2015,Inactive
+TCH000354,Chavvi,Dani,Female,29,27-04-1997,9150835354,chavvi.dani@yahoo.com,"43/928, Anand Road",Pune,Maharashtra,456690,MCA,Social Science,Economics,21,82500,02-08-2019,Active
+TCH000355,Falan,Rao,Male,51,19-04-1975,9333738987,falan.rao@outlook.com,"H.No. 15, Sanghvi Ganj",Bengaluru,Karnataka,377805,M.Ed,Arts,Music,4,40000,02-12-2013,Inactive
+TCH000356,Eesha,Mody,Female,31,26-09-1995,9075536668,eesha.mody@outlook.com,"H.No. 90, Balay",Gurugram,Haryana,259999,B.Ed,Mathematics,Mathematics,13,62500,22-04-2026,Active
+TCH000357,Rohan,Raj,Male,52,26-01-1974,9361863715,rohan.raj@school.edu,"41/218, Balay Street",Kolkata,West Bengal,23164,MA,Hindi,Hindi,24,90000,22-01-2015,Inactive
+TCH000358,Jackson,Manne,Male,24,04-05-2002,9817058025,jackson.manne@school.edu,"21, Yadav Street",Kolkata,West Bengal,716323,PhD,Arts,Music,12,60000,28-10-2016,Inactive
+TCH000359,Upma,Soman,Female,33,13-05-1993,9299493874,upma.soman@gmail.com,"H.No. 271, Koshy Marg",Lucknow,Uttar Pradesh,977790,B.Sc,Social Science,History,25,92500,06-02-2024,Active
+TCH000360,Chakradev,Mani,Male,37,13-12-1989,9754692632,chakradev.mani@gmail.com,"62, Chandran",Surat,Gujarat,32484,B.Ed,Social Science,Economics,33,112500,24-11-2022,Inactive
+TCH000361,Bahadurjit,Kalla,Male,34,03-11-1992,9768151185,bahadurjit.kalla@yahoo.com,"24, Toor Ganj",Delhi,Delhi,701765,MCA,Hindi,Hindi,20,80000,31-03-2024,Inactive
+TCH000362,Sudiksha,Hayer,Female,52,10-05-1974,9600412577,sudiksha.hayer@school.edu,"H.No. 183, Dey Chowk",Surat,Gujarat,422091,PhD,Arts,Music,34,115000,28-07-2014,Active
+TCH000363,Manan,Dash,Male,55,06-12-1971,9862104275,manan.dash@gmail.com,"083, Batta Chowk",Kolkata,West Bengal,647090,MBA,Commerce,Business Studies,20,80000,20-05-2012,Active
+TCH000364,Saanvi,Jaggi,Female,40,24-11-1986,9353310600,saanvi.jaggi@outlook.com,"131, Ganesh Street",Ranchi,Jharkhand,681558,B.Sc,Social Science,Political Science,20,80000,21-03-2022,Active
+TCH000365,Girish,Johal,Male,48,05-12-1978,9866133155,girish.johal@yahoo.com,"H.No. 650, Kala Marg",Ranchi,Jharkhand,314950,B.Tech,English,English,32,110000,13-09-2012,Inactive
+TCH000366,Janani,Roy,Female,47,19-01-1979,9497189241,janani.roy@school.edu,"62/525, Bir Chowk",Gurugram,Haryana,99768,M.Tech,Hindi,Hindi,15,67500,15-06-2022,Inactive
+TCH000367,Jackson,Thakur,Male,58,02-04-1968,9903091436,jackson.thakur@yahoo.com,"10/25, Minhas Chowk",Patna,Bihar,263039,MA,Science,Chemistry,9,52500,08-02-2019,Active
+TCH000368,Omya,Desai,Female,28,24-04-1998,9450864035,omya.desai@yahoo.com,"380, Kapadia Ganj",Kolkata,West Bengal,852701,M.Tech,Hindi,Hindi,27,97500,10-05-2026,Inactive
+TCH000369,Xalak,Boase,Female,52,02-03-1974,9302321298,xalak.boase@outlook.com,"816, Mukhopadhyay Chowk",Kochi,Kerala,336293,MA,Mathematics,Mathematics,31,107500,17-09-2016,Active
+TCH000370,Mekhala,Sen,Female,56,02-06-1970,9347156627,mekhala.sen@outlook.com,"89, Dugal Marg",Bengaluru,Karnataka,66149,M.Tech,Mathematics,Mathematics,9,52500,11-09-2020,Inactive
+TCH000371,Ganga,Gill,Female,32,11-06-1994,9467474689,ganga.gill@outlook.com,"H.No. 527, Dubey Ganj",Ahmedabad,Gujarat,8576,M.Tech,Science,Chemistry,22,85000,18-08-2018,Active
+TCH000372,Rudra,Prakash,Male,51,21-05-1975,9674916016,rudra.prakash@gmail.com,"645, Suresh Circle",Surat,Gujarat,66337,B.Sc,English,English,32,110000,22-02-2012,Inactive
+TCH000373,Radhika,Bala,Female,48,08-08-1978,9249724399,radhika.bala@outlook.com,"H.No. 116, Buch Marg",Kochi,Kerala,626448,M.Tech,Physical Education,Physical Education,3,37500,17-08-2020,Active
+TCH000374,Sai,Morar,Female,56,08-04-1970,9611952436,sai.morar@yahoo.com,"H.No. 270, Boase Zila",Delhi,Delhi,864622,B.Tech,Mathematics,Mathematics,15,67500,06-12-2017,Active
+TCH000375,Girik,Desai,Male,47,15-09-1979,9372817932,girik.desai@gmail.com,"H.No. 234, Sastry Marg",Gurugram,Haryana,214161,B.Tech,Social Science,Geography,5,42500,06-04-2016,Inactive
+TCH000376,Bhavika,Oommen,Female,56,02-11-1970,9093771004,bhavika.oommen@yahoo.com,"90/138, Prashad Nagar",Chandigarh,Chandigarh,775965,MBA,Computer Science,Information Technology,9,52500,11-11-2017,Inactive
+TCH000377,Onveer,Murty,Male,33,26-07-1993,9356690551,onveer.murty@outlook.com,"62, Das Nagar",Delhi,Delhi,357978,B.Ed,Hindi,Hindi,9,52500,02-08-2018,Active
+TCH000378,Girindra,Aggarwal,Male,46,30-12-1980,9505057397,girindra.aggarwal@gmail.com,"91/567, Rajan Zila",Jaipur,Rajasthan,932898,PhD,Physical Education,Physical Education,35,117500,05-02-2012,Active
+TCH000379,Devansh,Tank,Male,24,25-01-2002,9148727178,devansh.tank@gmail.com,"321, Saran Zila",Mumbai,Maharashtra,256434,MA,Physical Education,Physical Education,25,92500,19-11-2022,Inactive
+TCH000380,Vyanjana,Dasgupta,Female,32,16-04-1994,9287153991,vyanjana.dasgupta@yahoo.com,"68, Kaul Marg",Delhi,Delhi,414111,PhD,Social Science,Economics,7,47500,06-05-2017,Active
+TCH000381,Ijaya,D’Alia,Female,29,19-09-1997,9952569040,ijaya.d’alia@gmail.com,"65, Date Path",Nagpur,Maharashtra,160875,MBA,Science,Chemistry,8,50000,07-01-2014,Active
+TCH000382,Manbir,Kanda,Male,39,25-09-1987,9772942095,manbir.kanda@outlook.com,"14/97, Talwar Ganj",Surat,Gujarat,605233,B.Ed,Computer Science,Information Technology,19,77500,22-06-2023,Inactive
+TCH000383,Atharv,Gola,Male,53,19-06-1973,9764208656,atharv.gola@gmail.com,"H.No. 66, Wable Zila",Indore,Madhya Pradesh,438612,PhD,Mathematics,Mathematics,6,45000,21-01-2017,Inactive
+TCH000384,Avi,Modi,Male,28,19-09-1998,9729277423,avi.modi@school.edu,"30/591, Puri Street",Lucknow,Uttar Pradesh,201572,B.Tech,Science,Chemistry,15,67500,13-06-2012,Inactive
+TCH000385,Dhriti,Varma,Female,26,21-02-2000,9596263013,dhriti.varma@yahoo.com,"49, Prashad Street",Ahmedabad,Gujarat,764750,MCA,Mathematics,Mathematics,24,90000,06-08-2013,Active
+TCH000386,Dalbir,Butala,Male,25,05-01-2001,9178309997,dalbir.butala@school.edu,"19/267, Misra Marg",Pune,Maharashtra,151826,PhD,English,English,23,87500,20-05-2025,Inactive
+TCH000387,Advaith,Ramesh,Male,46,24-06-1980,9888718981,advaith.ramesh@school.edu,"12/920, Sekhon Circle",Ahmedabad,Gujarat,102932,B.Tech,Science,Chemistry,26,95000,18-01-2013,Inactive
+TCH000388,Lavanya,Banerjee,Female,49,29-11-1977,9118458260,lavanya.banerjee@outlook.com,"H.No. 08, Walla Road",Ahmedabad,Gujarat,297585,M.Ed,Science,Physics,4,40000,13-11-2021,Inactive
+TCH000389,Yashodhara,Kadakia,Female,59,14-12-1967,9103032432,yashodhara.kadakia@gmail.com,"54/29, Borde Marg",Chennai,Tamil Nadu,462671,B.Sc,English,English,23,87500,18-11-2015,Inactive
+TCH000390,Unnati,Dhar,Female,30,29-07-1996,9831435989,unnati.dhar@yahoo.com,"25, Raghavan Marg",Chennai,Tamil Nadu,931418,B.Ed,Mathematics,Mathematics,17,72500,05-06-2013,Active
+TCH000391,Tanvi,Bhatti,Female,56,25-09-1970,9515542340,tanvi.bhatti@school.edu,"36, Dasgupta Zila",Nagpur,Maharashtra,849718,M.Tech,Science,Chemistry,16,70000,28-06-2017,Inactive
+TCH000392,Lohit,Madan,Male,58,09-11-1968,9910256258,lohit.madan@school.edu,"92, Andra Road",Jaipur,Rajasthan,226940,MBA,Mathematics,Mathematics,33,112500,24-11-2023,Active
+TCH000393,Qasim,Krish,Male,54,13-06-1972,9967275784,qasim.krish@outlook.com,"83, Chahal Road",Indore,Madhya Pradesh,651113,MA,Computer Science,Information Technology,4,40000,23-02-2013,Inactive
+TCH000394,Gayathri,Bhandari,Female,38,10-02-1988,9148706827,gayathri.bhandari@school.edu,"81/60, Gupta",Chennai,Tamil Nadu,685389,MBA,Arts,Music,6,45000,11-04-2012,Inactive
+TCH000395,Udarsh,Ganguly,Male,54,30-11-1972,9832152850,udarsh.ganguly@gmail.com,"62, Chowdhury Path",Delhi,Delhi,381447,MA,Science,Chemistry,27,97500,20-07-2016,Active
+TCH000396,Kevin,Kala,Male,42,17-09-1984,9096348079,kevin.kala@yahoo.com,"H.No. 509, Narasimhan Chowk",Noida,Uttar Pradesh,510526,B.Ed,Hindi,Hindi,22,85000,02-08-2017,Active
+TCH000397,Aarna,Chaudhuri,Female,44,14-10-1982,9673188261,aarna.chaudhuri@gmail.com,"H.No. 243, Rana Chowk",Nagpur,Maharashtra,456284,M.Ed,Arts,Music,29,102500,28-05-2013,Active
+TCH000398,Theodore,Sarna,Male,44,01-07-1982,9225605313,theodore.sarna@gmail.com,"H.No. 266, Balay Path",Patna,Bihar,374167,B.Sc,Commerce,Business Studies,7,47500,30-11-2020,Inactive
+TCH000399,Yug,Datta,Male,49,24-02-1977,9568621102,yug.datta@school.edu,"H.No. 80, Ben Ganj",Bhopal,Madhya Pradesh,690674,M.Sc,Hindi,Hindi,8,50000,10-05-2016,Inactive
+TCH000400,Xavier,Butala,Male,44,25-02-1982,9639282341,xavier.butala@school.edu,"36/371, Golla Circle",Bengaluru,Karnataka,923126,PhD,Mathematics,Mathematics,29,102500,17-03-2012,Active
+TCH000401,Mahika,Handa,Female,23,29-09-2003,9260931066,mahika.handa@outlook.com,"33/567, Uppal Nagar",Jaipur,Rajasthan,41454,PhD,Commerce,Business Studies,31,107500,12-07-2017,Active
+TCH000402,Shaurya,Koshy,Male,29,18-07-1997,9502000534,shaurya.koshy@outlook.com,"H.No. 91, Goyal Marg",Nagpur,Maharashtra,755411,B.Tech,Computer Science,Information Technology,27,97500,08-12-2022,Inactive
+TCH000403,Abha,De,Female,41,20-08-1985,9555989534,abha.de@yahoo.com,"61/12, Dara",Pune,Maharashtra,933711,MA,English,English,33,112500,08-11-2020,Inactive
+TCH000404,Onveer,Mitra,Male,35,18-04-1991,9738202368,onveer.mitra@outlook.com,"55/71, Bir Marg",Nagpur,Maharashtra,688029,MA,Social Science,Political Science,9,52500,21-03-2016,Inactive
+TCH000405,Dhruv,Mann,Male,45,15-10-1981,9090367881,dhruv.mann@gmail.com,"86, Ramakrishnan Circle",Kochi,Kerala,943202,MA,Physical Education,Physical Education,28,100000,14-04-2021,Active
+TCH000406,Ikbal,Andra,Male,47,16-03-1979,9878844344,ikbal.andra@outlook.com,"308, Manne Ganj",Jaipur,Rajasthan,242403,B.Tech,Mathematics,Mathematics,18,75000,25-07-2025,Inactive
+TCH000407,Henry,Warrior,Male,26,19-12-2000,9105955184,henry.warrior@school.edu,"94, Bhandari Path",Patna,Bihar,534240,M.Ed,Hindi,Hindi,23,87500,12-09-2020,Active
+TCH000408,Damyanti,Raja,Female,38,18-09-1988,9498373543,damyanti.raja@school.edu,"736, Divan Path",Patna,Bihar,172722,M.Tech,Mathematics,Mathematics,25,92500,08-10-2014,Active
+TCH000409,Yatan,Gole,Male,39,14-04-1987,9404226931,yatan.gole@outlook.com,"H.No. 637, Chaudhry Marg",Nagpur,Maharashtra,91660,M.Sc,Arts,Drawing,24,90000,05-06-2013,Inactive
+TCH000410,Abha,Bassi,Female,34,15-12-1992,9231429001,abha.bassi@gmail.com,"13/279, Gade Chowk",Lucknow,Uttar Pradesh,572308,MCA,English,English,33,112500,01-05-2023,Active
+TCH000411,Lila,Dasgupta,Female,40,12-10-1986,9001841862,lila.dasgupta@gmail.com,"036, Din Marg",Bhopal,Madhya Pradesh,436172,M.Tech,English,English,17,72500,06-06-2013,Inactive
+TCH000412,Isaac,Chaudry,Male,25,20-03-2001,9451951510,isaac.chaudry@yahoo.com,"685, Golla",Ranchi,Jharkhand,249451,M.Ed,Mathematics,Mathematics,32,110000,02-03-2016,Inactive
+TCH000413,Zaid,Pillay,Male,34,23-09-1992,9410225267,zaid.pillay@school.edu,"H.No. 196, Dhillon Road",Lucknow,Uttar Pradesh,522655,M.Ed,Commerce,Accountancy,27,97500,18-12-2019,Inactive
+TCH000414,Simon,Srivastava,Male,36,06-12-1990,9695236687,simon.srivastava@outlook.com,"83/61, Sama",Ranchi,Jharkhand,135030,PhD,Computer Science,Information Technology,19,77500,20-09-2017,Inactive
+TCH000415,Warjas,Deol,Male,30,08-12-1996,9105524728,warjas.deol@gmail.com,"330, Dalal Street",Kolkata,West Bengal,606501,M.Tech,Arts,Drawing,16,70000,31-10-2022,Inactive
+TCH000416,Balhaar,Sood,Male,47,12-05-1979,9920252131,balhaar.sood@yahoo.com,"62/27, Wable Street",Noida,Uttar Pradesh,765704,MA,Social Science,History,34,115000,13-06-2013,Inactive
+TCH000417,Garima,Bhasin,Female,25,01-06-2001,9092820667,garima.bhasin@outlook.com,"84/36, Magar Street",Surat,Gujarat,862369,MA,Computer Science,Computer Science,7,47500,04-07-2012,Active
+TCH000418,Imaran,Ramanathan,Male,36,10-12-1990,9289177566,imaran.ramanathan@school.edu,"H.No. 563, Chopra Road",Surat,Gujarat,159503,M.Ed,Physical Education,Physical Education,14,65000,10-05-2016,Active
+TCH000419,Finn,Chhabra,Male,52,19-06-1974,9139043830,finn.chhabra@outlook.com,"H.No. 19, Basu",Jaipur,Rajasthan,5140,B.Tech,Science,Physics,4,40000,16-08-2017,Active
+TCH000420,Lohit,Rao,Male,39,28-07-1987,9835652156,lohit.rao@yahoo.com,"20/96, Barad Chowk",Hyderabad,Telangana,227113,B.Ed,Arts,Music,28,100000,23-03-2015,Inactive
+TCH000421,Ekavir,Dyal,Male,57,04-01-1969,9889857254,ekavir.dyal@gmail.com,"60/63, Borde Ganj",Nagpur,Maharashtra,971024,M.Tech,Science,Biology,3,37500,11-11-2020,Active
+TCH000422,Chameli,Tara,Female,42,06-11-1984,9175242149,chameli.tara@school.edu,"H.No. 11, Sharma Street",Lucknow,Uttar Pradesh,747219,B.Ed,Social Science,Economics,25,92500,11-11-2019,Inactive
+TCH000423,Anmol,Patla,Male,57,23-04-1969,9466927589,anmol.patla@yahoo.com,"H.No. 16, Sengupta Circle",Pune,Maharashtra,90380,M.Tech,Physical Education,Physical Education,10,55000,09-03-2014,Active
+TCH000424,Charles,Mannan,Male,30,22-01-1996,9629613671,charles.mannan@outlook.com,"78, Chopra Chowk",Delhi,Delhi,216636,M.Tech,Physical Education,Physical Education,20,80000,23-02-2017,Active
+TCH000425,Bhavini,Nadig,Female,55,14-03-1971,9597371470,bhavini.nadig@outlook.com,"23, Balay Path",Ahmedabad,Gujarat,56730,M.Ed,English,English,17,72500,26-02-2015,Active
+TCH000426,Advay,Sampath,Male,58,24-08-1968,9442121461,advay.sampath@yahoo.com,"76/834, Bhagat Street",Noida,Uttar Pradesh,654235,M.Ed,Science,Chemistry,5,42500,08-09-2018,Active
+TCH000427,Warda,Soman,Female,44,02-07-1982,9826596089,warda.soman@gmail.com,"H.No. 992, Nadig Path",Pune,Maharashtra,272751,M.Sc,Hindi,Hindi,19,77500,11-01-2025,Inactive
+TCH000428,Tanvi,Lall,Female,51,18-06-1975,9807279103,tanvi.lall@yahoo.com,"82, Purohit",Nagpur,Maharashtra,533905,MCA,Social Science,Geography,24,90000,26-05-2025,Active
+TCH000429,Qabil,Babu,Male,43,07-05-1983,9448177665,qabil.babu@outlook.com,"68/51, Shanker Street",Indore,Madhya Pradesh,528928,M.Tech,Physical Education,Physical Education,24,90000,21-12-2018,Inactive
+TCH000430,Sai,Mane,Female,51,03-07-1975,9649111109,sai.mane@gmail.com,"H.No. 798, Sawhney Zila",Patna,Bihar,463378,B.Tech,Arts,Drawing,12,60000,14-01-2018,Active
+TCH000431,Dakshesh,Hayre,Male,39,17-11-1987,9715766053,dakshesh.hayre@gmail.com,"H.No. 44, Khurana Marg",Lucknow,Uttar Pradesh,600025,PhD,Science,Physics,33,112500,10-11-2025,Inactive
+TCH000432,Nathan,Nayak,Male,25,10-10-2001,9296386396,nathan.nayak@yahoo.com,"62/62, Nadkarni Marg",Bhopal,Madhya Pradesh,631281,MCA,Commerce,Business Studies,10,55000,19-04-2022,Active
+TCH000433,Shivani,Lad,Female,31,26-08-1995,9825311060,shivani.lad@yahoo.com,"H.No. 981, Raja",Chandigarh,Chandigarh,275233,MA,Commerce,Accountancy,26,95000,10-08-2016,Active
+TCH000434,Gunbir,Wason,Male,33,21-09-1993,9364041209,gunbir.wason@outlook.com,"H.No. 791, Dhar Zila",Pune,Maharashtra,421175,MBA,Arts,Drawing,12,60000,26-10-2025,Inactive
+TCH000435,Hemang,Raman,Male,37,07-09-1989,9170617136,hemang.raman@outlook.com,"H.No. 72, Misra Street",Indore,Madhya Pradesh,299015,B.Ed,Science,Chemistry,24,90000,15-06-2017,Active
+TCH000436,Warhi,Ahluwalia,Female,47,29-08-1979,9284139080,warhi.ahluwalia@gmail.com,"513, Narang Nagar",Chennai,Tamil Nadu,312447,MA,Mathematics,Mathematics,21,82500,12-12-2014,Inactive
+TCH000437,Charita,Pall,Female,60,06-10-1966,9847768634,charita.pall@yahoo.com,"461, Muni",Gurugram,Haryana,376769,PhD,English,English,25,92500,07-04-2024,Active
+TCH000438,Madhavi,Nagar,Female,47,25-04-1979,9919663955,madhavi.nagar@school.edu,"20, Kulkarni Circle",Chandigarh,Chandigarh,498560,MBA,Physical Education,Physical Education,23,87500,04-07-2013,Active
+TCH000439,Gautam,Naidu,Male,51,26-03-1975,9625313552,gautam.naidu@outlook.com,"H.No. 050, Kala Path",Indore,Madhya Pradesh,953816,B.Sc,Science,Biology,18,75000,19-05-2016,Active
+TCH000440,Hitesh,Vyas,Male,46,04-11-1980,9318491966,hitesh.vyas@gmail.com,"H.No. 33, Tak Nagar",Mumbai,Maharashtra,46117,MBA,Hindi,Hindi,22,85000,20-06-2014,Inactive
+TCH000441,Omisha,Rajagopal,Female,36,30-10-1990,9390409074,omisha.rajagopal@gmail.com,"08, Baral Circle",Ahmedabad,Gujarat,17164,B.Sc,Physical Education,Physical Education,16,70000,24-03-2016,Active
+TCH000442,Nathan,Pal,Male,55,21-01-1971,9618579064,nathan.pal@yahoo.com,"15, Chauhan",Gurugram,Haryana,300215,B.Sc,English,English,11,57500,18-03-2026,Inactive
+TCH000443,Tejas,Kara,Male,41,13-02-1985,9213580040,tejas.kara@outlook.com,"H.No. 414, Raghavan Path",Surat,Gujarat,229712,M.Sc,Arts,Music,31,107500,27-12-2016,Inactive
+TCH000444,Ethan,Sachdev,Male,60,04-04-1966,9718839774,ethan.sachdev@yahoo.com,"73/144, Pandit Zila",Nagpur,Maharashtra,311703,MBA,Commerce,Business Studies,11,57500,12-10-2011,Active
+TCH000445,Hritik,Sidhu,Male,47,17-07-1979,9637153988,hritik.sidhu@school.edu,"H.No. 72, Cherian Circle",Pune,Maharashtra,356798,B.Sc,Science,Physics,13,62500,04-01-2015,Active
+TCH000446,Ryan,Guha,Male,53,11-11-1973,9146249127,ryan.guha@school.edu,"13/072, Balakrishnan Road",Nagpur,Maharashtra,875418,B.Sc,Mathematics,Mathematics,6,45000,26-12-2012,Active
+TCH000447,Raagini,Sankar,Female,56,04-08-1970,9326868507,raagini.sankar@school.edu,"H.No. 10, Sami Marg",Kolkata,West Bengal,436294,MCA,Mathematics,Mathematics,15,67500,25-07-2020,Inactive
+TCH000448,Yatin,Venkataraman,Male,50,09-03-1976,9610313100,yatin.venkataraman@yahoo.com,"181, Kara Road",Bhopal,Madhya Pradesh,661347,PhD,Arts,Drawing,6,45000,21-01-2015,Inactive
+TCH000449,Harinakshi,Jani,Female,35,03-01-1991,9549401289,harinakshi.jani@gmail.com,"43/251, Grover Street",Delhi,Delhi,720765,MCA,Commerce,Accountancy,34,115000,29-11-2011,Active
+TCH000450,Hema,Lalla,Female,49,05-07-1977,9120957907,hema.lalla@yahoo.com,"10, Mannan Nagar",Mumbai,Maharashtra,882211,MA,English,English,17,72500,26-09-2016,Inactive
+TCH000451,Oviya,Sethi,Female,40,15-12-1986,9758474570,oviya.sethi@outlook.com,"H.No. 58, Sule",Hyderabad,Telangana,480263,M.Tech,Hindi,Hindi,31,107500,10-10-2022,Inactive
+TCH000452,Ekta,Parikh,Female,42,22-10-1984,9703965313,ekta.parikh@outlook.com,"14/878, Lanka Street",Kolkata,West Bengal,569644,MBA,Physical Education,Physical Education,8,50000,19-10-2014,Active
+TCH000453,Ansh,Venkatesh,Male,36,18-09-1990,9591679541,ansh.venkatesh@school.edu,"27, Virk Street",Hyderabad,Telangana,982474,B.Ed,Computer Science,Computer Science,11,57500,27-08-2012,Active
+TCH000454,Manan,Aurora,Male,53,04-11-1973,9703491074,manan.aurora@outlook.com,"50, Krishnamurthy Nagar",Bengaluru,Karnataka,548821,M.Tech,Science,Physics,17,72500,09-09-2023,Active
+TCH000455,Krishna,Dhar,Male,47,25-07-1979,9369143075,krishna.dhar@outlook.com,"66/614, Mukhopadhyay Road",Nagpur,Maharashtra,965923,MBA,Commerce,Business Studies,4,40000,23-10-2015,Inactive
+TCH000456,Ekansh,Saha,Male,35,03-12-1991,9834414978,ekansh.saha@outlook.com,"61, Vyas Street",Chandigarh,Chandigarh,585756,PhD,Social Science,Geography,3,37500,30-06-2019,Active
+TCH000457,Shivansh,Roy,Male,46,02-05-1980,9708061294,shivansh.roy@school.edu,"85/29, Memon Circle",Delhi,Delhi,626078,M.Tech,English,English,18,75000,21-05-2019,Inactive
+TCH000458,Avni,Chad,Female,60,13-04-1966,9041591497,avni.chad@yahoo.com,"H.No. 198, Jayaraman Nagar",Chandigarh,Chandigarh,872324,MA,Mathematics,Mathematics,6,45000,30-03-2022,Inactive
+TCH000459,Nimrat,Ahuja,Female,40,26-04-1986,9793110291,nimrat.ahuja@gmail.com,"317, Tiwari Nagar",Nagpur,Maharashtra,601467,B.Tech,Hindi,Hindi,26,95000,08-09-2014,Active
+TCH000460,Kamya,Lad,Female,55,24-02-1971,9979162022,kamya.lad@yahoo.com,"883, Srinivasan Chowk",Noida,Uttar Pradesh,419754,M.Ed,Science,Biology,19,77500,18-03-2018,Inactive
+TCH000461,Sanya,Chhabra,Female,51,13-07-1975,9766204719,sanya.chhabra@school.edu,"H.No. 940, Saxena",Gurugram,Haryana,527740,MBA,Arts,Drawing,22,85000,01-04-2014,Active
+TCH000462,Rachita,Tella,Female,30,12-05-1996,9835868122,rachita.tella@yahoo.com,"95/724, Ramesh Road",Lucknow,Uttar Pradesh,767929,MCA,Physical Education,Physical Education,15,67500,11-08-2023,Inactive
+TCH000463,Zehaan,Vora,Male,39,08-05-1987,9425995996,zehaan.vora@gmail.com,"H.No. 023, Cherian Zila",Patna,Bihar,753312,MA,Science,Chemistry,22,85000,11-12-2023,Active
+TCH000464,Sanaya,Salvi,Female,43,01-07-1983,9109410175,sanaya.salvi@school.edu,"517, Deol Marg",Surat,Gujarat,347743,M.Sc,Social Science,Geography,13,62500,24-12-2014,Active
+TCH000465,Faris,Saraf,Male,39,16-04-1987,9831901302,faris.saraf@outlook.com,"H.No. 69, Bora Circle",Indore,Madhya Pradesh,287339,M.Ed,Hindi,Hindi,23,87500,20-08-2025,Active
+TCH000466,Warjas,Tella,Male,54,10-11-1972,9559821766,warjas.tella@yahoo.com,"12/84, Dalal Zila",Delhi,Delhi,309850,PhD,Commerce,Accountancy,31,107500,15-05-2015,Inactive
+TCH000467,Mohini,Krishnamurthy,Female,59,21-05-1967,9651241893,mohini.krishnamurthy@outlook.com,"90, Choudhry Circle",Kochi,Kerala,400564,PhD,English,English,26,95000,19-12-2014,Active
+TCH000468,Oliver,Bhargava,Male,56,05-08-1970,9238503719,oliver.bhargava@yahoo.com,"H.No. 16, Buch",Kochi,Kerala,240107,MCA,Commerce,Accountancy,33,112500,11-03-2020,Active
+TCH000469,Jeevika,Palla,Female,30,23-12-1996,9674300038,jeevika.palla@gmail.com,"08/706, Dass Marg",Chandigarh,Chandigarh,682171,M.Sc,Arts,Music,1,32500,11-01-2022,Inactive
+TCH000470,Qarin,Pandey,Male,43,05-07-1983,9356033190,qarin.pandey@outlook.com,"89, Aurora Nagar",Nagpur,Maharashtra,10272,B.Tech,Social Science,Geography,17,72500,12-05-2016,Inactive
+TCH000471,Anya,Murthy,Female,46,04-04-1980,9593429671,anya.murthy@yahoo.com,"H.No. 483, Parikh Chowk",Kochi,Kerala,745843,M.Tech,Physical Education,Physical Education,27,97500,08-07-2020,Inactive
+TCH000472,Lila,Nagar,Female,51,03-04-1975,9881056974,lila.nagar@yahoo.com,"283, Kade Road",Gurugram,Haryana,520377,M.Sc,English,English,7,47500,01-07-2013,Inactive
+TCH000473,Aishani,Tara,Female,35,16-03-1991,9044964104,aishani.tara@school.edu,"06, Sawhney Marg",Pune,Maharashtra,336268,MBA,Arts,Drawing,12,60000,11-06-2012,Active
+TCH000474,Niharika,Balay,Female,54,02-06-1972,9850954930,niharika.balay@gmail.com,"96/601, Rama Circle",Bhopal,Madhya Pradesh,876998,B.Sc,Commerce,Accountancy,26,95000,25-12-2015,Active
+TCH000475,Finn,Raj,Male,39,01-09-1987,9732044138,finn.raj@yahoo.com,"H.No. 96, Mahal Nagar",Mumbai,Maharashtra,449014,M.Tech,Arts,Music,17,72500,24-03-2021,Inactive
+TCH000476,Oeshi,Lalla,Female,24,30-07-2002,9277070705,oeshi.lalla@outlook.com,"83/609, Malhotra Zila",Mumbai,Maharashtra,172444,B.Tech,Computer Science,Computer Science,35,117500,05-05-2026,Inactive
+TCH000477,Yachana,Datta,Female,55,07-09-1971,9322903102,yachana.datta@school.edu,"50/83, Lad Nagar",Chennai,Tamil Nadu,58093,B.Sc,Science,Chemistry,19,77500,04-07-2017,Active
+TCH000478,Darika,Brahmbhatt,Female,49,20-11-1977,9871813359,darika.brahmbhatt@outlook.com,"61/642, Narain Nagar",Nagpur,Maharashtra,565749,M.Tech,Physical Education,Physical Education,6,45000,01-02-2012,Active
+TCH000479,Gaurika,Pillay,Female,43,01-12-1983,9042901935,gaurika.pillay@school.edu,"690, Raj Street",Patna,Bihar,139898,M.Tech,Social Science,Economics,18,75000,16-01-2024,Inactive
+TCH000480,Ubika,Yohannan,Female,33,05-04-1993,9180978875,ubika.yohannan@gmail.com,"943, Kibe Path",Delhi,Delhi,375137,M.Sc,English,English,17,72500,09-01-2024,Active
+TCH000481,Tara,Pathak,Female,29,18-02-1997,9158815793,tara.pathak@school.edu,"39, Yogi Street",Lucknow,Uttar Pradesh,692944,MA,Arts,Drawing,2,35000,14-05-2017,Active
+TCH000482,Naksh,Dalal,Male,39,13-11-1987,9166829732,naksh.dalal@yahoo.com,"H.No. 216, Singhal Road",Pune,Maharashtra,206021,M.Sc,Science,Biology,25,92500,22-10-2013,Active
+TCH000483,Yasti,Wagle,Female,51,17-11-1975,9665268341,yasti.wagle@gmail.com,"H.No. 99, Chokshi",Pune,Maharashtra,157676,M.Tech,English,English,2,35000,23-06-2016,Inactive
+TCH000484,Waida,Desai,Female,52,04-10-1974,9298120995,waida.desai@outlook.com,"57, Trivedi Street",Bhopal,Madhya Pradesh,134750,PhD,Commerce,Business Studies,9,52500,25-02-2021,Inactive
+TCH000485,Yochana,Vohra,Female,56,24-11-1970,9986456522,yochana.vohra@outlook.com,"36/849, Murthy",Noida,Uttar Pradesh,542144,M.Ed,Social Science,Political Science,31,107500,01-11-2019,Inactive
+TCH000486,Urvashi,Kapur,Female,46,30-07-1980,9244913421,urvashi.kapur@gmail.com,"82/09, Zacharia Nagar",Bhopal,Madhya Pradesh,70534,MA,English,English,1,32500,10-04-2021,Active
+TCH000487,Unni,Saxena,Female,41,29-08-1985,9827411767,unni.saxena@yahoo.com,"H.No. 241, Brar Path",Noida,Uttar Pradesh,152854,B.Ed,Mathematics,Mathematics,31,107500,09-04-2019,Inactive
+TCH000488,Yashvi,Borah,Female,37,04-01-1989,9506185380,yashvi.borah@school.edu,"296, Hayre Ganj",Noida,Uttar Pradesh,727274,MCA,Computer Science,Computer Science,27,97500,18-10-2013,Active
+TCH000489,Hardik,Chakrabarti,Male,47,13-07-1979,9830617893,hardik.chakrabarti@outlook.com,"H.No. 649, Keer Marg",Indore,Madhya Pradesh,782434,MA,Social Science,History,28,100000,02-12-2022,Inactive
+TCH000490,Watika,Suri,Female,57,18-05-1969,9695874131,watika.suri@outlook.com,"75, Sandal Ganj",Bengaluru,Karnataka,275156,B.Tech,Hindi,Hindi,12,60000,19-07-2023,Active
+TCH000491,Eesha,Sule,Female,51,20-05-1975,9796304483,eesha.sule@gmail.com,"H.No. 854, Sabharwal Path",Nagpur,Maharashtra,766404,B.Sc,Arts,Drawing,21,82500,25-10-2019,Active
+TCH000492,Imaran,Nori,Male,34,22-02-1992,9047639283,imaran.nori@gmail.com,"95/29, Bahri Circle",Patna,Bihar,615581,M.Sc,Social Science,Geography,29,102500,12-09-2022,Active
+TCH000493,Aryan,Venkataraman,Male,23,10-09-2003,9358328634,aryan.venkataraman@school.edu,"H.No. 56, Kothari Ganj",Surat,Gujarat,8186,M.Tech,Computer Science,Information Technology,20,80000,07-01-2025,Inactive
+TCH000494,Xavier,Basak,Male,44,11-02-1982,9244033041,xavier.basak@gmail.com,"62/411, Thaman Zila",Pune,Maharashtra,8921,MA,Mathematics,Mathematics,26,95000,28-01-2024,Inactive
+TCH000495,Rohan,Hari,Male,35,09-05-1991,9945680447,rohan.hari@school.edu,"H.No. 497, Manne Marg",Hyderabad,Telangana,136847,MBA,Mathematics,Mathematics,16,70000,24-05-2016,Active
+TCH000496,Zehaan,Konda,Male,35,24-08-1991,9607658173,zehaan.konda@school.edu,"37, Sood Path",Mumbai,Maharashtra,452118,B.Tech,Commerce,Accountancy,31,107500,08-06-2014,Inactive
+TCH000497,Hemang,Suri,Male,25,09-10-2001,9931269789,hemang.suri@yahoo.com,"H.No. 746, Nazareth Road",Chandigarh,Chandigarh,59960,M.Sc,Science,Chemistry,31,107500,13-02-2016,Inactive
+TCH000498,Henry,Suresh,Male,36,27-02-1990,9875357788,henry.suresh@outlook.com,"H.No. 616, Arya Street",Indore,Madhya Pradesh,812371,B.Tech,Physical Education,Physical Education,1,32500,21-03-2012,Active
+TCH000499,Unnati,Tandon,Female,38,05-01-1988,9287286604,unnati.tandon@gmail.com,"44, Naidu Circle",Jaipur,Rajasthan,922483,M.Sc,Arts,Drawing,24,90000,19-03-2025,Active
+TCH000500,Ria,Venkataraman,Female,28,18-12-1998,9947735228,ria.venkataraman@yahoo.com,"H.No. 562, Singhal Street",Nagpur,Maharashtra,43318,B.Sc,Computer Science,Computer Science,4,40000,11-05-2019,Active
+TCH000501,Noah,Chandra,Male,54,29-04-1972,9097921583,noah.chandra@outlook.com,"03/446, Mohan",Ranchi,Jharkhand,964883,B.Ed,Commerce,Business Studies,29,102500,15-11-2012,Inactive
+TCH000502,Ganga,Chauhan,Female,31,09-05-1995,9342491289,ganga.chauhan@school.edu,"H.No. 99, Malhotra",Jaipur,Rajasthan,320331,M.Sc,Arts,Music,19,77500,22-03-2025,Active
+TCH000503,Falak,Dhar,Female,43,28-08-1983,9270510287,falak.dhar@outlook.com,"75/481, Ramaswamy Ganj",Bhopal,Madhya Pradesh,675485,MBA,Commerce,Accountancy,5,42500,01-08-2020,Inactive
+TCH000504,Chaaya,Kala,Female,57,07-07-1969,9242687741,chaaya.kala@gmail.com,"52/057, Samra Path",Chennai,Tamil Nadu,983652,PhD,Mathematics,Mathematics,12,60000,10-04-2024,Inactive
+TCH000505,Abdul,Hayre,Male,43,02-02-1983,9758309451,abdul.hayre@school.edu,"H.No. 80, Mahajan",Noida,Uttar Pradesh,476044,MA,Physical Education,Physical Education,34,115000,12-03-2022,Active
+TCH000506,Barkha,Balasubramanian,Female,43,29-07-1983,9797727810,barkha.balasubramanian@gmail.com,"H.No. 922, Butala Street",Ranchi,Jharkhand,107051,B.Ed,Science,Physics,34,115000,24-02-2026,Active
+TCH000507,Liam,Hari,Male,25,14-04-2001,9905529580,liam.hari@gmail.com,"01, Thaker Ganj",Mumbai,Maharashtra,412704,PhD,Arts,Drawing,7,47500,28-11-2021,Inactive
+TCH000508,Ira,Tiwari,Female,56,16-11-1970,9620448515,ira.tiwari@outlook.com,"19/71, Chana Zila",Gurugram,Haryana,125902,PhD,Social Science,History,24,90000,22-12-2024,Active
+TCH000509,Abdul,Kalla,Male,36,02-12-1990,9571343240,abdul.kalla@yahoo.com,"42/429, Sachdev Path",Kochi,Kerala,343244,MA,Science,Chemistry,4,40000,04-06-2023,Inactive
+TCH000510,Urvi,Lalla,Female,26,11-11-2000,9175955872,urvi.lalla@yahoo.com,"62/89, Saraf Ganj",Bhopal,Madhya Pradesh,435884,M.Ed,Commerce,Accountancy,5,42500,05-02-2013,Active
+TCH000511,Henry,Kuruvilla,Male,29,29-04-1997,9374018272,henry.kuruvilla@outlook.com,"55/96, Bandi",Noida,Uttar Pradesh,150267,PhD,Physical Education,Physical Education,13,62500,01-04-2017,Active
+TCH000512,Pahal,Chaudhry,Female,29,23-11-1997,9254278207,pahal.chaudhry@gmail.com,"96/67, Krishnan Ganj",Gurugram,Haryana,957640,B.Sc,Computer Science,Information Technology,28,100000,26-06-2026,Active
+TCH000513,Kamala,Tripathi,Female,55,22-06-1971,9166496902,kamala.tripathi@yahoo.com,"H.No. 98, Dewan Ganj",Ahmedabad,Gujarat,501425,MA,Commerce,Business Studies,23,87500,12-05-2019,Inactive
+TCH000514,Siya,Gandhi,Female,49,21-11-1977,9702324412,siya.gandhi@outlook.com,"613, Prasad Street",Bengaluru,Karnataka,725178,MCA,Computer Science,Computer Science,35,117500,29-03-2023,Inactive
+TCH000515,Shravya,Kala,Female,51,18-08-1975,9767316252,shravya.kala@gmail.com,"H.No. 46, Ramesh",Hyderabad,Telangana,579039,MA,Mathematics,Mathematics,19,77500,03-08-2014,Active
+TCH000516,Kamya,Pillay,Female,23,03-06-2003,9558099613,kamya.pillay@yahoo.com,"30, Mittal Ganj",Indore,Madhya Pradesh,156262,MA,Hindi,Hindi,2,35000,27-05-2016,Active
+TCH000517,Nachiket,Ram,Male,25,24-08-2001,9704622681,nachiket.ram@yahoo.com,"H.No. 516, Dyal Nagar",Kolkata,West Bengal,298670,PhD,English,English,17,72500,29-10-2019,Active
+TCH000518,Sai,Sami,Male,39,03-06-1987,9046419785,sai.sami@yahoo.com,"58/512, Wali Marg",Lucknow,Uttar Pradesh,120594,MBA,Physical Education,Physical Education,5,42500,01-12-2014,Active
+TCH000519,Yasti,Sha,Female,59,18-02-1967,9607401775,yasti.sha@gmail.com,"54/65, Bajwa Road",Nagpur,Maharashtra,245607,B.Ed,Social Science,History,25,92500,29-01-2017,Inactive
+TCH000520,Neha,Banik,Female,50,01-08-1976,9915086321,neha.banik@gmail.com,"276, Pai Road",Mumbai,Maharashtra,938970,B.Tech,Hindi,Hindi,25,92500,09-11-2012,Active
+TCH000521,Omisha,Pradhan,Female,57,17-10-1969,9029168154,omisha.pradhan@gmail.com,"02, Buch Road",Pune,Maharashtra,139449,MCA,Computer Science,Computer Science,10,55000,20-04-2020,Inactive
+TCH000522,Jairaj,Bawa,Male,37,10-08-1989,9597364248,jairaj.bawa@yahoo.com,"62/44, Ray Nagar",Patna,Bihar,62447,M.Ed,Physical Education,Physical Education,9,52500,30-09-2021,Inactive
+TCH000523,Nathan,Chatterjee,Male,58,23-07-1968,9330531949,nathan.chatterjee@school.edu,"69/58, Soni Marg",Bhopal,Madhya Pradesh,555572,B.Sc,Science,Chemistry,33,112500,01-06-2019,Active
+TCH000524,Yahvi,Kade,Female,58,11-04-1968,9826460917,yahvi.kade@outlook.com,"H.No. 385, Manne Road",Kochi,Kerala,770299,M.Sc,Physical Education,Physical Education,34,115000,24-05-2014,Active
+TCH000525,Qushi,Sankar,Female,50,14-06-1976,9604873682,qushi.sankar@school.edu,"11/63, Choudhry Ganj",Gurugram,Haryana,226865,M.Tech,Science,Physics,27,97500,03-05-2024,Inactive
+TCH000526,Ikbal,Sahota,Male,43,26-06-1983,9945515888,ikbal.sahota@yahoo.com,"677, Sengupta Road",Nagpur,Maharashtra,264085,PhD,Mathematics,Mathematics,11,57500,14-07-2024,Inactive
+TCH000527,Vincent,Gera,Male,51,23-01-1975,9169666309,vincent.gera@gmail.com,"998, Rege Zila",Indore,Madhya Pradesh,593297,M.Ed,Hindi,Hindi,10,55000,14-03-2023,Active
+TCH000528,Chakradev,Prabhakar,Male,32,28-05-1994,9096883275,chakradev.prabhakar@school.edu,"735, Memon Street",Delhi,Delhi,39773,MBA,Computer Science,Computer Science,20,80000,10-03-2023,Active
+TCH000529,Vamakshi,Khurana,Female,36,03-10-1990,9278195237,vamakshi.khurana@outlook.com,"H.No. 068, Rajan Chowk",Surat,Gujarat,648198,B.Ed,Hindi,Hindi,31,107500,19-09-2023,Inactive
+TCH000530,Advik,Sarna,Male,39,29-03-1987,9704605687,advik.sarna@gmail.com,"H.No. 124, Choudhury",Jaipur,Rajasthan,565237,MBA,Social Science,Geography,18,75000,17-02-2015,Active
+TCH000531,Kevin,Chatterjee,Male,47,05-12-1979,9517734547,kevin.chatterjee@yahoo.com,"49, Banik Road",Bhopal,Madhya Pradesh,284035,MCA,Computer Science,Computer Science,2,35000,21-02-2021,Active
+TCH000532,Radhika,Manne,Female,55,30-12-1971,9429477422,radhika.manne@gmail.com,"46/43, Kakar Nagar",Mumbai,Maharashtra,290458,B.Sc,Computer Science,Information Technology,35,117500,28-03-2024,Active
+TCH000533,Yauvani,Ravi,Female,58,30-12-1968,9792529858,yauvani.ravi@yahoo.com,"72, Subramaniam Circle",Delhi,Delhi,760153,M.Tech,Mathematics,Mathematics,34,115000,25-10-2016,Inactive
+TCH000534,Ishanvi,Kapur,Female,33,10-01-1993,9249135779,ishanvi.kapur@outlook.com,"83/350, Chaudhary Marg",Kolkata,West Bengal,814888,MA,Computer Science,Information Technology,20,80000,27-05-2026,Inactive
+TCH000535,Balveer,Bhalla,Male,39,18-07-1987,9798334233,balveer.bhalla@outlook.com,"094, Mall Circle",Delhi,Delhi,312840,M.Tech,Commerce,Business Studies,15,67500,02-02-2015,Inactive
+TCH000536,Ishaan,Kohli,Male,28,15-07-1998,9997718051,ishaan.kohli@outlook.com,"17, Soni Zila",Chandigarh,Chandigarh,189397,MCA,Hindi,Hindi,16,70000,28-08-2016,Inactive
+TCH000537,Aarna,Sani,Female,51,05-10-1975,9173997046,aarna.sani@outlook.com,"25, Subramanian Circle",Pune,Maharashtra,448354,B.Sc,Hindi,Hindi,35,117500,01-02-2023,Inactive
+TCH000538,Zayan,More,Male,50,15-03-1976,9712705877,zayan.more@gmail.com,"164, Savant Zila",Gurugram,Haryana,823133,B.Sc,English,English,5,42500,12-10-2016,Inactive
+TCH000539,Zashil,Mody,Male,24,13-06-2002,9587149392,zashil.mody@yahoo.com,"362, Dugar Street",Bengaluru,Karnataka,879643,B.Sc,Physical Education,Physical Education,29,102500,11-01-2016,Active
+TCH000540,Warinder,Mitter,Male,31,05-04-1995,9524555746,warinder.mitter@outlook.com,"06, Rege Nagar",Delhi,Delhi,274033,B.Ed,Social Science,Geography,15,67500,26-10-2022,Inactive
+TCH000541,Kabir,Menon,Male,53,10-03-1973,9505665883,kabir.menon@school.edu,"87/41, Kibe Zila",Chandigarh,Chandigarh,579706,MBA,Arts,Music,12,60000,04-04-2023,Inactive
+TCH000542,Yagnesh,Krish,Male,33,09-04-1993,9499601054,yagnesh.krish@yahoo.com,"41, Desai Chowk",Indore,Madhya Pradesh,562294,MCA,Mathematics,Mathematics,1,32500,28-04-2021,Active
+TCH000543,Harish,Chakrabarti,Male,36,03-02-1990,9735984884,harish.chakrabarti@school.edu,"155, Kala Chowk",Ahmedabad,Gujarat,573755,M.Sc,Arts,Music,21,82500,10-12-2014,Inactive
+TCH000544,Leela,Kumer,Female,25,08-11-2001,9902166670,leela.kumer@gmail.com,"50/96, Thaman Nagar",Hyderabad,Telangana,874951,MA,Computer Science,Information Technology,35,117500,19-01-2024,Active
+TCH000545,Bishakha,Chanda,Female,52,22-01-1974,9818281979,bishakha.chanda@school.edu,"H.No. 647, Doshi Chowk",Indore,Madhya Pradesh,129578,MA,Commerce,Business Studies,3,37500,04-11-2024,Active
+TCH000546,Tarak,Bail,Male,41,14-08-1985,9694096003,tarak.bail@outlook.com,"24, Narain Ganj",Hyderabad,Telangana,395923,MCA,Social Science,Political Science,30,105000,15-09-2024,Inactive
+TCH000547,Ethan,Jhaveri,Male,56,14-03-1970,9421089028,ethan.jhaveri@gmail.com,"H.No. 553, Jaggi Ganj",Chennai,Tamil Nadu,264335,B.Sc,Arts,Drawing,33,112500,08-01-2012,Active
+TCH000548,Ekantika,Sarraf,Female,49,15-06-1977,9160736077,ekantika.sarraf@outlook.com,"369, Chander Zila",Chennai,Tamil Nadu,898123,MBA,Mathematics,Mathematics,30,105000,08-08-2013,Active
+TCH000549,Wishi,Parmar,Female,43,21-12-1983,9563318574,wishi.parmar@school.edu,"00, Salvi Marg",Ahmedabad,Gujarat,155416,M.Tech,Science,Physics,8,50000,24-12-2025,Active
+TCH000550,Netra,Karnik,Female,55,10-11-1971,9167045023,netra.karnik@outlook.com,"02/82, Singhal Street",Ahmedabad,Gujarat,93459,M.Tech,Physical Education,Physical Education,3,37500,12-08-2018,Active
+TCH000551,Farhan,Saini,Male,32,02-04-1994,9228225120,farhan.saini@school.edu,"465, Nagi Road",Jaipur,Rajasthan,50702,B.Tech,Physical Education,Physical Education,20,80000,29-06-2018,Active
+TCH000552,Arin,Zacharia,Male,31,14-04-1995,9698221053,arin.zacharia@school.edu,"11, Shetty Chowk",Delhi,Delhi,872904,MBA,Social Science,History,30,105000,29-08-2019,Active
+TCH000553,Vrinda,Kurian,Female,38,21-04-1988,9258591779,vrinda.kurian@school.edu,"382, Kar Street",Gurugram,Haryana,164913,M.Ed,Arts,Music,27,97500,28-05-2015,Active
+TCH000554,Jeremiah,Goyal,Male,58,22-05-1968,9457988942,jeremiah.goyal@outlook.com,"52, Banerjee",Nagpur,Maharashtra,32020,B.Sc,Commerce,Accountancy,4,40000,07-10-2025,Active
+TCH000555,Kashish,Edwin,Female,25,16-03-2001,9650977539,kashish.edwin@gmail.com,"37, Lall",Jaipur,Rajasthan,148552,M.Ed,Social Science,Political Science,6,45000,25-11-2015,Inactive
+TCH000556,Onkar,Sura,Male,33,11-12-1993,9871584156,onkar.sura@yahoo.com,"21/37, Dara Zila",Patna,Bihar,254768,B.Ed,Commerce,Accountancy,30,105000,19-12-2012,Active
+TCH000557,Yashawini,Gopal,Female,43,08-07-1983,9683230358,yashawini.gopal@yahoo.com,"88/08, Zacharia Path",Hyderabad,Telangana,825212,MBA,Science,Chemistry,5,42500,11-05-2022,Active
+TCH000558,Isaiah,Doshi,Male,40,18-06-1986,9896340646,isaiah.doshi@gmail.com,"75, Mital Street",Chandigarh,Chandigarh,148439,M.Ed,Physical Education,Physical Education,14,65000,29-08-2021,Active
+TCH000559,Bhavna,Bhargava,Female,41,07-08-1985,9622723626,bhavna.bhargava@yahoo.com,"33/51, Majumdar Ganj",Nagpur,Maharashtra,619237,B.Sc,Computer Science,Information Technology,34,115000,23-12-2013,Inactive
+TCH000560,Manya,Narang,Female,54,02-04-1972,9018481973,manya.narang@gmail.com,"H.No. 18, Sha",Nagpur,Maharashtra,154064,M.Ed,Hindi,Hindi,13,62500,23-06-2013,Active
+TCH000561,Vidhi,Sandhu,Female,30,16-04-1996,9927438119,vidhi.sandhu@yahoo.com,"766, Cheema Nagar",Nagpur,Maharashtra,448564,M.Tech,Physical Education,Physical Education,3,37500,16-08-2017,Active
+TCH000562,Benjamin,Arya,Male,35,20-12-1991,9173973964,benjamin.arya@yahoo.com,"78/996, Venkataraman",Patna,Bihar,91919,MA,Social Science,History,20,80000,03-03-2013,Inactive
+TCH000563,Daniel,Khare,Male,30,17-12-1996,9599660577,daniel.khare@outlook.com,"60, Golla Ganj",Ranchi,Jharkhand,514607,M.Sc,Computer Science,Information Technology,2,35000,03-01-2026,Inactive
+TCH000564,Lajita,Parmer,Female,53,31-08-1973,9553470574,lajita.parmer@school.edu,"885, Pall Marg",Jaipur,Rajasthan,715598,MA,English,English,10,55000,22-02-2024,Inactive
+TCH000565,Jhalak,Nadig,Female,49,29-01-1977,9411659726,jhalak.nadig@gmail.com,"H.No. 75, Sarma Path",Chandigarh,Chandigarh,225013,M.Sc,Social Science,Political Science,35,117500,15-06-2021,Inactive
+TCH000566,Nilima,Toor,Female,27,18-03-1999,9848826913,nilima.toor@outlook.com,"H.No. 964, Oak Street",Bhopal,Madhya Pradesh,626149,PhD,Mathematics,Mathematics,25,92500,03-04-2021,Inactive
+TCH000567,Benjamin,Naik,Male,30,06-06-1996,9370382407,benjamin.naik@gmail.com,"33/373, Arora Street",Ranchi,Jharkhand,309776,MBA,Mathematics,Mathematics,27,97500,07-01-2021,Active
+TCH000568,Inaya,Sachar,Female,51,04-06-1975,9289696454,inaya.sachar@gmail.com,"H.No. 53, Zachariah Path",Surat,Gujarat,125389,M.Tech,Commerce,Business Studies,12,60000,30-09-2013,Active
+TCH000569,Chanakya,Tripathi,Male,28,16-08-1998,9785193583,chanakya.tripathi@outlook.com,"H.No. 90, Sarma Chowk",Chandigarh,Chandigarh,961208,M.Sc,Mathematics,Mathematics,33,112500,09-03-2019,Inactive
+TCH000570,Barkha,Palan,Female,56,08-06-1970,9721514940,barkha.palan@outlook.com,"26, Seth Ganj",Ranchi,Jharkhand,845398,M.Sc,English,English,34,115000,25-06-2018,Active
+TCH000571,Eshana,Zacharia,Female,47,25-09-1979,9950905911,eshana.zacharia@gmail.com,"62/33, Gola",Mumbai,Maharashtra,71511,M.Tech,Mathematics,Mathematics,3,37500,03-06-2018,Inactive
+TCH000572,Rishi,Reddy,Male,29,24-09-1997,9672521452,rishi.reddy@yahoo.com,"H.No. 71, Lad Street",Patna,Bihar,335157,M.Sc,Mathematics,Mathematics,14,65000,06-05-2024,Active
+TCH000573,Charvi,Viswanathan,Female,40,30-09-1986,9409080512,charvi.viswanathan@outlook.com,"00/56, Bala Road",Ranchi,Jharkhand,123972,B.Sc,Arts,Drawing,18,75000,29-08-2020,Inactive
+TCH000574,Ikbal,Pai,Male,23,15-11-2003,9129592728,ikbal.pai@yahoo.com,"09, Yogi Nagar",Noida,Uttar Pradesh,441529,MA,Commerce,Accountancy,14,65000,17-05-2020,Inactive
+TCH000575,Geetika,Chaudhry,Female,32,27-12-1994,9739295786,geetika.chaudhry@yahoo.com,"H.No. 815, Pau Ganj",Patna,Bihar,373605,PhD,Hindi,Hindi,5,42500,21-07-2012,Inactive
+TCH000576,Wakeeta,Chaudhary,Female,26,07-03-2000,9815899886,wakeeta.chaudhary@school.edu,"H.No. 52, Hora Chowk",Delhi,Delhi,666617,B.Ed,Arts,Drawing,7,47500,18-12-2011,Active
+TCH000577,Xalak,Chawla,Female,48,02-04-1978,9587964740,xalak.chawla@yahoo.com,"149, Ghose",Nagpur,Maharashtra,80046,M.Sc,Arts,Music,20,80000,04-10-2014,Active
+TCH000578,Qushi,Yogi,Female,59,09-03-1967,9068828503,qushi.yogi@yahoo.com,"23, Bora Path",Lucknow,Uttar Pradesh,739900,MBA,Arts,Drawing,30,105000,17-01-2018,Inactive
+TCH000579,Harshil,Dada,Male,37,15-03-1989,9403526356,harshil.dada@outlook.com,"293, Kuruvilla",Nagpur,Maharashtra,943460,M.Tech,Social Science,Political Science,26,95000,19-08-2018,Inactive
+TCH000580,Triveni,Purohit,Female,54,16-01-1972,9437490607,triveni.purohit@school.edu,"31/112, Bhavsar Chowk",Lucknow,Uttar Pradesh,852464,MBA,Arts,Drawing,23,87500,05-09-2020,Active
+TCH000581,Mekhala,Mane,Female,45,06-11-1981,9941163187,mekhala.mane@gmail.com,"807, Chopra Chowk",Gurugram,Haryana,306211,M.Tech,English,English,26,95000,02-09-2015,Active
+TCH000582,Urmi,Prabhakar,Female,57,25-08-1969,9727908335,urmi.prabhakar@outlook.com,"02/54, Palla Street",Hyderabad,Telangana,306624,MBA,Physical Education,Physical Education,16,70000,27-02-2020,Inactive
+TCH000583,Azad,Kar,Male,44,17-04-1982,9235707139,azad.kar@outlook.com,"22/85, Choudhury Nagar",Gurugram,Haryana,688092,B.Sc,Physical Education,Physical Education,22,85000,16-11-2023,Active
+TCH000584,Oeshi,Prabhakar,Female,30,30-10-1996,9021306090,oeshi.prabhakar@school.edu,"13/09, Borah Circle",Nagpur,Maharashtra,796496,B.Sc,Arts,Music,7,47500,17-03-2019,Inactive
+TCH000585,Kashish,Swaminathan,Female,27,03-11-1999,9945772785,kashish.swaminathan@gmail.com,"426, Dyal Road",Mumbai,Maharashtra,64207,M.Ed,Physical Education,Physical Education,32,110000,15-07-2018,Active
+TCH000586,Ishaan,Ratti,Male,60,22-11-1966,9253666777,ishaan.ratti@yahoo.com,"55, Rastogi Path",Delhi,Delhi,833339,MCA,English,English,29,102500,13-11-2014,Inactive
+TCH000587,Qabil,Sheth,Male,36,15-12-1990,9865436271,qabil.sheth@yahoo.com,"H.No. 96, Iyengar Nagar",Ranchi,Jharkhand,582686,M.Ed,Social Science,Political Science,28,100000,16-08-2014,Active
+TCH000588,Vaishnavi,Bajwa,Female,31,31-05-1995,9369249269,vaishnavi.bajwa@yahoo.com,"657, De Ganj",Jaipur,Rajasthan,599801,M.Ed,Computer Science,Computer Science,1,32500,11-12-2024,Inactive
+TCH000589,Bachittar,Chada,Male,38,09-08-1988,9000515532,bachittar.chada@school.edu,"H.No. 15, Mutti",Gurugram,Haryana,752441,MCA,Physical Education,Physical Education,25,92500,16-03-2025,Inactive
+TCH000590,Fariq,Doshi,Male,34,31-08-1992,9261896288,fariq.doshi@school.edu,"43/127, Baral Zila",Pune,Maharashtra,676720,B.Sc,Hindi,Hindi,24,90000,12-07-2021,Inactive
+TCH000591,Pratyush,Sastry,Male,31,06-01-1995,9992707955,pratyush.sastry@school.edu,"H.No. 12, Mital Street",Lucknow,Uttar Pradesh,213541,B.Sc,Mathematics,Mathematics,32,110000,04-08-2017,Active
+TCH000592,Yug,Babu,Male,49,22-08-1977,9996254384,yug.babu@school.edu,"52, Khare Nagar",Nagpur,Maharashtra,476504,MA,Physical Education,Physical Education,30,105000,25-04-2024,Inactive
+TCH000593,Vasudha,Buch,Female,45,26-04-1981,9580290904,vasudha.buch@outlook.com,"766, Madan Nagar",Ahmedabad,Gujarat,558665,MA,Physical Education,Physical Education,32,110000,22-10-2013,Inactive
+TCH000594,Prisha,Lal,Female,57,23-10-1969,9837441715,prisha.lal@yahoo.com,"H.No. 213, Goel Zila",Kolkata,West Bengal,129311,M.Ed,Mathematics,Mathematics,31,107500,20-09-2011,Inactive
+TCH000595,Abeer,Om,Male,32,27-09-1994,9912975191,abeer.om@gmail.com,"23/121, Aggarwal Zila",Bhopal,Madhya Pradesh,330165,M.Sc,Arts,Drawing,34,115000,13-03-2022,Inactive
+TCH000596,Gopal,Soni,Male,57,24-10-1969,9379274907,gopal.soni@gmail.com,"01/23, Dhawan Road",Patna,Bihar,113253,MBA,Mathematics,Mathematics,35,117500,27-04-2014,Inactive
+TCH000597,Siya,Minhas,Female,59,19-06-1967,9968436453,siya.minhas@outlook.com,"44/210, Tak Zila",Bengaluru,Karnataka,96170,B.Ed,Computer Science,Information Technology,19,77500,20-03-2024,Inactive
+TCH000598,Chanchal,Nagar,Female,26,18-11-2000,9959194575,chanchal.nagar@gmail.com,"H.No. 74, Munshi Chowk",Kochi,Kerala,392056,B.Tech,English,English,19,77500,20-06-2019,Inactive
+TCH000599,Vihaan,Nair,Male,31,16-09-1995,9677722660,vihaan.nair@yahoo.com,"H.No. 62, Pau Marg",Lucknow,Uttar Pradesh,622923,B.Tech,Social Science,Political Science,9,52500,03-03-2013,Inactive
+TCH000600,Abhiram,Raman,Male,30,05-11-1996,9724530762,abhiram.raman@outlook.com,"43/37, Tata",Ahmedabad,Gujarat,627051,B.Tech,English,English,24,90000,10-09-2012,Active
+TCH000601,Ojasvi,Sood,Female,34,27-09-1992,9942387367,ojasvi.sood@outlook.com,"H.No. 25, Sanghvi Road",Jaipur,Rajasthan,928455,MBA,Computer Science,Computer Science,10,55000,15-04-2025,Inactive
+TCH000602,Eesha,Pingle,Female,38,04-12-1988,9971075633,eesha.pingle@gmail.com,"35/748, Narula Path",Chennai,Tamil Nadu,259399,B.Tech,English,English,23,87500,03-08-2015,Active
+TCH000603,Jeet,Suresh,Male,33,26-08-1993,9970581629,jeet.suresh@outlook.com,"H.No. 877, Lata",Hyderabad,Telangana,763425,MCA,Arts,Music,31,107500,23-12-2025,Inactive
+TCH000604,Bhanumati,Som,Female,39,16-03-1987,9330559782,bhanumati.som@school.edu,"H.No. 75, Yadav",Chandigarh,Chandigarh,399140,MCA,Physical Education,Physical Education,19,77500,26-01-2024,Inactive
+TCH000605,Gunbir,Viswanathan,Male,29,30-09-1997,9843660443,gunbir.viswanathan@yahoo.com,"H.No. 00, Brar Marg",Kolkata,West Bengal,727682,B.Tech,Physical Education,Physical Education,22,85000,29-08-2021,Active
+TCH000606,Vamakshi,Murthy,Female,60,20-07-1966,9147439742,vamakshi.murthy@yahoo.com,"H.No. 01, Narain Nagar",Chennai,Tamil Nadu,525680,B.Sc,Hindi,Hindi,34,115000,03-04-2022,Inactive
+TCH000607,Teerth,Naik,Male,23,04-02-2003,9625904599,teerth.naik@gmail.com,"02/71, Dey Zila",Delhi,Delhi,182315,MBA,Physical Education,Physical Education,34,115000,18-08-2017,Inactive
+TCH000608,Omkaar,Bumb,Male,41,09-05-1985,9651768086,omkaar.bumb@gmail.com,"28/137, D’Alia Street",Surat,Gujarat,330800,PhD,Mathematics,Mathematics,6,45000,29-06-2022,Active
+TCH000609,Isaiah,Srinivas,Male,30,14-02-1996,9003322855,isaiah.srinivas@gmail.com,"60/847, Sachdeva Nagar",Nagpur,Maharashtra,39033,B.Sc,English,English,12,60000,21-06-2021,Inactive
+TCH000610,Xalak,Amble,Female,52,05-12-1974,9519582632,xalak.amble@yahoo.com,"94/485, Rama Circle",Lucknow,Uttar Pradesh,394535,B.Tech,Arts,Music,28,100000,26-12-2015,Active
+TCH000611,Ronith,Dar,Male,40,01-02-1986,9470798632,ronith.dar@yahoo.com,"H.No. 613, Misra Ganj",Hyderabad,Telangana,945703,B.Tech,Physical Education,Physical Education,4,40000,14-03-2021,Active
+TCH000612,Lajita,Kalla,Female,27,09-09-1999,9804032537,lajita.kalla@gmail.com,"57/692, Srinivasan Chowk",Surat,Gujarat,319100,B.Sc,Physical Education,Physical Education,32,110000,03-02-2022,Inactive
+TCH000613,Aryan,Apte,Male,29,15-08-1997,9404769210,aryan.apte@gmail.com,"365, Mammen Zila",Bhopal,Madhya Pradesh,40142,PhD,Science,Physics,5,42500,10-01-2016,Inactive
+TCH000614,Vasatika,Jayaraman,Female,24,12-09-2002,9107201137,vasatika.jayaraman@yahoo.com,"H.No. 09, Bhatnagar Chowk",Pune,Maharashtra,316600,B.Sc,Mathematics,Mathematics,25,92500,07-01-2020,Inactive
+TCH000615,Upma,Shroff,Female,59,02-01-1967,9620901447,upma.shroff@school.edu,"H.No. 04, Keer Ganj",Chandigarh,Chandigarh,9687,M.Ed,Arts,Music,28,100000,11-01-2025,Active
+TCH000616,Jack,Batta,Male,47,19-12-1979,9451957782,jack.batta@yahoo.com,"58/825, Ray Path",Kochi,Kerala,965754,M.Tech,Science,Biology,35,117500,25-01-2014,Inactive
+TCH000617,Yachana,Reddy,Female,26,19-11-2000,9561942557,yachana.reddy@school.edu,"20/58, Om Street",Lucknow,Uttar Pradesh,923616,B.Tech,Computer Science,Information Technology,6,45000,16-07-2026,Active
+TCH000618,Daksh,Thaker,Male,58,21-01-1968,9808190482,daksh.thaker@gmail.com,"57/155, Rana Circle",Hyderabad,Telangana,395613,M.Tech,Hindi,Hindi,25,92500,14-06-2022,Inactive
+TCH000619,Utkarsh,Dugal,Male,51,08-04-1975,9308172143,utkarsh.dugal@outlook.com,"H.No. 38, Halder Zila",Pune,Maharashtra,4132,MBA,Mathematics,Mathematics,2,35000,20-08-2025,Inactive
+TCH000620,Balendra,Bhavsar,Male,57,26-11-1969,9471656094,balendra.bhavsar@gmail.com,"53, Sangha Road",Patna,Bihar,990707,M.Tech,Arts,Music,2,35000,29-12-2016,Active
+TCH000621,Pushti,Balasubramanian,Female,25,27-07-2001,9476816995,pushti.balasubramanian@outlook.com,"H.No. 607, Soman Zila",Mumbai,Maharashtra,811317,PhD,Hindi,Hindi,35,117500,07-01-2018,Active
+TCH000622,Om,Khurana,Male,25,14-03-2001,9970548739,om.khurana@outlook.com,"H.No. 029, Toor Nagar",Kochi,Kerala,182749,B.Sc,Mathematics,Mathematics,3,37500,28-02-2018,Active
+TCH000623,Arjun,Kulkarni,Male,26,06-06-2000,9918727420,arjun.kulkarni@gmail.com,"56/12, Issac Zila",Mumbai,Maharashtra,730626,M.Ed,Arts,Drawing,5,42500,20-04-2012,Inactive
+TCH000624,Matthew,Goswami,Male,27,14-04-1999,9359737112,matthew.goswami@gmail.com,"990, Taneja Chowk",Bengaluru,Karnataka,608581,PhD,Computer Science,Information Technology,21,82500,05-09-2018,Active
+TCH000625,Vritti,Bandi,Female,36,24-01-1990,9468611145,vritti.bandi@gmail.com,"83, Dara Street",Gurugram,Haryana,219237,B.Tech,English,English,5,42500,13-10-2022,Active
+TCH000626,Ridhi,Lall,Female,33,23-12-1993,9712961803,ridhi.lall@outlook.com,"426, Prabhu Nagar",Kolkata,West Bengal,801849,PhD,Commerce,Accountancy,29,102500,31-07-2020,Active
+TCH000627,Aayush,Mitter,Male,29,20-11-1997,9253733777,aayush.mitter@school.edu,"H.No. 268, Bobal Circle",Nagpur,Maharashtra,282178,M.Ed,Physical Education,Physical Education,2,35000,16-10-2012,Active
+TCH000628,Fitan,Koshy,Male,34,15-02-1992,9653460605,fitan.koshy@outlook.com,"H.No. 356, Kar Chowk",Gurugram,Haryana,798623,M.Sc,Social Science,Economics,31,107500,29-09-2021,Active
+TCH000629,Yoshita,Mani,Female,56,19-08-1970,9716906181,yoshita.mani@outlook.com,"05/464, Om Chowk",Bengaluru,Karnataka,895478,MBA,Hindi,Hindi,3,37500,09-11-2019,Active
+TCH000630,Sanya,Devan,Female,45,03-08-1981,9751758891,sanya.devan@gmail.com,"44/498, Munshi Ganj",Delhi,Delhi,393543,MA,Commerce,Accountancy,13,62500,08-08-2025,Active
+TCH000631,Oviya,Vasa,Female,57,17-09-1969,9644963924,oviya.vasa@gmail.com,"58/853, Venkatesh Chowk",Indore,Madhya Pradesh,143395,M.Sc,Arts,Drawing,18,75000,02-09-2014,Active
+TCH000632,Yuvraj,Prasad,Male,53,12-09-1973,9367497852,yuvraj.prasad@yahoo.com,"14/16, Ramaswamy Circle",Ahmedabad,Gujarat,134778,B.Tech,English,English,4,40000,26-06-2021,Active
+TCH000633,Manya,Vaidya,Female,39,21-06-1987,9963406791,manya.vaidya@gmail.com,"65, Dey Zila",Nagpur,Maharashtra,150014,MA,Arts,Drawing,7,47500,20-05-2013,Active
+TCH000634,Krish,Datta,Male,24,06-09-2002,9163090015,krish.datta@school.edu,"H.No. 63, Kannan Ganj",Chandigarh,Chandigarh,853208,PhD,Science,Physics,16,70000,29-06-2021,Inactive
+TCH000635,Nitara,Kannan,Female,35,13-12-1991,9263890219,nitara.kannan@outlook.com,"11, Ray Ganj",Ranchi,Jharkhand,379223,M.Ed,Hindi,Hindi,21,82500,23-04-2016,Active
+TCH000636,Damyanti,Aggarwal,Female,35,12-07-1991,9346996733,damyanti.aggarwal@gmail.com,"H.No. 677, Rajagopalan Street",Indore,Madhya Pradesh,84376,MCA,Science,Chemistry,32,110000,27-12-2024,Active
+TCH000637,Onveer,Nagy,Male,52,02-04-1974,9078967935,onveer.nagy@outlook.com,"19/626, Kamdar Ganj",Hyderabad,Telangana,564343,M.Tech,Computer Science,Computer Science,30,105000,04-01-2018,Inactive
+TCH000638,Wahab,Bajwa,Male,44,07-03-1982,9931706955,wahab.bajwa@gmail.com,"H.No. 767, Chakraborty Marg",Jaipur,Rajasthan,453454,MBA,Mathematics,Mathematics,9,52500,12-09-2019,Inactive
+TCH000639,Gaurangi,Ganguly,Female,33,25-06-1993,9398983065,gaurangi.ganguly@outlook.com,"121, Bedi",Indore,Madhya Pradesh,184724,M.Ed,Social Science,Geography,11,57500,19-12-2013,Inactive
+TCH000640,Urmi,Mallick,Female,36,30-10-1990,9236428131,urmi.mallick@school.edu,"24/87, Ganesh Marg",Kochi,Kerala,39111,M.Sc,Arts,Music,1,32500,18-02-2016,Active
+TCH000641,Hemal,Walla,Female,50,23-10-1976,9178522823,hemal.walla@gmail.com,"H.No. 24, Bail Circle",Indore,Madhya Pradesh,622072,B.Ed,English,English,27,97500,16-12-2025,Inactive
+TCH000642,Dominic,Khurana,Male,50,28-09-1976,9959473721,dominic.khurana@school.edu,"901, Deshpande Marg",Hyderabad,Telangana,478768,M.Sc,Arts,Drawing,29,102500,07-10-2020,Active
+TCH000643,Saksham,Vohra,Male,49,22-04-1977,9785996486,saksham.vohra@gmail.com,"72/03, Pillai Zila",Pune,Maharashtra,196664,B.Ed,Computer Science,Information Technology,16,70000,29-11-2017,Inactive
+TCH000644,Amaira,Murty,Female,33,27-12-1993,9730362792,amaira.murty@outlook.com,"32, Karan Nagar",Chennai,Tamil Nadu,476775,MCA,Mathematics,Mathematics,30,105000,14-01-2015,Active
+TCH000645,Vedika,De,Female,52,27-12-1974,9603214505,vedika.de@gmail.com,"61, Menon",Delhi,Delhi,887071,B.Tech,Science,Chemistry,22,85000,21-07-2017,Inactive
+TCH000646,Oni,Hari,Female,57,22-10-1969,9482012840,oni.hari@gmail.com,"38/50, Raval Chowk",Surat,Gujarat,975954,MA,Science,Biology,22,85000,25-10-2017,Inactive
+TCH000647,Atharv,Varughese,Male,30,15-07-1996,9917768089,atharv.varughese@yahoo.com,"657, Dhawan Road",Kolkata,West Bengal,319646,B.Sc,Arts,Drawing,24,90000,21-04-2015,Active
+TCH000648,Ansh,Basu,Male,31,21-06-1995,9402369362,ansh.basu@outlook.com,"94/30, Gade Zila",Indore,Madhya Pradesh,471372,M.Sc,Commerce,Accountancy,31,107500,31-12-2022,Inactive
+TCH000649,Xiti,Comar,Female,40,15-09-1986,9175957498,xiti.comar@yahoo.com,"58/298, Korpal Road",Bengaluru,Karnataka,67458,M.Tech,Social Science,History,5,42500,01-09-2016,Inactive
+TCH000650,Yahvi,Ravel,Female,55,27-09-1971,9094412833,yahvi.ravel@yahoo.com,"21, Tiwari Circle",Mumbai,Maharashtra,666954,M.Ed,Arts,Music,29,102500,08-12-2012,Active
+TCH000651,Keya,Gaba,Female,28,11-02-1998,9971506662,keya.gaba@gmail.com,"05, Dani Path",Hyderabad,Telangana,377693,B.Sc,English,English,5,42500,14-06-2018,Inactive
+TCH000652,Tanveer,Keer,Male,32,12-09-1994,9439252959,tanveer.keer@school.edu,"H.No. 111, Doctor Nagar",Pune,Maharashtra,712007,MA,Hindi,Hindi,19,77500,30-07-2014,Active
+TCH000653,Anamika,Deol,Female,45,04-08-1981,9455910245,anamika.deol@gmail.com,"H.No. 910, Acharya",Chennai,Tamil Nadu,267149,B.Ed,Mathematics,Mathematics,13,62500,06-07-2016,Active
+TCH000654,Zansi,Bora,Female,49,24-10-1977,9942179428,zansi.bora@school.edu,"93, Balay Road",Ranchi,Jharkhand,527758,MBA,Computer Science,Information Technology,34,115000,07-10-2016,Inactive
+TCH000655,Manan,Rattan,Male,42,28-03-1984,9634533722,manan.rattan@yahoo.com,"H.No. 091, Chokshi Street",Bhopal,Madhya Pradesh,221455,B.Ed,Hindi,Hindi,24,90000,30-05-2021,Active
+TCH000656,Kashvi,Subramaniam,Female,41,22-08-1985,9661894370,kashvi.subramaniam@outlook.com,"635, Bawa Zila",Ahmedabad,Gujarat,462776,B.Sc,English,English,12,60000,20-11-2024,Active
+TCH000657,Neel,Sengupta,Male,30,22-01-1996,9256592024,neel.sengupta@yahoo.com,"H.No. 752, Dey Nagar",Ranchi,Jharkhand,897432,B.Sc,English,English,17,72500,31-08-2018,Active
+TCH000658,Anirudh,Andra,Male,43,26-06-1983,9559550178,anirudh.andra@outlook.com,"258, Wali Road",Pune,Maharashtra,899936,MA,Computer Science,Information Technology,35,117500,25-08-2024,Inactive
+TCH000659,Anmol,Sha,Male,24,27-07-2002,9984870450,anmol.sha@outlook.com,"17/67, Kashyap",Kochi,Kerala,937440,B.Ed,English,English,21,82500,14-06-2025,Inactive
+TCH000660,Jyoti,Kumar,Female,53,29-05-1973,9640830373,jyoti.kumar@gmail.com,"H.No. 601, Wason Road",Gurugram,Haryana,84907,MBA,English,English,22,85000,05-06-2021,Active
+TCH000661,Hredhaan,Walla,Male,58,29-02-1968,9841368528,hredhaan.walla@school.edu,"H.No. 615, Srinivasan Ganj",Patna,Bihar,124244,M.Tech,Mathematics,Mathematics,15,67500,17-08-2018,Active
+TCH000662,Gaurika,Sandhu,Female,26,07-11-2000,9325144881,gaurika.sandhu@outlook.com,"103, Madan Zila",Surat,Gujarat,175188,B.Ed,Commerce,Accountancy,18,75000,22-06-2019,Active
+TCH000663,Yashodhara,Das,Female,28,20-09-1998,9794151526,yashodhara.das@gmail.com,"40/91, Gaba Zila",Hyderabad,Telangana,528837,M.Tech,Hindi,Hindi,21,82500,09-06-2024,Inactive
+TCH000664,Parth,Balan,Male,50,08-07-1976,9566186323,parth.balan@yahoo.com,"13/78, Ram Chowk",Hyderabad,Telangana,530073,M.Tech,Computer Science,Computer Science,19,77500,15-08-2011,Inactive
+TCH000665,Raagini,Badal,Female,58,14-02-1968,9556057121,raagini.badal@yahoo.com,"27/78, Oak Circle",Surat,Gujarat,905348,B.Sc,Arts,Music,29,102500,17-07-2025,Inactive
+TCH000666,Unnati,Memon,Female,31,28-10-1995,9010424624,unnati.memon@yahoo.com,"18, Borde Path",Nagpur,Maharashtra,446004,MBA,Science,Physics,14,65000,17-02-2017,Inactive
+TCH000667,George,Chander,Male,60,12-07-1966,9289915114,george.chander@school.edu,"H.No. 12, Kala",Lucknow,Uttar Pradesh,304488,B.Sc,Mathematics,Mathematics,18,75000,05-03-2026,Inactive
+TCH000668,Balveer,Mishra,Male,35,06-04-1991,9841604615,balveer.mishra@yahoo.com,"02/119, Chhabra Nagar",Hyderabad,Telangana,75681,PhD,Social Science,Economics,3,37500,20-01-2016,Inactive
+TCH000669,Gauri,Kota,Female,58,25-08-1968,9152291073,gauri.kota@yahoo.com,"836, Virk Nagar",Indore,Madhya Pradesh,937830,B.Tech,Mathematics,Mathematics,10,55000,13-11-2018,Inactive
+TCH000670,Hitesh,Rama,Male,41,02-08-1985,9384526969,hitesh.rama@gmail.com,"H.No. 39, Salvi Zila",Ahmedabad,Gujarat,970169,B.Tech,Arts,Drawing,2,35000,22-10-2014,Inactive
+TCH000671,Jonathan,Dave,Male,46,24-10-1980,9929132033,jonathan.dave@gmail.com,"16/234, Agate Zila",Kochi,Kerala,106153,M.Tech,Physical Education,Physical Education,31,107500,01-03-2019,Active
+TCH000672,Eshana,Din,Female,33,25-10-1993,9155668473,eshana.din@outlook.com,"653, Suri Ganj",Jaipur,Rajasthan,460406,M.Tech,English,English,30,105000,11-06-2019,Active
+TCH000673,Fariq,Bhat,Male,40,04-07-1986,9078436142,fariq.bhat@yahoo.com,"H.No. 26, Solanki Nagar",Bengaluru,Karnataka,975437,MA,Computer Science,Computer Science,19,77500,22-12-2014,Active
+TCH000674,Lakshit,Sood,Male,34,18-02-1992,9642737203,lakshit.sood@yahoo.com,"38, Dhillon Circle",Nagpur,Maharashtra,458414,B.Tech,English,English,21,82500,22-03-2026,Inactive
+TCH000675,Mohammed,Raval,Male,57,24-10-1969,9019134438,mohammed.raval@yahoo.com,"78/020, Saini Path",Kolkata,West Bengal,73214,M.Tech,English,English,9,52500,27-10-2023,Inactive
+TCH000676,Unnati,Krishnamurthy,Female,44,25-03-1982,9493699951,unnati.krishnamurthy@outlook.com,"93, Nair Ganj",Mumbai,Maharashtra,557385,M.Sc,Hindi,Hindi,33,112500,12-12-2019,Active
+TCH000677,Jhalak,Sankar,Female,52,09-02-1974,9801192360,jhalak.sankar@yahoo.com,"68, Chauhan Zila",Mumbai,Maharashtra,233351,B.Tech,English,English,31,107500,06-03-2012,Inactive
+TCH000678,Kabir,Apte,Male,51,02-11-1975,9961497315,kabir.apte@gmail.com,"11/49, Khosla Circle",Chandigarh,Chandigarh,748207,M.Ed,Computer Science,Computer Science,20,80000,16-06-2025,Active
+TCH000679,Hritik,Sabharwal,Male,32,19-12-1994,9511893940,hritik.sabharwal@outlook.com,"55/782, Chatterjee Nagar",Indore,Madhya Pradesh,432230,M.Ed,Social Science,Geography,14,65000,07-01-2024,Inactive
+TCH000680,Gaurav,Hayre,Male,27,10-01-1999,9332470739,gaurav.hayre@gmail.com,"H.No. 135, Sankaran Road",Kochi,Kerala,127602,B.Ed,Physical Education,Physical Education,13,62500,05-12-2017,Active
+TCH000681,Anika,Walia,Female,30,09-05-1996,9261123126,anika.walia@gmail.com,"32, Venkatesh Road",Jaipur,Rajasthan,729893,M.Ed,Science,Chemistry,1,32500,13-03-2019,Active
+TCH000682,Simon,Gera,Male,34,09-12-1992,9974549303,simon.gera@yahoo.com,"H.No. 68, Chand Chowk",Kolkata,West Bengal,203818,PhD,Mathematics,Mathematics,10,55000,17-09-2019,Inactive
+TCH000683,Siya,Deshmukh,Female,33,14-09-1993,9082832308,siya.deshmukh@gmail.com,"881, Vohra Path",Nagpur,Maharashtra,445822,MA,Hindi,Hindi,7,47500,21-04-2012,Active
+TCH000684,Tanay,Swaminathan,Male,41,29-03-1985,9323182971,tanay.swaminathan@school.edu,"81/572, Nazareth Road",Noida,Uttar Pradesh,1,M.Tech,Mathematics,Mathematics,14,65000,15-01-2017,Active
+TCH000685,Gayathri,Bumb,Female,29,03-04-1997,9137178509,gayathri.bumb@outlook.com,"25/561, Mann Circle",Kolkata,West Bengal,421829,MCA,Physical Education,Physical Education,14,65000,03-12-2022,Active
+TCH000686,Waida,Mani,Female,30,26-08-1996,9781224890,waida.mani@yahoo.com,"70, Saran Circle",Mumbai,Maharashtra,9004,B.Tech,Commerce,Accountancy,32,110000,26-09-2015,Active
+TCH000687,Ranbir,Pai,Male,43,10-09-1983,9515848266,ranbir.pai@yahoo.com,"624, Kari Circle",Mumbai,Maharashtra,505429,MBA,Physical Education,Physical Education,30,105000,10-12-2017,Active
+TCH000688,Anvi,Baral,Female,41,08-08-1985,9706336998,anvi.baral@outlook.com,"50/98, Dass Street",Surat,Gujarat,40164,B.Ed,Science,Chemistry,24,90000,04-10-2025,Inactive
+TCH000689,David,Wadhwa,Male,48,13-08-1978,9044287738,david.wadhwa@school.edu,"38, Ratta Zila",Chandigarh,Chandigarh,321269,MCA,Science,Physics,10,55000,02-02-2023,Active
+TCH000690,Manbir,Garde,Male,27,06-07-1999,9894642036,manbir.garde@gmail.com,"H.No. 86, Chawla Ganj",Surat,Gujarat,417064,M.Sc,Computer Science,Computer Science,26,95000,20-04-2022,Inactive
+TCH000691,Saumya,Dugar,Female,40,25-10-1986,9554026355,saumya.dugar@school.edu,"H.No. 30, Singhal Zila",Gurugram,Haryana,464489,PhD,Social Science,Economics,23,87500,01-06-2025,Inactive
+TCH000692,Zilmil,Tiwari,Female,55,23-05-1971,9031538882,zilmil.tiwari@yahoo.com,"H.No. 27, Bhatia",Pune,Maharashtra,40433,MBA,Arts,Drawing,8,50000,27-03-2015,Inactive
+TCH000693,Hemang,Pant,Male,31,16-01-1995,9384951632,hemang.pant@gmail.com,"H.No. 197, Shukla Circle",Mumbai,Maharashtra,809339,B.Sc,Mathematics,Mathematics,32,110000,10-02-2013,Inactive
+TCH000694,Ira,Tailor,Female,32,05-06-1994,9326530601,ira.tailor@school.edu,"87/56, Shenoy Zila",Nagpur,Maharashtra,880023,MBA,Science,Physics,34,115000,06-07-2025,Active
+TCH000695,Amara,Balan,Female,54,08-09-1972,9915618298,amara.balan@gmail.com,"657, Lalla Chowk",Chandigarh,Chandigarh,916093,B.Ed,Social Science,Political Science,35,117500,22-03-2018,Inactive
+TCH000696,Qarin,Pal,Male,47,19-08-1979,9201491189,qarin.pal@gmail.com,"H.No. 843, Ranganathan Ganj",Ranchi,Jharkhand,509263,B.Ed,Physical Education,Physical Education,30,105000,17-06-2014,Active
+TCH000697,Gaurangi,Kale,Female,33,09-09-1993,9998213745,gaurangi.kale@school.edu,"11, Bansal Road",Bengaluru,Karnataka,288605,M.Ed,English,English,25,92500,13-04-2022,Inactive
+TCH000698,Aishani,Nazareth,Female,53,15-10-1973,9376660811,aishani.nazareth@yahoo.com,"00, Bhakta Ganj",Ahmedabad,Gujarat,566910,MBA,Commerce,Accountancy,26,95000,16-02-2018,Inactive
+TCH000699,Ganga,Shah,Female,41,14-06-1985,9153123455,ganga.shah@yahoo.com,"88, Sarin Street",Jaipur,Rajasthan,776829,M.Tech,Mathematics,Mathematics,9,52500,22-02-2015,Active
+TCH000700,Zaitra,Lalla,Female,47,19-02-1979,9401348087,zaitra.lalla@yahoo.com,"H.No. 43, Wadhwa Chowk",Bengaluru,Karnataka,603359,B.Ed,Computer Science,Information Technology,27,97500,14-11-2023,Active
+TCH000701,David,Bera,Male,38,27-11-1988,9157090859,david.bera@yahoo.com,"H.No. 49, Babu Street",Patna,Bihar,492699,M.Ed,Science,Biology,5,42500,03-03-2022,Inactive
+TCH000702,Shivansh,Prashad,Male,24,03-10-2002,9489971842,shivansh.prashad@school.edu,"69/32, Chauhan Path",Ranchi,Jharkhand,84993,B.Tech,Mathematics,Mathematics,28,100000,15-07-2014,Active
+TCH000703,Ikshita,Chokshi,Female,60,12-01-1966,9234266980,ikshita.chokshi@gmail.com,"08/72, Dalal Marg",Ranchi,Jharkhand,607234,MBA,Physical Education,Physical Education,21,82500,10-02-2021,Active
+TCH000704,Ishaan,Venkatesh,Male,44,12-09-1982,9935953828,ishaan.venkatesh@yahoo.com,"H.No. 05, Dalal Marg",Chandigarh,Chandigarh,996508,MCA,Computer Science,Computer Science,20,80000,30-03-2025,Active
+TCH000705,Falak,Ravi,Female,27,02-10-1999,9958264186,falak.ravi@yahoo.com,"H.No. 61, Aurora Ganj",Surat,Gujarat,612385,PhD,Social Science,Political Science,4,40000,12-04-2021,Inactive
+TCH000706,Om,Dara,Male,28,24-10-1998,9434682394,om.dara@school.edu,"00/273, Ahuja Nagar",Mumbai,Maharashtra,966101,MCA,Computer Science,Information Technology,5,42500,27-09-2025,Active
+TCH000707,Sara,Thakur,Female,27,30-11-1999,9311395001,sara.thakur@yahoo.com,"09/41, Bora Road",Patna,Bihar,76283,M.Sc,Commerce,Business Studies,28,100000,22-05-2026,Inactive
+TCH000708,Vaishnavi,Sabharwal,Female,39,16-11-1987,9205344077,vaishnavi.sabharwal@outlook.com,"46/20, Dey Chowk",Chandigarh,Chandigarh,629250,PhD,Arts,Drawing,2,35000,02-01-2021,Inactive
+TCH000709,Chakradhar,Swamy,Male,52,18-05-1974,9760299140,chakradhar.swamy@outlook.com,"84/13, Jain Ganj",Noida,Uttar Pradesh,312552,M.Tech,Physical Education,Physical Education,34,115000,02-01-2015,Inactive
+TCH000710,Orinder,Rattan,Male,38,18-03-1988,9178170321,orinder.rattan@gmail.com,"20/61, Sami Ganj",Patna,Bihar,852778,M.Sc,Physical Education,Physical Education,21,82500,24-04-2021,Inactive
+TCH000711,Pooja,Puri,Female,41,27-11-1985,9133718444,pooja.puri@outlook.com,"29/502, Menon Marg",Ahmedabad,Gujarat,164403,M.Ed,Social Science,Geography,26,95000,30-03-2019,Active
+TCH000712,Harsh,Krishna,Male,24,06-05-2002,9167812778,harsh.krishna@school.edu,"102, Swamy Zila",Patna,Bihar,134862,B.Ed,Arts,Music,28,100000,18-04-2021,Active
+TCH000713,Onkar,Swamy,Male,40,11-03-1986,9973638318,onkar.swamy@gmail.com,"56/05, Sengupta Ganj",Delhi,Delhi,798661,MBA,Social Science,Political Science,12,60000,10-04-2019,Active
+TCH000714,William,Bhat,Male,28,10-06-1998,9673682050,william.bhat@yahoo.com,"21/22, Palla Ganj",Nagpur,Maharashtra,216505,M.Ed,Social Science,History,27,97500,22-09-2020,Inactive
+TCH000715,Udarsh,Cheema,Male,38,27-02-1988,9469218219,udarsh.cheema@yahoo.com,"H.No. 96, Baral Chowk",Gurugram,Haryana,369984,MBA,Commerce,Accountancy,34,115000,18-11-2024,Active
+TCH000716,Abhiram,Dutt,Male,30,09-06-1996,9205093869,abhiram.dutt@outlook.com,"42/49, Vala Path",Ranchi,Jharkhand,145788,B.Sc,Physical Education,Physical Education,28,100000,07-05-2019,Active
+TCH000717,Andrew,Sastry,Male,36,21-05-1990,9152386767,andrew.sastry@school.edu,"20/97, Rai Road",Chennai,Tamil Nadu,917798,MA,Physical Education,Physical Education,4,40000,08-12-2019,Inactive
+TCH000718,Rehaan,Doctor,Male,43,07-10-1983,9996872258,rehaan.doctor@outlook.com,"08, Viswanathan Path",Bengaluru,Karnataka,623504,M.Tech,Arts,Drawing,18,75000,24-01-2012,Inactive
+TCH000719,Radha,Ramakrishnan,Female,42,11-01-1984,9695790012,radha.ramakrishnan@yahoo.com,"25/54, Gopal Road",Nagpur,Maharashtra,796325,MA,Mathematics,Mathematics,16,70000,13-08-2025,Inactive
+TCH000720,Nandini,Grewal,Female,46,16-12-1980,9328946338,nandini.grewal@school.edu,"H.No. 62, Buch Road",Mumbai,Maharashtra,285725,B.Ed,Commerce,Accountancy,29,102500,05-03-2018,Inactive
+TCH000721,Geetika,Garg,Female,42,16-02-1984,9693358951,geetika.garg@school.edu,"18/65, Bal Path",Indore,Madhya Pradesh,846850,M.Tech,Social Science,Geography,11,57500,06-12-2021,Inactive
+TCH000722,Naveen,Sura,Male,40,11-02-1986,9443034918,naveen.sura@school.edu,"H.No. 797, Batta Street",Kochi,Kerala,859340,M.Ed,Arts,Music,22,85000,07-01-2013,Active
+TCH000723,Rajata,Kade,Female,55,03-02-1971,9641547155,rajata.kade@gmail.com,"H.No. 325, Kala",Kolkata,West Bengal,781367,B.Ed,Physical Education,Physical Education,30,105000,16-01-2026,Active
+TCH000724,Nitara,Bath,Female,31,02-01-1995,9094214105,nitara.bath@gmail.com,"69, Dara Circle",Hyderabad,Telangana,809270,M.Ed,Hindi,Hindi,21,82500,06-03-2016,Active
+TCH000725,Pranit,Dayal,Male,56,29-11-1970,9388856225,pranit.dayal@school.edu,"05, Toor",Pune,Maharashtra,787442,B.Sc,Physical Education,Physical Education,29,102500,27-11-2013,Inactive
+TCH000726,Yatin,Nazareth,Male,60,17-06-1966,9854859655,yatin.nazareth@yahoo.com,"824, Dani",Patna,Bihar,650200,B.Sc,Hindi,Hindi,27,97500,14-04-2012,Inactive
+TCH000727,Garima,Mohanty,Female,59,25-04-1967,9539313215,garima.mohanty@school.edu,"H.No. 305, Srivastava Path",Delhi,Delhi,836821,M.Sc,Mathematics,Mathematics,6,45000,21-05-2016,Inactive
+TCH000728,Max,Mane,Male,26,24-07-2000,9889669972,max.mane@gmail.com,"36/774, Doctor Marg",Nagpur,Maharashtra,258254,M.Tech,Physical Education,Physical Education,10,55000,11-02-2015,Active
+TCH000729,Bakhshi,Vora,Male,23,27-09-2003,9328123123,bakhshi.vora@outlook.com,"04/910, Anand Marg",Bengaluru,Karnataka,836472,M.Sc,Arts,Music,8,50000,10-01-2015,Active
+TCH000730,Vedika,Pai,Female,41,11-09-1985,9082768172,vedika.pai@outlook.com,"H.No. 77, Lad Path",Hyderabad,Telangana,847262,B.Tech,English,English,14,65000,26-03-2026,Active
+TCH000731,Anamika,Nanda,Female,34,28-07-1992,9291876831,anamika.nanda@outlook.com,"H.No. 827, Singh Zila",Pune,Maharashtra,173373,PhD,Mathematics,Mathematics,17,72500,27-02-2021,Inactive
+TCH000732,Girik,Balakrishnan,Male,46,25-10-1980,9522299936,girik.balakrishnan@outlook.com,"H.No. 659, Mitter Zila",Chennai,Tamil Nadu,882325,M.Tech,Science,Physics,31,107500,02-09-2022,Inactive
+TCH000733,Qabil,Konda,Male,47,29-12-1979,9983584461,qabil.konda@gmail.com,"77/326, Kota Road",Bengaluru,Karnataka,954497,B.Ed,Social Science,History,7,47500,14-12-2021,Inactive
+TCH000734,Dalbir,Gole,Male,53,01-07-1973,9799702927,dalbir.gole@school.edu,"053, Sidhu",Nagpur,Maharashtra,137529,B.Tech,Mathematics,Mathematics,17,72500,20-01-2021,Inactive
+TCH000735,Yochana,Kibe,Female,31,14-10-1995,9220125608,yochana.kibe@school.edu,"004, Suresh Circle",Jaipur,Rajasthan,888975,M.Tech,English,English,11,57500,09-03-2023,Inactive
+TCH000736,Henry,Pradhan,Male,28,12-06-1998,9852386003,henry.pradhan@gmail.com,"H.No. 43, Bumb Marg",Chandigarh,Chandigarh,171523,M.Tech,Physical Education,Physical Education,17,72500,23-05-2026,Active
+TCH000737,Chakradhar,Bajaj,Male,54,23-05-1972,9292950143,chakradhar.bajaj@yahoo.com,"H.No. 83, Hegde Nagar",Kolkata,West Bengal,967139,MA,Physical Education,Physical Education,17,72500,23-01-2020,Inactive
+TCH000738,Charita,Contractor,Female,33,11-06-1993,9260221321,charita.contractor@outlook.com,"72, Contractor Nagar",Kochi,Kerala,116612,B.Sc,English,English,4,40000,18-08-2014,Active
+TCH000739,Ansh,Dara,Male,34,19-01-1992,9907258733,ansh.dara@school.edu,"H.No. 493, Rai Marg",Kochi,Kerala,380274,M.Ed,Social Science,Geography,30,105000,07-10-2024,Inactive
+TCH000740,Charles,Doctor,Male,51,02-07-1975,9421140868,charles.doctor@gmail.com,"H.No. 09, Desai Path",Noida,Uttar Pradesh,946209,B.Sc,Arts,Music,32,110000,07-11-2014,Active
+TCH000741,Rajeshri,Palla,Female,28,15-04-1998,9610399529,rajeshri.palla@yahoo.com,"H.No. 137, Dhar Zila",Patna,Bihar,365858,PhD,English,English,33,112500,17-10-2017,Active
+TCH000742,Rishi,Mohanty,Male,56,20-10-1970,9230412027,rishi.mohanty@school.edu,"15, Edwin",Ahmedabad,Gujarat,387402,M.Ed,Physical Education,Physical Education,16,70000,30-09-2021,Inactive
+TCH000743,Azaan,Savant,Male,41,15-12-1985,9166906322,azaan.savant@yahoo.com,"15/54, Amble Street",Mumbai,Maharashtra,403010,B.Sc,Physical Education,Physical Education,7,47500,14-01-2022,Active
+TCH000744,Pratyush,Ravi,Male,52,29-12-1974,9797564915,pratyush.ravi@yahoo.com,"55/46, Koshy Street",Kochi,Kerala,712476,B.Ed,Arts,Music,1,32500,08-08-2011,Inactive
+TCH000745,Dayamai,Basu,Female,59,08-03-1967,9801810306,dayamai.basu@gmail.com,"H.No. 764, Suresh Zila",Surat,Gujarat,680808,M.Ed,Mathematics,Mathematics,21,82500,19-03-2013,Inactive
+TCH000746,Qadim,Sem,Male,48,11-05-1978,9129015071,qadim.sem@gmail.com,"06/71, Bhagat Ganj",Ahmedabad,Gujarat,351045,M.Sc,Hindi,Hindi,6,45000,01-08-2020,Active
+TCH000747,Manya,Swamy,Female,48,26-05-1978,9436213009,manya.swamy@school.edu,"588, Sekhon Path",Pune,Maharashtra,694703,B.Tech,Science,Chemistry,32,110000,09-08-2013,Active
+TCH000748,Aahana,Nath,Female,29,08-07-1997,9339627466,aahana.nath@school.edu,"159, Vohra Zila",Chandigarh,Chandigarh,270004,MBA,Hindi,Hindi,29,102500,31-05-2018,Inactive
+TCH000749,Triya,Sandal,Female,28,05-08-1998,9145901107,triya.sandal@gmail.com,"71/400, Keer Road",Kolkata,West Bengal,949053,B.Ed,English,English,28,100000,01-12-2022,Inactive
+TCH000750,Bhavini,Nadig,Female,37,28-11-1989,9204998094,bhavini.nadig@school.edu,"98, Kapur Chowk",Pune,Maharashtra,379716,MCA,Arts,Drawing,19,77500,22-01-2018,Active
+TCH000751,Mugdha,Chaudry,Female,42,17-03-1984,9661237407,mugdha.chaudry@school.edu,"43/32, Sarkar Path",Pune,Maharashtra,389949,B.Tech,Social Science,Geography,34,115000,24-03-2021,Active
+TCH000752,Dakshesh,Sehgal,Male,25,20-09-2001,9014262037,dakshesh.sehgal@gmail.com,"78/21, Roy Zila",Mumbai,Maharashtra,204181,MBA,Commerce,Business Studies,27,97500,23-07-2015,Inactive
+TCH000753,Reva,Varghese,Female,39,27-10-1987,9989721170,reva.varghese@school.edu,"80/186, Modi Road",Lucknow,Uttar Pradesh,217588,B.Sc,Commerce,Accountancy,8,50000,07-02-2024,Active
+TCH000754,Kamala,Sarraf,Female,25,12-02-2001,9857082004,kamala.sarraf@school.edu,"75, Chander Chowk",Bengaluru,Karnataka,369149,PhD,Social Science,Political Science,30,105000,01-06-2018,Inactive
+TCH000755,Chandani,Chad,Female,34,18-04-1992,9287942968,chandani.chad@gmail.com,"69, Bedi Chowk",Ahmedabad,Gujarat,95314,MCA,Science,Biology,17,72500,01-01-2025,Active
+TCH000756,Chaitanya,Sampath,Male,48,01-03-1978,9156078327,chaitanya.sampath@school.edu,"88/356, Chhabra Path",Delhi,Delhi,962409,PhD,English,English,30,105000,23-09-2018,Inactive
+TCH000757,Megha,Puri,Female,46,19-12-1980,9683496047,megha.puri@outlook.com,"170, Nigam Street",Hyderabad,Telangana,622593,B.Ed,Social Science,History,9,52500,07-08-2025,Active
+TCH000758,Samar,Maharaj,Male,24,23-12-2002,9882089348,samar.maharaj@outlook.com,"83/90, Devan Marg",Surat,Gujarat,672879,M.Sc,Mathematics,Mathematics,31,107500,08-05-2021,Inactive
+TCH000759,Bahadurjit,Sandal,Male,28,04-06-1998,9091141319,bahadurjit.sandal@gmail.com,"H.No. 92, Reddy Ganj",Chennai,Tamil Nadu,337605,M.Ed,English,English,28,100000,24-09-2014,Active
+TCH000760,Jeet,Bassi,Male,51,06-09-1975,9458816502,jeet.bassi@outlook.com,"H.No. 47, Lala Street",Kochi,Kerala,916503,B.Tech,Mathematics,Mathematics,16,70000,01-06-2023,Inactive
+TCH000761,Maanav,Mahal,Male,44,05-01-1982,9096617718,maanav.mahal@yahoo.com,"49/898, Agate Nagar",Mumbai,Maharashtra,782141,B.Ed,Physical Education,Physical Education,32,110000,02-02-2019,Inactive
+TCH000762,Lopa,Sachdev,Female,54,19-09-1972,9813592664,lopa.sachdev@gmail.com,"89/39, Sarraf Marg",Gurugram,Haryana,869415,MCA,Arts,Drawing,4,40000,06-05-2017,Inactive
+TCH000763,Kalpit,Murthy,Male,40,28-11-1986,9011929207,kalpit.murthy@yahoo.com,"605, Bobal Zila",Bengaluru,Karnataka,160398,MBA,Arts,Drawing,32,110000,12-05-2024,Inactive
+TCH000764,Rudra,Johal,Male,33,28-05-1993,9653621894,rudra.johal@outlook.com,"H.No. 90, Sunder Marg",Surat,Gujarat,9942,MA,Arts,Music,29,102500,21-08-2016,Active
+TCH000765,Zilmil,Krishna,Female,52,09-03-1974,9204664896,zilmil.krishna@school.edu,"60, Sarin Path",Patna,Bihar,204565,B.Sc,Physical Education,Physical Education,24,90000,22-11-2019,Active
+TCH000766,Vaishnavi,Oak,Female,28,08-12-1998,9809745338,vaishnavi.oak@outlook.com,"23, Kuruvilla Path",Kochi,Kerala,622654,PhD,English,English,13,62500,23-06-2012,Inactive
+TCH000767,Chatura,Ranganathan,Male,49,10-09-1977,9599530062,chatura.ranganathan@gmail.com,"H.No. 224, Seth Street",Patna,Bihar,774625,M.Tech,Hindi,Hindi,4,40000,27-12-2021,Inactive
+TCH000768,Bhavna,Ramakrishnan,Female,33,31-03-1993,9011241158,bhavna.ramakrishnan@school.edu,"86/00, Aurora Circle",Chandigarh,Chandigarh,798677,M.Ed,Mathematics,Mathematics,22,85000,23-01-2021,Active
+TCH000769,Devansh,Hayre,Male,58,24-04-1968,9129957047,devansh.hayre@gmail.com,"64/261, Choudhry Street",Kochi,Kerala,38437,MA,Social Science,Political Science,23,87500,18-05-2017,Inactive
+TCH000770,Ishaan,Sani,Male,55,06-11-1971,9596807852,ishaan.sani@gmail.com,"H.No. 82, Datta Road",Mumbai,Maharashtra,838545,M.Ed,Mathematics,Mathematics,30,105000,10-02-2025,Active
+TCH000771,Krish,Batta,Male,55,23-02-1971,9064454752,krish.batta@outlook.com,"H.No. 123, Sem Street",Ahmedabad,Gujarat,897917,B.Tech,Science,Physics,24,90000,06-01-2019,Inactive
+TCH000772,Sneha,Jhaveri,Female,29,20-03-1997,9342720388,sneha.jhaveri@outlook.com,"21/750, Bhat Circle",Kolkata,West Bengal,963045,MBA,Computer Science,Computer Science,8,50000,19-09-2023,Inactive
+TCH000773,Gunbir,Bali,Male,38,30-08-1988,9693588249,gunbir.bali@yahoo.com,"H.No. 34, Banik Nagar",Ranchi,Jharkhand,816778,M.Tech,Social Science,Geography,6,45000,06-06-2016,Inactive
+TCH000774,Yasti,Bhavsar,Female,38,18-03-1988,9652444544,yasti.bhavsar@school.edu,"H.No. 838, Bhatti Path",Chandigarh,Chandigarh,993781,MCA,Physical Education,Physical Education,9,52500,27-10-2011,Inactive
+TCH000775,Oeshi,Khosla,Female,56,16-12-1970,9912878848,oeshi.khosla@gmail.com,"99/69, Varkey Circle",Kolkata,West Bengal,904579,MA,Mathematics,Mathematics,10,55000,08-07-2023,Active
+TCH000776,Ekalinga,Srinivas,Male,44,11-06-1982,9147246301,ekalinga.srinivas@school.edu,"42/423, Kara Circle",Hyderabad,Telangana,283391,B.Ed,English,English,4,40000,14-02-2014,Active
+TCH000777,Daksh,Tata,Male,56,01-06-1970,9062932880,daksh.tata@yahoo.com,"210, Aurora Zila",Bengaluru,Karnataka,320018,B.Ed,Physical Education,Physical Education,21,82500,14-02-2018,Inactive
+TCH000778,Vihaan,Saraf,Male,48,17-08-1978,9610089876,vihaan.saraf@school.edu,"H.No. 814, Pradhan Ganj",Surat,Gujarat,140384,M.Sc,Commerce,Business Studies,23,87500,27-12-2016,Inactive
+TCH000779,Jairaj,Chada,Male,25,03-10-2001,9980746823,jairaj.chada@yahoo.com,"H.No. 69, Chaudhari Path",Ranchi,Jharkhand,30762,M.Sc,Physical Education,Physical Education,34,115000,13-08-2011,Active
+TCH000780,Reva,Mallick,Female,56,24-06-1970,9596715006,reva.mallick@yahoo.com,"66/411, Ramaswamy Nagar",Ahmedabad,Gujarat,411340,M.Sc,Mathematics,Mathematics,35,117500,19-04-2025,Inactive
+TCH000781,Vansha,Naik,Female,55,26-02-1971,9169949708,vansha.naik@yahoo.com,"H.No. 83, Saini Marg",Jaipur,Rajasthan,482689,M.Ed,Computer Science,Information Technology,33,112500,28-02-2021,Active
+TCH000782,Samaksh,Dutta,Male,51,02-06-1975,9697083868,samaksh.dutta@outlook.com,"87, Bora",Gurugram,Haryana,59625,PhD,Mathematics,Mathematics,22,85000,10-04-2019,Active
+TCH000783,Brinda,Sha,Female,42,25-05-1984,9609320126,brinda.sha@outlook.com,"89, Grover Circle",Gurugram,Haryana,41809,M.Ed,English,English,34,115000,29-10-2017,Inactive
+TCH000784,Ekaraj,Bora,Male,46,20-08-1980,9755851777,ekaraj.bora@gmail.com,"12/746, Goyal",Mumbai,Maharashtra,188241,M.Ed,English,English,27,97500,28-11-2021,Active
+TCH000785,Tamanna,Devi,Female,31,01-09-1995,9642229758,tamanna.devi@school.edu,"04, Lata Path",Surat,Gujarat,185457,PhD,Arts,Drawing,24,90000,25-09-2025,Inactive
+TCH000786,Aradhana,Nagar,Female,60,13-09-1966,9682092257,aradhana.nagar@outlook.com,"90/016, Oommen Ganj",Bengaluru,Karnataka,407232,B.Sc,Arts,Music,27,97500,17-04-2016,Active
+TCH000787,Vrinda,Goel,Female,52,08-03-1974,9828954001,vrinda.goel@school.edu,"82/24, Khosla Chowk",Chandigarh,Chandigarh,261685,MBA,Commerce,Accountancy,14,65000,30-08-2011,Active
+TCH000788,Wridesh,Bhatti,Male,58,08-07-1968,9058011950,wridesh.bhatti@yahoo.com,"11, Grewal Path",Mumbai,Maharashtra,105370,PhD,Physical Education,Physical Education,8,50000,09-07-2025,Inactive
+TCH000789,Ekansh,Iyengar,Male,56,20-03-1970,9007169500,ekansh.iyengar@yahoo.com,"H.No. 18, Muni",Mumbai,Maharashtra,432987,B.Tech,Computer Science,Information Technology,24,90000,02-08-2018,Inactive
+TCH000790,Hredhaan,Sachar,Male,32,14-03-1994,9529447161,hredhaan.sachar@yahoo.com,"34, Butala Circle",Gurugram,Haryana,104502,M.Sc,Physical Education,Physical Education,20,80000,16-07-2017,Active
+TCH000791,Tamanna,Kapadia,Female,23,04-03-2003,9217435748,tamanna.kapadia@school.edu,"H.No. 26, Bhasin Circle",Noida,Uttar Pradesh,486067,MBA,Computer Science,Computer Science,3,37500,07-11-2014,Inactive
+TCH000792,Januja,Krishnamurthy,Female,44,13-07-1982,9488384253,januja.krishnamurthy@school.edu,"46/280, Natt Path",Kochi,Kerala,774065,MBA,English,English,33,112500,12-03-2019,Inactive
+TCH000793,Oliver,Pandey,Male,43,15-02-1983,9156239209,oliver.pandey@school.edu,"55/10, More Chowk",Nagpur,Maharashtra,913111,M.Tech,Physical Education,Physical Education,15,67500,06-06-2019,Active
+TCH000794,Yashica,Rama,Female,40,27-11-1986,9190254760,yashica.rama@gmail.com,"069, Kaur Path",Lucknow,Uttar Pradesh,412012,MA,English,English,20,80000,28-08-2014,Active
+TCH000795,Theodore,Murthy,Male,57,23-10-1969,9950026015,theodore.murthy@gmail.com,"H.No. 32, Lad Path",Jaipur,Rajasthan,950740,M.Ed,Commerce,Accountancy,31,107500,03-10-2025,Active
+TCH000796,Yatin,Chaudhry,Male,40,16-04-1986,9732798059,yatin.chaudhry@yahoo.com,"03/100, Mani Marg",Indore,Madhya Pradesh,403910,MCA,Arts,Drawing,35,117500,10-04-2016,Active
+TCH000797,Priya,Date,Female,24,24-06-2002,9036089411,priya.date@yahoo.com,"91/359, Ghosh",Bengaluru,Karnataka,535952,MCA,English,English,2,35000,01-05-2012,Inactive
+TCH000798,Pratyush,Rama,Male,30,20-02-1996,9100679900,pratyush.rama@outlook.com,"68/01, Ram Circle",Noida,Uttar Pradesh,740378,B.Tech,English,English,10,55000,06-02-2016,Active
+TCH000799,Dev,Kamdar,Male,42,27-07-1984,9394495300,dev.kamdar@gmail.com,"76, Natt Street",Ahmedabad,Gujarat,32501,B.Ed,Mathematics,Mathematics,12,60000,12-12-2019,Inactive
+TCH000800,Jagvi,Raghavan,Female,29,13-06-1997,9542624178,jagvi.raghavan@school.edu,"902, Doctor",Pune,Maharashtra,345110,M.Ed,Physical Education,Physical Education,17,72500,05-02-2024,Active
+TCH000801,Amol,Baral,Male,38,01-11-1988,9605308868,amol.baral@school.edu,"021, Rajagopalan Zila",Gurugram,Haryana,732904,M.Ed,Hindi,Hindi,33,112500,05-02-2023,Inactive
+TCH000802,Oliver,Shan,Male,43,26-08-1983,9598875921,oliver.shan@gmail.com,"96/42, Batra Marg",Noida,Uttar Pradesh,362027,MCA,Physical Education,Physical Education,31,107500,07-11-2017,Active
+TCH000803,Peter,Verma,Male,40,11-10-1986,9214770920,peter.verma@yahoo.com,"H.No. 152, Ahuja Ganj",Gurugram,Haryana,362192,PhD,Science,Physics,9,52500,14-09-2012,Inactive
+TCH000804,Qushi,Vohra,Female,28,22-11-1998,9189705916,qushi.vohra@outlook.com,"H.No. 863, Prabhu Circle",Chandigarh,Chandigarh,881959,M.Sc,Hindi,Hindi,24,90000,23-04-2024,Inactive
+TCH000805,Vedika,Singhal,Female,25,01-01-2001,9216880053,vedika.singhal@gmail.com,"93/18, Dubey Marg",Chennai,Tamil Nadu,284540,MBA,Social Science,Geography,1,32500,27-09-2022,Inactive
+TCH000806,Chasmum,Varkey,Female,47,29-06-1979,9227200283,chasmum.varkey@outlook.com,"23/22, Krishnan Nagar",Surat,Gujarat,447432,MA,Commerce,Business Studies,3,37500,21-04-2024,Active
+TCH000807,Zaitra,Choudhary,Female,28,22-07-1998,9165993020,zaitra.choudhary@outlook.com,"H.No. 304, Kanda Street",Mumbai,Maharashtra,277521,PhD,English,English,28,100000,14-09-2015,Inactive
+TCH000808,Ria,Hari,Female,39,29-12-1987,9028165064,ria.hari@yahoo.com,"005, Kashyap",Chennai,Tamil Nadu,775691,M.Sc,Social Science,Geography,21,82500,14-12-2021,Inactive
+TCH000809,Jasmit,Deo,Female,24,21-12-2002,9102916174,jasmit.deo@gmail.com,"02/98, Dar Ganj",Pune,Maharashtra,438419,B.Sc,Mathematics,Mathematics,1,32500,21-02-2018,Inactive
+TCH000810,Shivani,Gaba,Female,48,03-10-1978,9291316708,shivani.gaba@school.edu,"H.No. 68, Sahni Path",Lucknow,Uttar Pradesh,706362,M.Ed,Science,Biology,2,35000,26-12-2012,Inactive
+TCH000811,Yashvi,Ramesh,Female,45,18-07-1981,9550494440,yashvi.ramesh@yahoo.com,"63, Gulati Road",Ahmedabad,Gujarat,965049,M.Sc,Mathematics,Mathematics,30,105000,20-12-2017,Inactive
+TCH000812,Fiyaz,Setty,Male,37,11-01-1989,9322626114,fiyaz.setty@yahoo.com,"H.No. 36, Oza Street",Bhopal,Madhya Pradesh,421880,M.Sc,Computer Science,Computer Science,6,45000,20-08-2020,Active
+TCH000813,Xiti,Chaudhari,Female,46,19-01-1980,9962341996,xiti.chaudhari@outlook.com,"385, Desai Ganj",Bhopal,Madhya Pradesh,725058,MCA,Arts,Drawing,1,32500,27-07-2015,Active
+TCH000814,Jeevika,Korpal,Female,59,14-09-1967,9430311587,jeevika.korpal@gmail.com,"H.No. 545, Ramakrishnan Chowk",Kochi,Kerala,757694,PhD,English,English,12,60000,01-11-2023,Active
+TCH000815,Oliver,Iyengar,Male,31,13-05-1995,9536597466,oliver.iyengar@gmail.com,"H.No. 634, Brar Street",Gurugram,Haryana,545080,MA,Hindi,Hindi,13,62500,19-04-2021,Inactive
+TCH000816,Osha,Mohan,Female,23,07-08-2003,9815269255,osha.mohan@yahoo.com,"47, Chowdhury Street",Jaipur,Rajasthan,74235,M.Ed,Computer Science,Information Technology,27,97500,09-10-2024,Inactive
+TCH000817,Dhriti,Lata,Female,46,21-09-1980,9261404893,dhriti.lata@school.edu,"614, More Path",Jaipur,Rajasthan,79637,MA,Hindi,Hindi,18,75000,27-05-2015,Inactive
+TCH000818,Damini,Badami,Female,23,20-07-2003,9081785221,damini.badami@outlook.com,"H.No. 87, Mand Zila",Surat,Gujarat,235426,MCA,Computer Science,Computer Science,2,35000,26-02-2020,Active
+TCH000819,Victor,Lad,Male,35,26-03-1991,9470173208,victor.lad@gmail.com,"H.No. 23, Shere Chowk",Ranchi,Jharkhand,296656,MBA,Social Science,History,7,47500,05-10-2014,Inactive
+TCH000820,Gunbir,Sidhu,Male,60,17-11-1966,9014005278,gunbir.sidhu@school.edu,"H.No. 558, Bansal Nagar",Ranchi,Jharkhand,272214,M.Sc,Social Science,Geography,7,47500,22-09-2014,Inactive
+TCH000821,Nathaniel,Sheth,Male,44,24-09-1982,9316094391,nathaniel.sheth@gmail.com,"81, Gala Chowk",Indore,Madhya Pradesh,313695,MBA,Science,Biology,29,102500,12-07-2017,Active
+TCH000822,Faraj,Vasa,Male,26,18-01-2000,9620929735,faraj.vasa@gmail.com,"59/533, Gara Street",Hyderabad,Telangana,739389,MBA,Computer Science,Computer Science,9,52500,24-11-2021,Active
+TCH000823,Harita,Agarwal,Female,50,03-02-1976,9457353236,harita.agarwal@school.edu,"H.No. 850, Ranganathan Chowk",Mumbai,Maharashtra,87082,MCA,Mathematics,Mathematics,19,77500,05-03-2018,Active
+TCH000824,Yadavi,Dara,Female,37,03-11-1989,9823601071,yadavi.dara@school.edu,"15, Kapadia Circle",Nagpur,Maharashtra,176484,MCA,Mathematics,Mathematics,25,92500,24-10-2024,Active
+TCH000825,Tamanna,Sridhar,Female,24,21-08-2002,9357422332,tamanna.sridhar@gmail.com,"801, Master",Chandigarh,Chandigarh,258922,B.Ed,Computer Science,Computer Science,7,47500,06-08-2014,Active
+TCH000826,Peter,Ravel,Male,59,06-03-1967,9062953506,peter.ravel@school.edu,"73/118, Magar Nagar",Chandigarh,Chandigarh,741307,PhD,Social Science,Political Science,27,97500,09-12-2022,Inactive
+TCH000827,Nakul,Karnik,Male,38,11-03-1988,9841852013,nakul.karnik@school.edu,"608, Rastogi Road",Jaipur,Rajasthan,975615,MA,Mathematics,Mathematics,20,80000,26-12-2023,Inactive
+TCH000828,Manya,Soni,Female,60,05-10-1966,9055491215,manya.soni@yahoo.com,"41, Oommen Zila",Pune,Maharashtra,640919,B.Tech,English,English,20,80000,27-10-2023,Inactive
+TCH000829,Raghav,Kakar,Male,56,28-10-1970,9957875207,raghav.kakar@gmail.com,"042, Dutt Marg",Pune,Maharashtra,197121,MCA,Mathematics,Mathematics,33,112500,07-02-2014,Inactive
+TCH000830,Mitesh,Borah,Male,35,24-11-1991,9393696789,mitesh.borah@school.edu,"09, Som Circle",Surat,Gujarat,126773,MBA,Science,Chemistry,13,62500,30-11-2012,Inactive
+TCH000831,Hiral,Deo,Female,42,02-08-1984,9760759889,hiral.deo@gmail.com,"86/533, More",Ranchi,Jharkhand,191654,MBA,English,English,30,105000,05-10-2014,Active
+TCH000832,Alexander,Vala,Male,37,21-12-1989,9952312021,alexander.vala@school.edu,"H.No. 05, Radhakrishnan Chowk",Indore,Madhya Pradesh,497470,M.Tech,Arts,Drawing,16,70000,26-08-2023,Inactive
+TCH000833,Aryan,Agarwal,Male,48,05-04-1978,9268764486,aryan.agarwal@yahoo.com,"49, Sengupta Chowk",Delhi,Delhi,163656,B.Ed,Computer Science,Computer Science,5,42500,22-04-2023,Active
+TCH000834,Anay,Kurian,Male,41,14-08-1985,9500635537,anay.kurian@outlook.com,"H.No. 964, Sandhu",Surat,Gujarat,771195,M.Sc,Computer Science,Computer Science,2,35000,22-11-2013,Inactive
+TCH000835,Ranveer,Kapoor,Male,37,15-05-1989,9530597025,ranveer.kapoor@outlook.com,"H.No. 282, Sachdev Chowk",Ahmedabad,Gujarat,643159,B.Ed,Computer Science,Computer Science,12,60000,27-06-2016,Active
+TCH000836,Zaitra,Nayak,Female,29,11-01-1997,9965466345,zaitra.nayak@outlook.com,"H.No. 34, Bora Road",Pune,Maharashtra,916999,B.Tech,Physical Education,Physical Education,22,85000,19-09-2015,Inactive
+TCH000837,Jairaj,Kuruvilla,Male,46,09-07-1980,9497439464,jairaj.kuruvilla@gmail.com,"82/23, Narasimhan Nagar",Ahmedabad,Gujarat,297398,B.Sc,Commerce,Business Studies,5,42500,27-06-2022,Active
+TCH000838,Krishna,Chaudhry,Male,35,30-09-1991,9321097202,krishna.chaudhry@outlook.com,"07, Mitra Path",Hyderabad,Telangana,346557,B.Ed,Computer Science,Information Technology,28,100000,04-03-2025,Active
+TCH000839,Ekaja,Dass,Female,32,17-06-1994,9030044964,ekaja.dass@school.edu,"H.No. 293, Bhagat",Indore,Madhya Pradesh,251213,M.Sc,Mathematics,Mathematics,9,52500,15-01-2024,Active
+TCH000840,Vedhika,Nath,Female,27,27-03-1999,9658963595,vedhika.nath@school.edu,"H.No. 861, Kamdar",Chandigarh,Chandigarh,458434,B.Sc,Physical Education,Physical Education,32,110000,24-05-2023,Inactive
+TCH000841,Omisha,Ranganathan,Female,56,22-12-1970,9631138850,omisha.ranganathan@school.edu,"H.No. 23, Dugar Marg",Kochi,Kerala,33474,PhD,Arts,Music,18,75000,02-09-2014,Active
+TCH000842,Kevin,Ray,Male,37,14-04-1989,9310437968,kevin.ray@yahoo.com,"00/85, Mand Street",Chennai,Tamil Nadu,902177,MCA,Hindi,Hindi,14,65000,03-06-2016,Inactive
+TCH000843,Azad,Shroff,Male,46,10-05-1980,9430435023,azad.shroff@yahoo.com,"H.No. 228, Mand",Noida,Uttar Pradesh,652752,MBA,Science,Physics,6,45000,10-12-2014,Inactive
+TCH000844,Harish,Deol,Male,60,22-01-1966,9829302025,harish.deol@school.edu,"13/30, Bains Ganj",Chennai,Tamil Nadu,346771,MBA,Commerce,Business Studies,28,100000,17-01-2024,Inactive
+TCH000845,Divya,Sangha,Female,46,11-09-1980,9750762799,divya.sangha@outlook.com,"H.No. 30, Mall Street",Ranchi,Jharkhand,301239,MBA,Social Science,Economics,2,35000,06-01-2021,Active
+TCH000846,Leela,Sura,Female,27,03-07-1999,9230342028,leela.sura@outlook.com,"19, Chand Nagar",Lucknow,Uttar Pradesh,222405,M.Ed,Social Science,History,18,75000,20-07-2012,Active
+TCH000847,Theodore,Sachdev,Male,46,20-01-1980,9487177546,theodore.sachdev@yahoo.com,"92/40, Parsa Marg",Noida,Uttar Pradesh,872725,B.Tech,Hindi,Hindi,13,62500,28-02-2020,Inactive
+TCH000848,Bhavika,Gole,Female,35,28-12-1991,9259095668,bhavika.gole@yahoo.com,"48/237, Guha Ganj",Nagpur,Maharashtra,912121,B.Tech,English,English,1,32500,07-01-2013,Inactive
+TCH000849,Arunima,Dar,Female,48,24-10-1978,9878035869,arunima.dar@outlook.com,"17/074, Kar Nagar",Delhi,Delhi,519994,M.Sc,Arts,Drawing,26,95000,16-05-2023,Active
+TCH000850,Raagini,Gokhale,Female,37,22-09-1989,9951712227,raagini.gokhale@yahoo.com,"43/387, Gade Street",Gurugram,Haryana,542216,M.Ed,Commerce,Business Studies,30,105000,21-07-2014,Inactive
+TCH000851,Raghav,Nagi,Male,50,23-12-1976,9496330833,raghav.nagi@gmail.com,"H.No. 47, Mody Nagar",Bengaluru,Karnataka,899504,M.Tech,Hindi,Hindi,29,102500,18-06-2019,Active
+TCH000852,Advaith,Ganesan,Male,42,05-01-1984,9059685195,advaith.ganesan@school.edu,"77/492, Sane Marg",Kochi,Kerala,295634,MCA,Computer Science,Information Technology,15,67500,14-09-2014,Inactive
+TCH000853,Varsha,Tank,Female,43,28-10-1983,9752259206,varsha.tank@yahoo.com,"58, Dhar Zila",Delhi,Delhi,59229,PhD,Mathematics,Mathematics,10,55000,02-06-2016,Inactive
+TCH000854,Devika,Bora,Female,36,20-07-1990,9563029559,devika.bora@school.edu,"637, Rege Street",Lucknow,Uttar Pradesh,942066,M.Ed,Commerce,Business Studies,13,62500,06-11-2012,Inactive
+TCH000855,Oviya,Lad,Female,42,17-02-1984,9980851331,oviya.lad@gmail.com,"80/049, Kapur Circle",Ahmedabad,Gujarat,112212,PhD,Science,Biology,12,60000,10-11-2024,Inactive
+TCH000856,Balvan,Pradhan,Male,34,11-04-1992,9481582686,balvan.pradhan@outlook.com,"40, Choudhary Zila",Lucknow,Uttar Pradesh,488064,B.Tech,Physical Education,Physical Education,14,65000,02-10-2016,Active
+TCH000857,Ekani,Acharya,Female,26,07-07-2000,9062987787,ekani.acharya@school.edu,"H.No. 85, Ratti Marg",Chandigarh,Chandigarh,641962,MCA,Mathematics,Mathematics,21,82500,05-04-2015,Active
+TCH000858,Manbir,Gole,Male,31,02-10-1995,9192622132,manbir.gole@outlook.com,"H.No. 10, Gade Road",Bengaluru,Karnataka,831478,B.Sc,Arts,Drawing,25,92500,11-07-2026,Active
+TCH000859,Dayita,Chana,Female,50,29-12-1976,9797269999,dayita.chana@school.edu,"81/28, Choudhry Ganj",Kochi,Kerala,36660,B.Tech,English,English,13,62500,07-02-2024,Active
+TCH000860,Frado,Agate,Male,32,17-08-1994,9005328538,frado.agate@yahoo.com,"105, Narain Nagar",Lucknow,Uttar Pradesh,438380,PhD,Physical Education,Physical Education,34,115000,07-08-2017,Inactive
+TCH000861,Gaurika,Sahni,Female,52,22-10-1974,9929900768,gaurika.sahni@yahoo.com,"763, Goel Ganj",Jaipur,Rajasthan,896337,B.Tech,Science,Chemistry,30,105000,28-06-2018,Inactive
+TCH000862,Benjamin,Tiwari,Male,49,08-05-1977,9518626713,benjamin.tiwari@outlook.com,"41/01, Dubey Ganj",Ahmedabad,Gujarat,339218,PhD,Physical Education,Physical Education,25,92500,01-01-2026,Active
+TCH000863,Yashoda,Kapur,Female,25,03-05-2001,9527918750,yashoda.kapur@outlook.com,"76, Bassi Zila",Ahmedabad,Gujarat,592088,MBA,Social Science,Political Science,5,42500,07-04-2013,Inactive
+TCH000864,Kiaan,Kota,Male,46,09-02-1980,9192797617,kiaan.kota@school.edu,"H.No. 96, Walla",Mumbai,Maharashtra,845720,B.Sc,Commerce,Business Studies,27,97500,28-09-2023,Inactive
+TCH000865,Faqid,Raman,Male,55,23-01-1971,9656862959,faqid.raman@school.edu,"573, Tripathi Road",Chennai,Tamil Nadu,553946,M.Tech,Mathematics,Mathematics,30,105000,30-03-2022,Inactive
+TCH000866,Aayush,Saxena,Male,48,20-01-1978,9429907472,aayush.saxena@yahoo.com,"94, Sarma Zila",Delhi,Delhi,708089,MBA,Social Science,History,9,52500,03-05-2019,Inactive
+TCH000867,Nikita,Tank,Female,27,12-02-1999,9485994641,nikita.tank@school.edu,"84/16, Kibe Chowk",Noida,Uttar Pradesh,785369,B.Tech,Hindi,Hindi,9,52500,06-09-2020,Active
+TCH000868,Chatresh,Rai,Male,24,07-11-2002,9498044509,chatresh.rai@school.edu,"86/052, Balay Zila",Mumbai,Maharashtra,627066,B.Sc,English,English,8,50000,27-06-2016,Active
+TCH000869,Azaan,Badami,Male,40,20-03-1986,9824845813,azaan.badami@gmail.com,"89/83, Narayan Nagar",Chennai,Tamil Nadu,488399,MA,Computer Science,Computer Science,14,65000,03-02-2024,Active
+TCH000870,Vritti,Lala,Female,26,21-11-2000,9185630275,vritti.lala@school.edu,"H.No. 030, Ramakrishnan Path",Chandigarh,Chandigarh,199530,B.Ed,Science,Chemistry,20,80000,21-08-2017,Active
+TCH000871,Rishi,Master,Male,47,14-04-1979,9184937846,rishi.master@gmail.com,"08/70, Wali Zila",Indore,Madhya Pradesh,260013,B.Ed,Computer Science,Computer Science,13,62500,31-10-2018,Inactive
+TCH000872,Quincy,Das,Male,23,22-06-2003,9034444299,quincy.das@outlook.com,"74, Sami Path",Surat,Gujarat,524062,B.Sc,Science,Physics,7,47500,13-12-2024,Active
+TCH000873,Edhitha,Dada,Female,55,25-02-1971,9559967256,edhitha.dada@school.edu,"219, Narula Nagar",Ranchi,Jharkhand,347047,MCA,Computer Science,Computer Science,14,65000,13-10-2016,Active
+TCH000874,Wriddhish,Ramachandran,Male,36,24-02-1990,9484559396,wriddhish.ramachandran@school.edu,"138, Munshi Ganj",Kolkata,West Bengal,712455,M.Tech,Computer Science,Computer Science,1,32500,08-04-2015,Active
+TCH000875,Dalaja,Ganesan,Female,36,23-08-1990,9900362211,dalaja.ganesan@yahoo.com,"277, Sandal Street",Indore,Madhya Pradesh,883958,B.Ed,Science,Biology,18,75000,06-01-2017,Active
+TCH000876,Naveen,Nair,Male,49,04-06-1977,9229425251,naveen.nair@outlook.com,"H.No. 857, Chad Path",Nagpur,Maharashtra,105080,B.Tech,Arts,Drawing,35,117500,26-09-2017,Active
+TCH000877,Nikita,Chanda,Female,47,14-12-1979,9477447353,nikita.chanda@school.edu,"478, Choudhury Road",Pune,Maharashtra,159497,M.Ed,Computer Science,Computer Science,21,82500,13-12-2014,Inactive
+TCH000878,Kalpit,Mann,Male,60,18-08-1966,9930537880,kalpit.mann@gmail.com,"183, Chacko Marg",Hyderabad,Telangana,338926,M.Sc,Commerce,Accountancy,33,112500,11-03-2012,Active
+TCH000879,Warjas,Toor,Male,42,01-05-1984,9828152787,warjas.toor@outlook.com,"H.No. 486, Mutti Street",Bengaluru,Karnataka,521746,M.Tech,Hindi,Hindi,4,40000,11-02-2017,Inactive
+TCH000880,Jagvi,Narang,Female,35,19-03-1991,9378018915,jagvi.narang@school.edu,"73/446, Chahal Chowk",Hyderabad,Telangana,762969,M.Tech,Hindi,Hindi,16,70000,31-08-2012,Active
+TCH000881,Nilima,Kapur,Female,43,26-11-1983,9362999466,nilima.kapur@gmail.com,"H.No. 09, Balakrishnan",Jaipur,Rajasthan,108985,M.Sc,Commerce,Business Studies,19,77500,19-09-2019,Inactive
+TCH000882,Jhalak,Badal,Female,38,15-04-1988,9835211896,jhalak.badal@school.edu,"H.No. 24, Malhotra Marg",Noida,Uttar Pradesh,997957,MA,Mathematics,Mathematics,15,67500,17-06-2014,Inactive
+TCH000883,Qasim,Swaminathan,Male,51,19-11-1975,9595828190,qasim.swaminathan@outlook.com,"179, Yohannan Chowk",Delhi,Delhi,248839,B.Ed,Science,Chemistry,5,42500,09-03-2026,Active
+TCH000884,Upkaar,Bumb,Male,31,16-02-1995,9705984451,upkaar.bumb@gmail.com,"672, Raman Circle",Ahmedabad,Gujarat,123038,MCA,Commerce,Accountancy,16,70000,10-02-2020,Inactive
+TCH000885,Panini,Saraf,Female,33,12-04-1993,9811939781,panini.saraf@yahoo.com,"H.No. 90, Ganesan Nagar",Indore,Madhya Pradesh,779055,B.Tech,Physical Education,Physical Education,16,70000,26-01-2014,Inactive
+TCH000886,Simon,Sampath,Male,40,04-09-1986,9933515880,simon.sampath@outlook.com,"05/326, Dara Nagar",Lucknow,Uttar Pradesh,939103,MBA,Computer Science,Information Technology,25,92500,23-02-2026,Inactive
+TCH000887,Zinal,Dass,Female,55,09-11-1971,9974255136,zinal.dass@school.edu,"08/58, Thakkar Zila",Bengaluru,Karnataka,45024,MCA,English,English,2,35000,02-03-2015,Active
+TCH000888,Vedhika,Jhaveri,Female,57,20-03-1969,9615873662,vedhika.jhaveri@school.edu,"H.No. 358, Rattan",Noida,Uttar Pradesh,353900,B.Tech,English,English,25,92500,20-03-2022,Inactive
+TCH000889,Osha,Nagy,Female,47,15-10-1979,9615473156,osha.nagy@outlook.com,"979, Parikh Street",Nagpur,Maharashtra,116436,MBA,Arts,Drawing,22,85000,08-02-2023,Active
+TCH000890,Ansh,Desai,Male,35,03-01-1991,9837727028,ansh.desai@school.edu,"66/053, Goel Road",Delhi,Delhi,644161,MCA,Commerce,Business Studies,32,110000,25-02-2012,Inactive
+TCH000891,Damini,Shenoy,Female,47,08-09-1979,9535846405,damini.shenoy@gmail.com,"H.No. 388, Deshmukh Nagar",Patna,Bihar,304276,MCA,Science,Chemistry,3,37500,07-02-2015,Active
+TCH000892,Siddharth,Desai,Male,50,10-05-1976,9814447189,siddharth.desai@gmail.com,"53/09, Basu Marg",Kolkata,West Bengal,764909,MCA,Commerce,Business Studies,24,90000,06-07-2014,Inactive
+TCH000893,Gabriel,Tiwari,Male,38,01-09-1988,9849874551,gabriel.tiwari@yahoo.com,"H.No. 87, Swaminathan Street",Jaipur,Rajasthan,743068,PhD,Computer Science,Computer Science,10,55000,30-01-2021,Inactive
+TCH000894,Darpan,Cherian,Male,39,07-05-1987,9640343988,darpan.cherian@gmail.com,"73/87, Parmer Chowk",Nagpur,Maharashtra,336477,MCA,English,English,8,50000,17-10-2011,Inactive
+TCH000895,Jeremiah,Chandra,Male,56,07-04-1970,9309091538,jeremiah.chandra@yahoo.com,"H.No. 282, Deol Marg",Bengaluru,Karnataka,420412,MA,English,English,17,72500,24-03-2026,Inactive
+TCH000896,Kamala,Chada,Female,49,15-02-1977,9905772044,kamala.chada@outlook.com,"H.No. 079, Chaudhry Road",Mumbai,Maharashtra,245381,MCA,Computer Science,Computer Science,18,75000,26-07-2012,Inactive
+TCH000897,Wyatt,More,Male,33,09-09-1993,9122487098,wyatt.more@school.edu,"649, Jayaraman Marg",Delhi,Delhi,251742,B.Tech,Science,Physics,27,97500,17-09-2014,Inactive
+TCH000898,Maanav,Atwal,Male,34,10-07-1992,9432611890,maanav.atwal@outlook.com,"468, Chaudhary Marg",Ahmedabad,Gujarat,307028,MA,English,English,32,110000,08-05-2018,Active
+TCH000899,Vanya,Gara,Female,59,19-04-1967,9020095366,vanya.gara@outlook.com,"H.No. 953, Balasubramanian Marg",Ahmedabad,Gujarat,577950,B.Tech,Hindi,Hindi,12,60000,29-07-2012,Inactive
+TCH000900,Chasmum,Talwar,Female,29,22-11-1997,9325900739,chasmum.talwar@school.edu,"H.No. 307, Dyal Street",Ahmedabad,Gujarat,138690,M.Ed,Science,Chemistry,6,45000,14-03-2024,Inactive
+TCH000901,Warinder,Borra,Male,44,16-01-1982,9672210454,warinder.borra@gmail.com,"H.No. 719, Biswas Street",Gurugram,Haryana,74436,B.Ed,Hindi,Hindi,32,110000,21-06-2012,Active
+TCH000902,Eta,Kar,Female,23,07-12-2003,9442252160,eta.kar@gmail.com,"H.No. 23, Madan",Gurugram,Haryana,209447,MCA,Mathematics,Mathematics,14,65000,16-02-2025,Inactive
+TCH000903,Vritti,Gole,Female,53,22-06-1973,9690326551,vritti.gole@yahoo.com,"761, Mital Chowk",Nagpur,Maharashtra,245598,M.Tech,Physical Education,Physical Education,24,90000,10-07-2017,Active
+TCH000904,Dayita,Raja,Female,48,13-07-1978,9021191589,dayita.raja@gmail.com,"686, Wason Road",Nagpur,Maharashtra,478686,B.Ed,Mathematics,Mathematics,22,85000,18-09-2013,Inactive
+TCH000905,Jalsa,Sheth,Female,31,14-01-1995,9600884474,jalsa.sheth@outlook.com,"37/81, Choudhary",Nagpur,Maharashtra,749921,M.Tech,Science,Biology,18,75000,29-12-2018,Inactive
+TCH000906,Netra,Bassi,Female,55,31-07-1971,9069836923,netra.bassi@yahoo.com,"484, Sarkar Circle",Surat,Gujarat,708213,B.Ed,Mathematics,Mathematics,2,35000,28-04-2021,Inactive
+TCH000907,Zarna,Roy,Female,37,07-11-1989,9546220212,zarna.roy@school.edu,"72/055, Joshi Nagar",Kochi,Kerala,88,MBA,Physical Education,Physical Education,23,87500,19-12-2017,Active
+TCH000908,Kritika,Manne,Female,41,07-11-1985,9673919008,kritika.manne@school.edu,"H.No. 416, Bajaj Nagar",Surat,Gujarat,692327,M.Ed,English,English,9,52500,26-12-2014,Inactive
+TCH000909,Vasatika,Wali,Female,33,17-08-1993,9979060854,vasatika.wali@outlook.com,"67/46, Baria Ganj",Mumbai,Maharashtra,99843,B.Sc,Arts,Drawing,16,70000,17-10-2015,Active
+TCH000910,Teerth,Dani,Male,50,15-01-1976,9137118151,teerth.dani@outlook.com,"45/829, Doctor Road",Ahmedabad,Gujarat,340153,B.Tech,Computer Science,Information Technology,18,75000,24-01-2017,Inactive
+TCH000911,Jagdish,Mall,Male,31,01-10-1995,9660756999,jagdish.mall@outlook.com,"H.No. 94, Sankaran Marg",Kochi,Kerala,201082,PhD,Science,Biology,22,85000,06-02-2016,Active
+TCH000912,Adweta,Dewan,Female,47,15-07-1979,9818223879,adweta.dewan@yahoo.com,"H.No. 262, Wali Nagar",Noida,Uttar Pradesh,817452,M.Ed,Physical Education,Physical Education,15,67500,06-07-2019,Inactive
+TCH000913,Ishaan,Parmer,Male,30,15-02-1996,9364235700,ishaan.parmer@outlook.com,"H.No. 291, Dewan Circle",Ranchi,Jharkhand,181612,M.Tech,Hindi,Hindi,24,90000,06-12-2024,Inactive
+TCH000914,Nihal,Pal,Male,42,01-02-1984,9904610079,nihal.pal@school.edu,"046, Bajwa Marg",Gurugram,Haryana,128382,M.Tech,Commerce,Accountancy,25,92500,09-05-2019,Inactive
+TCH000915,Caleb,Balan,Male,56,06-12-1970,9123296151,caleb.balan@gmail.com,"H.No. 485, Tank Nagar",Nagpur,Maharashtra,653446,MA,Hindi,Hindi,26,95000,24-11-2023,Inactive
+TCH000916,Aradhana,Mody,Female,32,01-06-1994,9227634601,aradhana.mody@yahoo.com,"H.No. 30, Tata Path",Indore,Madhya Pradesh,472435,B.Sc,Arts,Music,10,55000,20-01-2021,Active
+TCH000917,Ucchal,Chacko,Female,42,14-09-1984,9768225127,ucchal.chacko@school.edu,"70, Ramanathan Circle",Mumbai,Maharashtra,656224,B.Tech,Social Science,Economics,14,65000,09-11-2012,Inactive
+TCH000918,Timothy,Rege,Male,44,20-03-1982,9878494771,timothy.rege@school.edu,"03/50, Sachar Nagar",Surat,Gujarat,848974,MCA,Hindi,Hindi,12,60000,12-01-2014,Inactive
+TCH000919,Dev,Keer,Male,24,08-10-2002,9543404668,dev.keer@yahoo.com,"H.No. 215, Krishnan Marg",Hyderabad,Telangana,254920,MCA,Computer Science,Information Technology,31,107500,10-05-2018,Inactive
+TCH000920,Lakshit,Mandal,Male,56,25-05-1970,9111973881,lakshit.mandal@outlook.com,"30, Kaur Marg",Patna,Bihar,359488,M.Tech,Hindi,Hindi,7,47500,10-04-2025,Active
+TCH000921,Hemal,Bhattacharyya,Female,52,02-12-1974,9884968066,hemal.bhattacharyya@yahoo.com,"H.No. 511, Gopal Nagar",Ahmedabad,Gujarat,254341,B.Sc,English,English,31,107500,15-03-2025,Active
+TCH000922,Girik,Kota,Male,35,30-11-1991,9016049860,girik.kota@school.edu,"21, Rajan Circle",Delhi,Delhi,32031,MCA,Computer Science,Computer Science,10,55000,03-09-2021,Active
+TCH000923,Udant,Bawa,Male,29,02-07-1997,9114003471,udant.bawa@yahoo.com,"H.No. 719, Sachdeva Chowk",Kochi,Kerala,162590,PhD,English,English,8,50000,01-11-2023,Inactive
+TCH000924,Zehaan,Kuruvilla,Male,48,06-05-1978,9194785501,zehaan.kuruvilla@school.edu,"753, Wagle Path",Jaipur,Rajasthan,107288,B.Tech,Science,Physics,26,95000,21-01-2023,Active
+TCH000925,Vamakshi,Virk,Female,28,26-08-1998,9072790371,vamakshi.virk@gmail.com,"H.No. 608, Choudhry Circle",Hyderabad,Telangana,223996,M.Ed,Social Science,Economics,24,90000,31-10-2015,Active
+TCH000926,Wridesh,Swaminathan,Male,30,07-09-1996,9183753076,wridesh.swaminathan@yahoo.com,"H.No. 248, Peri Nagar",Chandigarh,Chandigarh,780024,M.Ed,Hindi,Hindi,31,107500,09-12-2022,Active
+TCH000927,Nandini,Hari,Female,53,27-11-1973,9236221690,nandini.hari@yahoo.com,"68/57, Rao Road",Bengaluru,Karnataka,67516,M.Ed,Social Science,Geography,7,47500,05-02-2022,Active
+TCH000928,Dhriti,Korpal,Female,24,21-07-2002,9952150164,dhriti.korpal@gmail.com,"10, Andra Chowk",Noida,Uttar Pradesh,350842,M.Sc,Commerce,Business Studies,5,42500,09-05-2016,Active
+TCH000929,Hitesh,Chowdhury,Male,34,03-01-1992,9983924848,hitesh.chowdhury@gmail.com,"004, Sandal Zila",Noida,Uttar Pradesh,53021,B.Sc,Arts,Music,8,50000,27-10-2017,Active
+TCH000930,Balendra,Purohit,Male,28,15-10-1998,9758646339,balendra.purohit@yahoo.com,"481, Aggarwal Zila",Bhopal,Madhya Pradesh,14764,M.Tech,Mathematics,Mathematics,8,50000,19-08-2024,Active
+TCH000931,Garima,Swaminathan,Female,23,08-05-2003,9896157385,garima.swaminathan@school.edu,"12/817, Narayan Chowk",Patna,Bihar,239597,B.Sc,Mathematics,Mathematics,35,117500,05-03-2020,Inactive
+TCH000932,Chavvi,Om,Female,56,30-06-1970,9542609723,chavvi.om@gmail.com,"H.No. 244, Pingle Marg",Nagpur,Maharashtra,677205,M.Sc,Commerce,Accountancy,7,47500,27-08-2012,Active
+TCH000933,Timothy,Chaudry,Male,32,03-06-1994,9073087156,timothy.chaudry@yahoo.com,"78/370, Chaudhari Ganj",Surat,Gujarat,543802,B.Sc,English,English,23,87500,30-01-2019,Inactive
+TCH000934,Manbir,Bora,Male,58,10-05-1968,9485726029,manbir.bora@school.edu,"H.No. 46, Rau Circle",Bhopal,Madhya Pradesh,728840,M.Ed,Physical Education,Physical Education,26,95000,11-03-2019,Inactive
+TCH000935,Turvi,Sangha,Female,32,02-10-1994,9420763271,turvi.sangha@outlook.com,"H.No. 38, Soni Marg",Surat,Gujarat,259238,M.Tech,Science,Biology,18,75000,22-11-2018,Active
+TCH000936,Yashawini,Soman,Female,32,11-06-1994,9906048869,yashawini.soman@gmail.com,"055, Lad Ganj",Bengaluru,Karnataka,508927,B.Tech,Physical Education,Physical Education,16,70000,16-12-2014,Active
+TCH000937,Shaurya,Chacko,Male,58,27-07-1968,9597640535,shaurya.chacko@yahoo.com,"07, Sheth Circle",Lucknow,Uttar Pradesh,554261,B.Tech,Computer Science,Computer Science,24,90000,15-07-2021,Active
+TCH000938,Akshay,Khurana,Male,40,06-01-1986,9842273627,akshay.khurana@gmail.com,"022, Subramaniam Street",Mumbai,Maharashtra,117576,M.Ed,Physical Education,Physical Education,25,92500,17-11-2021,Active
+TCH000939,Dipta,Swamy,Female,60,08-09-1966,9162042985,dipta.swamy@yahoo.com,"H.No. 48, Kaul Marg",Mumbai,Maharashtra,521690,PhD,Commerce,Business Studies,19,77500,31-01-2015,Active
+TCH000940,Gaurav,Grover,Male,33,12-06-1993,9026980142,gaurav.grover@school.edu,"H.No. 71, Sami Nagar",Hyderabad,Telangana,177031,MBA,English,English,35,117500,12-05-2018,Active
+TCH000941,Indali,Sehgal,Female,23,18-12-2003,9050049332,indali.sehgal@school.edu,"24, Puri Road",Chandigarh,Chandigarh,172947,PhD,English,English,10,55000,05-12-2018,Inactive
+TCH000942,Jai,Ahluwalia,Male,46,28-12-1980,9839065402,jai.ahluwalia@school.edu,"98/51, Kanda",Indore,Madhya Pradesh,272728,M.Tech,Physical Education,Physical Education,12,60000,17-03-2026,Inactive
+TCH000943,Chameli,Dutta,Female,40,08-08-1986,9916350496,chameli.dutta@yahoo.com,"667, Narula Marg",Chandigarh,Chandigarh,728453,MCA,Hindi,Hindi,6,45000,24-07-2021,Inactive
+TCH000944,Yash,Lanka,Male,28,09-02-1998,9995070886,yash.lanka@gmail.com,"H.No. 675, Bains Marg",Indore,Madhya Pradesh,80192,B.Tech,Science,Physics,4,40000,05-09-2021,Inactive
+TCH000945,Arin,Gandhi,Male,50,12-12-1976,9215439044,arin.gandhi@gmail.com,"32/25, Kota Ganj",Chandigarh,Chandigarh,202351,MCA,English,English,32,110000,01-04-2012,Active
+TCH000946,Faraj,Prasad,Male,23,06-08-2003,9550193545,faraj.prasad@gmail.com,"698, Mane Circle",Noida,Uttar Pradesh,933324,PhD,Computer Science,Computer Science,34,115000,05-01-2026,Inactive
+TCH000947,Jatin,Ramesh,Male,56,26-04-1970,9296208059,jatin.ramesh@yahoo.com,"H.No. 244, Edwin Zila",Ahmedabad,Gujarat,759659,B.Ed,Science,Chemistry,9,52500,13-10-2021,Inactive
+TCH000948,Ekani,Bhalla,Female,47,29-03-1979,9123763177,ekani.bhalla@gmail.com,"54/21, Rajagopalan Nagar",Kolkata,West Bengal,941937,B.Tech,Science,Chemistry,16,70000,16-05-2017,Inactive
+TCH000949,Chavvi,Deo,Female,41,16-05-1985,9267131753,chavvi.deo@yahoo.com,"647, Dora Path",Surat,Gujarat,461209,MA,Mathematics,Mathematics,14,65000,19-10-2018,Active
+TCH000950,Dipta,Sen,Female,54,30-01-1972,9300992845,dipta.sen@yahoo.com,"H.No. 03, Cherian Street",Kolkata,West Bengal,535505,M.Tech,Mathematics,Mathematics,22,85000,26-02-2013,Active
+TCH000951,Krishna,Kadakia,Male,45,06-04-1981,9219143087,krishna.kadakia@school.edu,"72/47, Date",Hyderabad,Telangana,422188,MBA,Computer Science,Computer Science,7,47500,30-07-2015,Active
+TCH000952,Joshua,Nagy,Male,56,21-09-1970,9819204877,joshua.nagy@gmail.com,"76, Issac",Pune,Maharashtra,329986,B.Sc,Physical Education,Physical Education,32,110000,01-08-2017,Inactive
+TCH000953,Champak,Parmar,Male,53,22-07-1973,9902578464,champak.parmar@outlook.com,"58/58, Handa Circle",Kolkata,West Bengal,567262,MA,Social Science,Political Science,28,100000,11-11-2011,Inactive
+TCH000954,Kiaan,Rao,Male,51,03-12-1975,9729254355,kiaan.rao@school.edu,"62/82, Goswami Street",Chennai,Tamil Nadu,18256,B.Ed,English,English,23,87500,31-05-2014,Inactive
+TCH000955,Mason,Sekhon,Male,30,07-04-1996,9286394201,mason.sekhon@school.edu,"341, Gill Road",Patna,Bihar,96627,M.Tech,Mathematics,Mathematics,26,95000,26-03-2012,Active
+TCH000956,Ekalinga,Rout,Male,35,03-09-1991,9604509563,ekalinga.rout@school.edu,"H.No. 740, Kata Nagar",Bhopal,Madhya Pradesh,19335,B.Sc,Science,Chemistry,32,110000,15-07-2024,Inactive
+TCH000957,Irya,Yohannan,Female,55,19-07-1971,9922247119,irya.yohannan@outlook.com,"00, Bail Marg",Pune,Maharashtra,770564,B.Sc,Science,Physics,2,35000,13-05-2018,Inactive
+TCH000958,Christopher,Sahota,Male,38,27-01-1988,9076264385,christopher.sahota@school.edu,"H.No. 953, Ghose Chowk",Ranchi,Jharkhand,461762,B.Tech,Physical Education,Physical Education,28,100000,21-02-2026,Inactive
+TCH000959,Jasmit,Choudhry,Female,28,08-08-1998,9336109441,jasmit.choudhry@yahoo.com,"H.No. 23, Ramachandran Zila",Indore,Madhya Pradesh,441372,M.Ed,English,English,16,70000,13-06-2019,Inactive
+TCH000960,Wahab,Rama,Male,50,11-04-1976,9857606349,wahab.rama@outlook.com,"904, Boase Marg",Kochi,Kerala,551887,M.Sc,Science,Biology,33,112500,22-11-2011,Active
+TCH000961,Caleb,Talwar,Male,30,08-03-1996,9999324202,caleb.talwar@outlook.com,"37/44, Brahmbhatt Road",Hyderabad,Telangana,234565,MCA,Mathematics,Mathematics,13,62500,05-02-2025,Active
+TCH000962,Guneet,Thaker,Male,28,27-01-1998,9694790254,guneet.thaker@outlook.com,"36/268, Barman",Hyderabad,Telangana,723864,M.Tech,Physical Education,Physical Education,15,67500,18-08-2012,Inactive
+TCH000963,Abha,Aggarwal,Female,26,18-09-2000,9953855742,abha.aggarwal@yahoo.com,"43, Babu Path",Bengaluru,Karnataka,937814,M.Tech,Mathematics,Mathematics,8,50000,27-12-2022,Inactive
+TCH000964,Unni,Bedi,Female,49,07-05-1977,9476143788,unni.bedi@gmail.com,"H.No. 37, Randhawa Nagar",Ranchi,Jharkhand,187564,B.Ed,Mathematics,Mathematics,3,37500,08-08-2018,Inactive
+TCH000965,Vivaan,Deep,Male,41,30-08-1985,9636815418,vivaan.deep@yahoo.com,"99/00, Sethi Street",Bhopal,Madhya Pradesh,291084,MBA,Science,Chemistry,12,60000,31-03-2017,Inactive
+TCH000966,Anusha,Sha,Female,42,27-02-1984,9860435660,anusha.sha@yahoo.com,"H.No. 337, Sandal Road",Mumbai,Maharashtra,306773,M.Tech,Mathematics,Mathematics,22,85000,08-12-2011,Inactive
+TCH000967,Samaksh,Sinha,Male,40,18-04-1986,9182226679,samaksh.sinha@outlook.com,"H.No. 908, Trivedi Chowk",Gurugram,Haryana,538590,PhD,Physical Education,Physical Education,7,47500,22-02-2018,Active
+TCH000968,Warinder,Jha,Male,60,02-12-1966,9963428987,warinder.jha@gmail.com,"H.No. 550, Devi Road",Surat,Gujarat,170486,MA,Hindi,Hindi,7,47500,27-07-2024,Inactive
+TCH000969,Brinda,Ratti,Female,53,14-04-1973,9706632016,brinda.ratti@outlook.com,"07/39, Goel",Noida,Uttar Pradesh,982718,MCA,English,English,9,52500,05-03-2014,Inactive
+TCH000970,Ubika,Naidu,Female,46,17-08-1980,9337170864,ubika.naidu@school.edu,"694, Balan Street",Mumbai,Maharashtra,983135,MA,Physical Education,Physical Education,31,107500,13-09-2016,Active
+TCH000971,Aditya,Chowdhury,Male,40,23-12-1986,9459967069,aditya.chowdhury@outlook.com,"H.No. 958, Gupta Chowk",Pune,Maharashtra,549824,MCA,Social Science,History,4,40000,03-07-2015,Inactive
+TCH000972,Liam,Korpal,Male,33,13-08-1993,9021781678,liam.korpal@yahoo.com,"64, Comar Ganj",Chandigarh,Chandigarh,890164,M.Sc,Physical Education,Physical Education,26,95000,11-09-2024,Active
+TCH000973,Ekavir,Vaidya,Male,33,20-10-1993,9150370170,ekavir.vaidya@yahoo.com,"40, Bava Chowk",Surat,Gujarat,88081,B.Tech,Mathematics,Mathematics,33,112500,14-04-2019,Active
+TCH000974,Gauri,Ratti,Female,40,10-10-1986,9282968244,gauri.ratti@outlook.com,"H.No. 072, Tripathi Circle",Mumbai,Maharashtra,927411,B.Tech,English,English,3,37500,07-09-2018,Active
+TCH000975,Aarav,Sampath,Male,40,10-03-1986,9919612766,aarav.sampath@gmail.com,"H.No. 808, Badal Street",Bhopal,Madhya Pradesh,917026,B.Ed,Mathematics,Mathematics,14,65000,13-11-2014,Inactive
+TCH000976,Libni,Mand,Female,43,12-02-1983,9435962458,libni.mand@yahoo.com,"H.No. 120, Dhar Road",Noida,Uttar Pradesh,253690,M.Tech,Social Science,Geography,27,97500,08-07-2021,Active
+TCH000977,Chakradev,Dugal,Male,45,23-04-1981,9375302849,chakradev.dugal@gmail.com,"03, Puri",Bhopal,Madhya Pradesh,24365,MCA,English,English,2,35000,26-10-2013,Inactive
+TCH000978,Mitesh,Basak,Male,51,23-04-1975,9553648187,mitesh.basak@outlook.com,"H.No. 03, Magar Marg",Ranchi,Jharkhand,159773,MBA,Social Science,Geography,26,95000,13-05-2020,Active
+TCH000979,Reva,Malhotra,Female,46,16-03-1980,9662323606,reva.malhotra@school.edu,"99, Reddy Circle",Kochi,Kerala,912594,B.Sc,Science,Chemistry,12,60000,14-03-2021,Active
+TCH000980,Xavier,Ghosh,Male,59,09-09-1967,9204298622,xavier.ghosh@outlook.com,"92/06, Rao Marg",Ahmedabad,Gujarat,799623,B.Sc,Social Science,History,20,80000,03-06-2017,Inactive
+TCH000981,Ranbir,Dubey,Male,27,15-03-1999,9998335876,ranbir.dubey@school.edu,"77/925, Arora Marg",Lucknow,Uttar Pradesh,134820,M.Ed,Physical Education,Physical Education,30,105000,16-06-2020,Active
+TCH000982,Jeremiah,Koshy,Male,29,13-07-1997,9153983912,jeremiah.koshy@gmail.com,"00, Bhavsar Nagar",Hyderabad,Telangana,407629,B.Sc,Mathematics,Mathematics,1,32500,18-11-2023,Active
+TCH000983,Bahadurjit,Mody,Male,40,15-03-1986,9304913410,bahadurjit.mody@yahoo.com,"97/52, Singhal Circle",Nagpur,Maharashtra,99865,M.Ed,Mathematics,Mathematics,7,47500,21-09-2025,Active
+TCH000984,Rehaan,Mishra,Male,53,16-10-1973,9224059208,rehaan.mishra@school.edu,"530, Sundaram",Chennai,Tamil Nadu,691948,B.Sc,English,English,22,85000,10-02-2022,Active
+TCH000985,Sai,Dass,Male,57,21-12-1969,9980568201,sai.dass@gmail.com,"53/079, Rege Marg",Bhopal,Madhya Pradesh,869572,M.Ed,Commerce,Accountancy,2,35000,12-06-2024,Inactive
+TCH000986,Maanav,Ahuja,Male,55,01-08-1971,9434741253,maanav.ahuja@outlook.com,"37/956, Arya Zila",Pune,Maharashtra,777321,MCA,Mathematics,Mathematics,2,35000,01-01-2020,Inactive
+TCH000987,Parth,Bhatia,Male,45,02-12-1981,9361920259,parth.bhatia@school.edu,"38/73, Sharaf Ganj",Patna,Bihar,342444,B.Sc,Hindi,Hindi,8,50000,16-12-2025,Active
+TCH000988,Udarsh,Mangat,Male,29,25-05-1997,9890476078,udarsh.mangat@gmail.com,"351, Singhal Nagar",Kolkata,West Bengal,519170,M.Tech,Science,Biology,22,85000,06-04-2023,Active
+TCH000989,Pranav,Chakraborty,Male,32,02-04-1994,9732895145,pranav.chakraborty@school.edu,"409, Pandya Zila",Bengaluru,Karnataka,558115,B.Sc,Commerce,Business Studies,12,60000,06-10-2025,Inactive
+TCH000990,Varsha,Lad,Female,45,23-02-1981,9496539160,varsha.lad@gmail.com,"00, Apte Road",Bhopal,Madhya Pradesh,45418,B.Ed,Arts,Music,17,72500,03-04-2016,Active
+TCH000991,Aditya,Kothari,Male,43,17-03-1983,9982218039,aditya.kothari@gmail.com,"20, Varkey Ganj",Hyderabad,Telangana,886407,PhD,Arts,Music,5,42500,23-08-2020,Inactive
+TCH000992,Abha,Doshi,Female,32,16-02-1994,9652951646,abha.doshi@yahoo.com,"356, Iyengar Street",Ranchi,Jharkhand,397440,M.Tech,English,English,25,92500,12-02-2020,Inactive
+TCH000993,Yashica,Bera,Female,53,22-12-1973,9670898709,yashica.bera@school.edu,"H.No. 199, Zachariah Zila",Bengaluru,Karnataka,311326,MCA,Computer Science,Computer Science,16,70000,30-12-2017,Inactive
+TCH000994,Daksha,Char,Female,57,02-10-1969,9584858052,daksha.char@outlook.com,"211, Rau",Indore,Madhya Pradesh,472205,M.Ed,Physical Education,Physical Education,27,97500,26-05-2015,Active
+TCH000995,Vrinda,Amble,Female,23,15-04-2003,9774544708,vrinda.amble@gmail.com,"31/714, Borah Marg",Delhi,Delhi,394676,B.Ed,Computer Science,Information Technology,9,52500,02-07-2018,Inactive
+TCH000996,Ekaja,Reddy,Female,31,31-05-1995,9235960530,ekaja.reddy@outlook.com,"61/840, Prakash Street",Chennai,Tamil Nadu,870368,M.Sc,English,English,16,70000,20-05-2018,Active
+TCH000997,Arjun,Narayanan,Male,30,22-12-1996,9063066360,arjun.narayanan@yahoo.com,"H.No. 281, Lata Marg",Pune,Maharashtra,989103,B.Ed,Physical Education,Physical Education,28,100000,15-07-2021,Active
+TCH000998,Anthony,Dani,Male,53,01-11-1973,9203025209,anthony.dani@outlook.com,"H.No. 23, Prabhakar Chowk",Ahmedabad,Gujarat,953192,M.Ed,Mathematics,Mathematics,24,90000,26-03-2018,Active
+TCH000999,Ansh,Bawa,Male,23,19-10-2003,9986027574,ansh.bawa@outlook.com,"H.No. 49, Bassi Street",Bengaluru,Karnataka,489445,MA,English,English,31,107500,21-05-2015,Inactive
+TCH001000,Yasti,Chana,Female,49,22-06-1977,9180818965,yasti.chana@outlook.com,"34/45, Ravi Marg",Chennai,Tamil Nadu,295217,B.Ed,Mathematics,Mathematics,8,50000,16-01-2022,Active
